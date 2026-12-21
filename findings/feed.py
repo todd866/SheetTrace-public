@@ -595,6 +595,34 @@ ITEMS = [
         "Methods pages 3–4, Table 1, Figure 4, Supplementary Table S1 and Figure S2",
         "The cohort has 557 deaths. The follow-up plot labels 1,549 events. Its male versus female interval requires at least 996 events under standard binary Cox information assumptions.",
     ),
+    (
+        "ST-084",
+        "mortality_pairs",
+        "10.1002/jgh3.70142",
+        "Abstract, Methods, Table 1, section 5.4 and Figure 2C–D",
+        "Losses counted as deaths account for 20.21 of 20.85 percentage points under the reported margins. The risk table rises from 92 to 96 and the abstract combines full rates with the matched plot p-value.",
+    ),
+    (
+        "ST-085",
+        "mortality_pairs",
+        "10.3389/fimmu.2023.1122510",
+        "Tables 1 and 3 and Results page 6",
+        "A male hazard interval needs at least 107 events under standard Cox information assumptions in a cohort with 28 deaths. The unadjusted NET p-value differs between text and table.",
+    ),
+    (
+        "ST-086",
+        "mortality_pairs",
+        "10.2147/IJGM.S313757",
+        "Tables 1, 5 and 6",
+        "The adjusted gender interval needs at least 296 deaths under standard binary Cox assumptions, against 50 reported. Both models show a reversal of age and gender precision.",
+    ),
+    (
+        "ST-087",
+        "mortality_pairs",
+        "10.18632/aging.202456",
+        "Tables 1 and 3",
+        "Three p-values exceed the limits from the corresponding intervals under a common log-Wald test. Two interval widths also exceed the information from 507 deaths under standard binary Cox assumptions.",
+    ),
 ]
 
 

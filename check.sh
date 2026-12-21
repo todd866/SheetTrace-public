@@ -10,6 +10,7 @@ lean Score.lean
 lean Thresholds.lean
 lean Imputation.lean
 lean Cox.lean
+lean Followup.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

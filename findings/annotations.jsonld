@@ -1243,6 +1243,62 @@
       "target": [
         "https://doi.org/10.3390/covid5060076"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Losses counted as deaths account for 20.21 of 20.85 percentage points under the reported margins. The risk table rises from 92 to 96 and the abstract combines full rates with the matched plot p-value. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1002/jgh3.70142"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-085.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A male hazard interval needs at least 107 events under standard Cox information assumptions in a cohort with 28 deaths. The unadjusted NET p-value differs between text and table. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-085.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fimmu.2023.1122510"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-086.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The adjusted gender interval needs at least 296 deaths under standard binary Cox assumptions, against 50 reported. Both models show a reversal of age and gender precision. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-086.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.2147/IJGM.S313757"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-087.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three p-values exceed the limits from the corresponding intervals under a common log-Wald test. Two interval widths also exceed the information from 507 deaths under standard binary Cox assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-087.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.18632/aging.202456"
+      ]
     }
   ]
 }

@@ -1240,5 +1240,61 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-084",
+    "title": "What accounts for a 20.85-point mortality difference?",
+    "dois": [
+      "10.1002/jgh3.70142"
+    ],
+    "location": "Abstract, Methods, Table 1, section 5.4 and Figure 2C–D",
+    "summary": "Losses counted as deaths account for 20.21 of 20.85 percentage points under the reported margins. The risk table rises from 92 to 96 and the abstract combines full rates with the matched plot p-value.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/mortality_pairs.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-085",
+    "title": "A 28-death cohort and an interval requiring at least 107 events",
+    "dois": [
+      "10.3389/fimmu.2023.1122510"
+    ],
+    "location": "Tables 1 and 3 and Results page 6",
+    "summary": "A male hazard interval needs at least 107 events under standard Cox information assumptions in a cohort with 28 deaths. The unadjusted NET p-value differs between text and table.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-085.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/mortality_pairs.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-086",
+    "title": "Did the adjusted age and gender rows change places?",
+    "dois": [
+      "10.2147/IJGM.S313757"
+    ],
+    "location": "Tables 1, 5 and 6",
+    "summary": "The adjusted gender interval needs at least 296 deaths under standard binary Cox assumptions, against 50 reported. Both models show a reversal of age and gender precision.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-086.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/mortality_pairs.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-087",
+    "title": "Do the survival intervals and p-values describe the same tests?",
+    "dois": [
+      "10.18632/aging.202456"
+    ],
+    "location": "Tables 1 and 3",
+    "summary": "Three p-values exceed the limits from the corresponding intervals under a common log-Wald test. Two interval widths also exceed the information from 507 deaths under standard binary Cox assumptions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-087.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/mortality_pairs.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

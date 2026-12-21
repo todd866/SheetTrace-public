@@ -87,6 +87,10 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-081](ST-081.md) | COVA imputation counts | Which outcomes were missing by arm and protocol version? |
 | [ST-082](ST-082.md) | Precision with 107 deaths | Can the reported survival intervals be reconstructed from those events? |
 | [ST-083](ST-083.md) | 557 deaths and 1,549 events | What did the follow-up model count as an event? |
+| [ST-084](ST-084.md) | Mortality and loss to follow-up | Which cohort and analysis produced the abstract comparison? |
+| [ST-085](ST-085.md) | 28 deaths and a narrow interval | Which event counts and tests generated Table 3? |
+| [ST-086](ST-086.md) | Age and gender in two models | Were the adjusted rows labelled as intended? |
+| [ST-087](ST-087.md) | Survival intervals and p-values | Which tests produced the reported p-values? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
