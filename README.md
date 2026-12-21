@@ -4,6 +4,8 @@
 
 A [COVID mortality model](findings/ST-032.md) scored **100% on its test set**. So did a lookup table that used no training labels. All 20 test deaths matched training profiles. None of the 20 survivors did.
 
+A [later study citing that model](findings/ST-033.md) reports **7.59% error**. If each test retained roughly the cohort mix, ordinary binary scoring across ten runs would put error below 6.24% or above 8.01%, depending on the positive class. The averaging method matters.
+
 The [same CT image](findings/ST-031.md) illustrates two patients with different severity scores. In a stroke study the same chart appears under two outcomes. In an ICU survey the graph for remote monitoring reappears under AI decision support. All three matches persist in the archived journal PDFs.
 
 In [three reviews](findings/ST-030.md), a study’s odds ratio falls below its confidence interval. The review repeats all three numbers. One describes lower risk despite an interval compatible with higher or lower odds.

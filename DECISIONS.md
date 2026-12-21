@@ -4,6 +4,14 @@ A mortality score can rank patients perfectly by their untreated risk while givi
 
 A useful test of a clinical summary is to ask **which patients it treats as equivalent, and whether those patients face the same decision**.
 
+## One bit per verdict
+
+Fix a hypothesis and a rule for rejecting it. The rule maps the entire observation to one bit. A record made for that one question can store just the verdict. What if tomorrow's question is different?
+
+Take n binary observations. Allow a future investigator to ask about any one of them. If two possible histories share a record but differ at position i, the record must give the same answer for both at i. One answer will be wrong. Hence an exact reusable record needs at least 2ⁿ distinguishable values, or n bits at fixed width. [Lean checks the injectivity argument](Decision.lean) in allChallenges. With arbitrarily many independent choices of coordinates there is no uniform finite bit budget. A single real number of unlimited precision could still encode the history. Counting coordinates alone misses this distinction.
+
+Clinical evidence often travels further than the original question. A trial might settle whether an average exceeds a threshold while leaving open whether a particular subgroup crossed it. To test the adequacy of a summary, specify the later questions and look for two histories it merges that answer one of them differently.
+
 ## When is one number enough?
 
 Suppose a clinical state includes the trajectory of illness, previous treatment, comorbidities and the patient's priorities. A measurement assigns each state a value. Once the alternatives, time horizon, outcomes and rule for resolving ties are fixed, suppose we can specify a preferred action in each state.

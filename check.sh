@@ -5,6 +5,7 @@ cargo test --offline
 cargo build --offline
 lean Diagnostic.lean
 lean Decision.lean
+lean Validation.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

@@ -484,6 +484,20 @@
       "target": [
         "https://doi.org/10.7717/peerj.9945"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-033.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Under per-run binary scoring with ten equally weighted runs and at most 16% deaths in each, neither positive class fits all four metrics. The averaging convention remains unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-033.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fimmu.2026.1789048"
+      ]
     }
   ]
 }

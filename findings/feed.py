@@ -238,6 +238,13 @@ ITEMS = [
         "Supplementary files 4, 6, 7 and 9, Figure 2",
         "All 20 test deaths match training profiles on all 11 predictors. No test survivor matches. Training membership alone scores AUC 1.00.",
     ),
+    (
+        "ST-033",
+        "validation_bounds",
+        "10.3389/fimmu.2026.1789048",
+        "Table 2, RandomOverSampler LGBM row, Table S1 and reference 53",
+        "Under per-run binary scoring with ten equally weighted runs and at most 16% deaths in each, neither positive class fits all four metrics. The averaging convention remains unresolved.",
+    ),
 ]
 
 

@@ -422,3 +422,17 @@ theorem membershipRanking {X : Type} (seen death : X → Bool)
   rw [agrees a ha, agrees b hb, da, db]
   decide
 end SheetTrace.ProfileOverlap
+
+namespace SheetTrace
+
+-- Each individual challenge returns one bit. If a common record can answer
+-- every coordinate challenge, it must distinguish every possible bit vector.
+theorem allChallenges {I Record : Type} (record : (I → Bool) → Record)
+    (answer : Record → I → Bool)
+    (correct : ∀ x i, answer (record x) i = x i) :
+    ∀ x y, record x = record y → x = y := by
+  intro x y h
+  funext i
+  rw [← correct x i, ← correct y i, h]
+
+end SheetTrace

@@ -481,5 +481,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-033",
+    "title": "Which patients were scored in Table 2?",
+    "dois": [
+      "10.3389/fimmu.2026.1789048"
+    ],
+    "location": "Table 2, RandomOverSampler LGBM row, Table S1 and reference 53",
+    "summary": "Under per-run binary scoring with ten equally weighted runs and at most 16% deaths in each, neither positive class fits all four metrics. The averaging convention remains unresolved.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-033.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/validation_bounds.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
