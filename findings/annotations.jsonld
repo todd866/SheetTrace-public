@@ -1,0 +1,83 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/annotations.jsonld",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-001.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Ignoring serial numbers, 15 of 62 records repeat earlier patterns. The origin and number of distinct participants remain unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-001.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0251277"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-002.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two reports describe one trial. The later report's seven adverse event counts sum to four while the printed total is two. The correct count is unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-002.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1007/s12070-021-02616-7",
+        "https://doi.org/10.1007/s12070-022-03106-0"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-003.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two studies report matching control fractions for 13 symptoms and six daily PCR counts. A shared comparator is plausible. Participant overlap is unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-003.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7150/ijbs.76699",
+        "https://doi.org/10.1016/j.imr.2023.100950"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-004.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Five entries under p-value headings exceed one. The intended labels or values need clarification. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-004.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fpubh.2022.921953"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-005.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Latin and Cyrillic letters occur in the same words in five PDFs. The origin is unknown. This observation concerns search reliability only. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-005.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1002/iid3.517",
+        "https://doi.org/10.1016/j.amsu.2022.104026",
+        "https://doi.org/10.1016/j.amsu.2022.104105",
+        "https://doi.org/10.1016/j.amsu.2022.104748",
+        "https://doi.org/10.1177/10760296221131802"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ST-001",
+    "title": "Repeated records in a CPR training workbook",
+    "dois": [
+      "10.1371/journal.pone.0251277"
+    ],
+    "location": "S1 workbook and Table 3",
+    "summary": "Ignoring serial numbers, 15 of 62 records repeat earlier patterns. The origin and number of distinct participants remain unresolved.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-001.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cpr.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-002",
+    "title": "Conflicting adverse event totals in a seven-arm trial",
+    "dois": [
+      "10.1007/s12070-021-02616-7",
+      "10.1007/s12070-022-03106-0"
+    ],
+    "location": "First report Tables 1–2 and second report Table 2",
+    "summary": "Two reports describe one trial. The later report's seven adverse event counts sum to four while the printed total is two. The correct count is unresolved.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-002.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/dhaka.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-003",
+    "title": "Identical control outcomes across two COVID studies",
+    "dois": [
+      "10.7150/ijbs.76699",
+      "10.1016/j.imr.2023.100950"
+    ],
+    "location": "Both Table 2 entries and supplements S3 and 1",
+    "summary": "Two studies report matching control fractions for 13 symptoms and six daily PCR counts. A shared comparator is plausible. Participant overlap is unresolved.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-003.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/shanghai.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-004",
+    "title": "Entries above one under p-value headings",
+    "dois": [
+      "10.3389/fpubh.2022.921953"
+    ],
+    "location": "Tables 3 and 4",
+    "summary": "Five entries under p-value headings exceed one. The intended labels or values need clarification.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-004.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/hospital.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-005",
+    "title": "Mixed alphabets affect literal search in five PDFs",
+    "dois": [
+      "10.1002/iid3.517",
+      "10.1016/j.amsu.2022.104026",
+      "10.1016/j.amsu.2022.104105",
+      "10.1016/j.amsu.2022.104748",
+      "10.1177/10760296221131802"
+    ],
+    "location": "Archived PDF text",
+    "summary": "Latin and Cyrillic letters occur in the same words in five PDFs. The origin is unknown. This observation concerns search reliability only.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-005.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/mixed.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  }
+]

@@ -1,0 +1,158 @@
+"""Generate public records or compare a findings CSV locally. No uploads."""
+
+import argparse
+import csv
+import io
+import json
+import re
+from pathlib import Path
+from urllib.parse import unquote
+
+HERE = Path(__file__).resolve().parent
+BASE = "https://github.com/todd866/SheetTrace-public/blob/main/findings/"
+FIELDS = "minor,doi,finding_url,authors,title,journal,volume,issue,pages,year,citations,badges,severity,review,reviewed_by,reviewed_on,ai_model,source,added,pubpeer_date,email_dates,repo_url,finding,card_markdown".split(
+    ","
+)
+ITEMS = [
+    (
+        "ST-001",
+        "cpr",
+        "10.1371/journal.pone.0251277",
+        "S1 workbook and Table 3",
+        "Ignoring serial numbers, 15 of 62 records repeat earlier patterns. The origin and number of distinct participants remain unresolved.",
+    ),
+    (
+        "ST-002",
+        "dhaka",
+        "10.1007/s12070-021-02616-7 10.1007/s12070-022-03106-0",
+        "First report Tables 1–2 and second report Table 2",
+        "Two reports describe one trial. The later report's seven adverse event counts sum to four while the printed total is two. The correct count is unresolved.",
+    ),
+    (
+        "ST-003",
+        "shanghai",
+        "10.7150/ijbs.76699 10.1016/j.imr.2023.100950",
+        "Both Table 2 entries and supplements S3 and 1",
+        "Two studies report matching control fractions for 13 symptoms and six daily PCR counts. A shared comparator is plausible. Participant overlap is unresolved.",
+    ),
+    (
+        "ST-004",
+        "hospital",
+        "10.3389/fpubh.2022.921953",
+        "Tables 3 and 4",
+        "Five entries under p-value headings exceed one. The intended labels or values need clarification.",
+    ),
+    (
+        "ST-005",
+        "mixed",
+        "10.1002/iid3.517 10.1016/j.amsu.2022.104026 10.1016/j.amsu.2022.104105 10.1016/j.amsu.2022.104748 10.1177/10760296221131802",
+        "Archived PDF text",
+        "Latin and Cyrillic letters occur in the same words in five PDFs. The origin is unknown. This observation concerns search reliability only.",
+    ),
+]
+
+
+def normalize(s):
+    return re.sub(
+        r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "", unquote(s.strip()).lower()
+    )
+
+
+def records():
+    for key, script, ids, where, summary in ITEMS:
+        title = (
+            (HERE / (key + ".md"))
+            .read_text(encoding="utf8")
+            .splitlines()[0]
+            .split(" · ", 1)[1]
+        )
+        yield dict(
+            id=key,
+            title=title,
+            dois=ids.split(),
+            location=where,
+            summary=summary,
+            url=BASE + key + ".md",
+            check=BASE + "checks/" + script + ".py",
+            updated="2026-12-21",
+            review="AI only",
+            cause="unresolved",
+        )
+
+
+def render():
+    stream = io.StringIO(newline="")
+    csvout = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\n")
+    csvout.writeheader()
+    items = list(records())
+    notes = []
+    for r in items:
+        for doi in r["dois"]:
+            csvout.writerow(
+                dict(
+                    doi=doi,
+                    finding_url=r["url"],
+                    review=r["review"],
+                    source="SheetTrace",
+                    added=r["updated"],
+                    repo_url=BASE.split("/blob")[0],
+                    finding=r["summary"],
+                    card_markdown=f"[{r['id']}]({r['url']}) · {r['location']} — {r['summary']}",
+                )
+            )
+        notes.append(
+            dict(
+                id=r["url"] + "#annotation",
+                type="Annotation",
+                motivation="commenting",
+                body=dict(
+                    type="TextualBody",
+                    value=r["summary"] + " " + r["url"],
+                    format="text/plain",
+                    language="en",
+                ),
+                target=["https://doi.org/" + d for d in r["dois"]],
+            )
+        )
+    page = {
+        "@context": "http://www.w3.org/ns/anno.jsonld",
+        "id": BASE + "annotations.jsonld",
+        "type": "AnnotationPage",
+        "items": notes,
+    }
+    return {
+        "index.json": json.dumps(items, indent=2, ensure_ascii=False) + "\n",
+        "observatory.csv": stream.getvalue(),
+        "annotations.jsonld": json.dumps(page, indent=2, ensure_ascii=False) + "\n",
+    }
+
+
+def compare(path):
+    ours = {d: r["id"] for r in records() for d in r["dois"]}
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        rows = csv.DictReader(f)
+        if "doi" not in (rows.fieldnames or []):
+            raise ValueError("Expected a doi column")
+        ids = {normalize(r["doi"]) for r in rows if r.get("doi")}
+        return dict(
+            same_header=rows.fieldnames == FIELDS,
+            external_dois=len(ids),
+            shared={d: ours[d] for d in sorted(ours.keys() & ids)},
+        )
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--compare", type=Path)
+    p.add_argument("--check", action="store_true")
+    args = p.parse_args()
+    if args.compare:
+        print(json.dumps(compare(args.compare), indent=2))
+    else:
+        for name, data in render().items():
+            path = HERE / name
+            if args.check:
+                if path.read_bytes() != data.encode():
+                    raise SystemExit("Stale " + name)
+            else:
+                path.write_bytes(data.encode())
