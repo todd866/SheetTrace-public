@@ -36,6 +36,7 @@ lean ResponseUnits.lean
 lean FiveEvents.lean
 lean NewsRate.lean
 lean PredictiveDirection.lean
+lean CombinedScreen.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

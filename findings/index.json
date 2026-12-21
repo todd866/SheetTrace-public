@@ -2230,5 +2230,33 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-154",
+    "title": "Can a broader screening rule improve specificity?",
+    "dois": [
+      "10.1186/s12879-025-12483-0"
+    ],
+    "location": "Abstract, case detection and Tables 3 and 4",
+    "summary": "Specificity cannot increase when either positive test suffices on the same people. The printed percentages match false-positive rates reconstructed from 37 examinations.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-154.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/combined_screen.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-155",
+    "title": "How a loneliness review acquired a COVID mortality citation",
+    "dois": [
+      "10.1057/s41599-025-05304-x"
+    ],
+    "location": "Crossref references and OpenAlex links including 5304_CR133",
+    "summary": "Fourteen references link to twelve works whose titles and first authors differ from those cited. A COVID mortality paper takes the place of a frailty study.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-155.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/reference_links.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

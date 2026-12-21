@@ -157,6 +157,8 @@ These records describe published numbers and figures. They leave the cause open.
 | [ST-151](ST-151.md) | Mortality prediction with six biomarkers | Which side of the threshold counted as positive? |
 | [ST-152](ST-152.md) | Lymphocytes and mortality | Which patients counted as positive? |
 | [ST-153](ST-153.md) | Risk scores in a later comparison | Which figures changed between tables? |
+| [ST-154](ST-154.md) | An AI questionnaire and a blood test | What happens when either test can trigger evaluation? |
+| [ST-155](ST-155.md) | Fourteen mismatched DOI links | Which papers did the reference text name? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

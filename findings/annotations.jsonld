@@ -2232,6 +2232,34 @@
         "https://doi.org/10.1186/s12877-023-03864-8",
         "https://doi.org/10.1111/jgs.16956"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-154.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Specificity cannot increase when either positive test suffices on the same people. The printed percentages match false-positive rates reconstructed from 37 examinations. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-154.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12879-025-12483-0"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-155.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Fourteen references link to twelve works whose titles and first authors differ from those cited. A COVID mortality paper takes the place of a frailty study. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-155.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1057/s41599-025-05304-x"
+      ]
     }
   ]
 }

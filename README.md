@@ -2,6 +2,10 @@
 
 **What clinical decision can the evidence support?**
 
+[Can a broader screening rule improve specificity?](findings/ST-154.md) A study combines a blood test with an AI questionnaire. The three reported specificities match reconstructed false-positive rates.
+
+[How a loneliness review acquired a COVID mortality citation](findings/ST-155.md) Fourteen DOI links disagree with both the cited title and first author.
+
 [Two mortality figures changed between papers](findings/ST-153.md) A later table gives a negative predictive value of 49.2% for NEWS. The cited study reports 89.2%.
 
 [Mortality on opposite sides of a lymphocyte cutoff](findings/ST-152.md) Reversing the test labels reproduces both predictive values in one row. Two other rows agree with the stated direction.

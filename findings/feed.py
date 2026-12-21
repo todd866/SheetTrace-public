@@ -1085,6 +1085,20 @@ ITEMS = [
         "Table 4 and reference 14, original Table 2",
         "Two of sixteen performance percentages differ. NEWS negative predictive value changes from 89.2% to 49.2% and ISARIC-4C specificity from 55.9% to 5.9%.",
     ),
+    (
+        "ST-154",
+        "combined_screen",
+        "10.1186/s12879-025-12483-0",
+        "Abstract, case detection and Tables 3 and 4",
+        "Specificity cannot increase when either positive test suffices on the same people. The printed percentages match false-positive rates reconstructed from 37 examinations.",
+    ),
+    (
+        "ST-155",
+        "reference_links",
+        "10.1057/s41599-025-05304-x",
+        "Crossref references and OpenAlex links including 5304_CR133",
+        "Fourteen references link to twelve works whose titles and first authors differ from those cited. A COVID mortality paper takes the place of a frailty study.",
+    ),
 ]
 
 
@@ -1111,7 +1125,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149","ST-150","ST-151","ST-152","ST-153") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149","ST-150","ST-151","ST-152","ST-153","ST-154","ST-155") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )
