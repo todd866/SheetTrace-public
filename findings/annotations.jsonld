@@ -376,6 +376,20 @@
         "https://doi.org/10.1186/s12877-024-05411-5",
         "https://doi.org/10.1371/journal.pone.0344866"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-026.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two 412-row blocks agree in 43 fields. Six comparisons cross p = 0.05 when retaining one row per pair. Respiratory failure counts in the workbook reverse the published direction. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-026.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1097/md.0000000000035553"
+      ]
     }
   ]
 }

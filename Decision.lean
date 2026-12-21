@@ -316,3 +316,20 @@ theorem refinement {Record Fine Coarse : Type} (records : List Record)
   exact ⟨s, member, congrArg merge same, other⟩
 
 end SheetTrace.Comparators
+
+namespace SheetTrace.Troponin
+
+-- A displayed sensitivity of 99.0% to one decimal place.
+def roundsTo99 (hits total : Nat) : Prop :=
+  1979 * total ≤ 2000 * hits ∧ 2000 * hits < 1981 * total
+
+theorem impossibleSensitivity (hits n : Nat) (pos : 0 < n) (small : n ≤ 88) :
+    ¬ roundsTo99 hits n := by
+  unfold roundsTo99
+  by_cases h : hits < n <;> omega
+
+-- Possible respiratory failure counts when keeping one of each paired record.
+theorem direction (male : Nat) (h : 37 ≤ male ∧ male ≤ 38) :
+    male * 220 < 58 * 194 := by omega
+
+end SheetTrace.Troponin

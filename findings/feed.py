@@ -189,6 +189,13 @@ ITEMS = [
         "Cohort supplements, ventilation Results and Figure 1",
         "Two subsets share 1,231 records. Ventilated patients were younger before weighting in both releases. Comparator availability changes with the precision of matching.",
     ),
+    (
+        "ST-026",
+        "troponin",
+        "10.1097/md.0000000000035553",
+        "Supplement A2:AQ413 and A414:AQ825, abstract, Tables 1 and 3",
+        "Two 412-row blocks agree in 43 fields. Six comparisons cross p = 0.05 when retaining one row per pair. Respiratory failure counts in the workbook reverse the published direction.",
+    ),
 ]
 
 

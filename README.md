@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+In an [826-patient troponin study](findings/ST-026.md), a block of 412 rows repeats across 43 columns. All 21 checkable p-values in the first table agree with tests on the full counts. Six comparisons cross the 0.05 threshold when we keep one row per pair. The workbook also reverses the reported direction of the difference in respiratory failure.
+
 A [COVID-19 metabolomics study](findings/ST-024.md) lists 96 people with severe or critical illness. Their 50 measurements form just 24 distinct profiles. Our random forest classified **92.4%** of held-out rows correctly. When we kept identical profiles together so the model had to classify unfamiliar profiles, accuracy fell to **50.5%**.
 
 In a [Bogotá ventilation study](findings/ST-025.md), 41 people have no opposite-treatment comparator when we match on sex, age decade and admission oxygenation band. Require the same recorded age and the count rises to 308. A calculation that preserves broad treatment rates but redistributes treatment labels predicts about 299.
