@@ -2072,6 +2072,21 @@
         "https://doi.org/10.1186/s12974-022-02514-x",
         "https://doi.org/10.1186/s12868-022-00728-6"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-143.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The endpoint list changed. Of 30 symptom p-values, 28 match the smaller one-sided Fisher tail. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-143.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1097/MD.0000000000038289",
+        "https://doi.org/10.1186/s13063-020-04765-6"
+      ]
     }
   ]
 }

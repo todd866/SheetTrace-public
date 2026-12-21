@@ -1008,6 +1008,13 @@ ITEMS = [
         "Figure 1A and the associated Results paragraphs in both papers",
         "All four fields match across papers attributing the grid to different cell types. The December 2026 correction addresses Figure 6B.",
     ),
+    (
+        "ST-143",
+        "ginger_trial",
+        "10.1097/MD.0000000000038289 10.1186/s13063-020-04765-6",
+        "Registry revisions 135711 and 203344, Tables 3 and 5",
+        "The endpoint list changed. Of 30 symptom p-values, 28 match the smaller one-sided Fisher tail.",
+    ),
 ]
 
 
@@ -1034,7 +1041,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

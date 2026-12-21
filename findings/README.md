@@ -146,6 +146,7 @@ These records describe published numbers and figures. They leave the cause open.
 | [ST-140](ST-140.md) | Chronic kidney disease and COVID-19 mortality | The pooled arithmetic reproduces, but two influential rows match laboratory categories. |
 | [ST-141](ST-141.md) | Overlapping tissue under Alpha and Delta headings | Which control does the field represent? |
 | [ST-142](ST-142.md) | Matching four-field microscopy grids in two papers | Which cell type is shown in Figure 1A? |
+| [ST-143](ST-143.md) | Revised COVID-19 trial endpoints and Fisher tails | Which outcome and test direction were prespecified? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

@@ -2070,5 +2070,20 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-143",
+    "title": "Which outcome did the ginger trial test?",
+    "dois": [
+      "10.1097/MD.0000000000038289",
+      "10.1186/s13063-020-04765-6"
+    ],
+    "location": "Registry revisions 135711 and 203344, Tables 3 and 5",
+    "summary": "The endpoint list changed. Of 30 symptom p-values, 28 match the smaller one-sided Fisher tail.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-143.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/ginger_trial.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

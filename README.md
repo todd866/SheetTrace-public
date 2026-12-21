@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Which outcome did the ginger trial test?](findings/ST-143.md) Two registry versions document an endpoint change. In the symptom table, 28 of 30 p-values match the smaller one-sided Fisher tail.
+
 [Four microscopy fields, two cell types](findings/ST-142.md) Two papers show the same grid as evidence about different cells. A correction to one paper covers a different figure.
 
 [Follow-up across 61 additional coauthor pairs](evaluation/FIGURE_FOLLOWUP.md) found no further qualifying overlap. The comparison included 122 pairs from other collaborating teams.
