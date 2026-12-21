@@ -2049,7 +2049,7 @@
       "motivation": "commenting",
       "body": {
         "type": "TextualBody",
-        "value": "Alpha D28 and Delta D28 controls share a microscopic field. The same region also appears in an earlier Alpha panel. The correct assignment needs verification. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md",
+        "value": "In each of two figures, Alpha D28 and Delta D28 controls share a microscopic field that also appears in an earlier Alpha panel. The correct assignment needs verification. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md",
         "format": "text/plain",
         "language": "en"
       },

@@ -4,7 +4,7 @@
 
 [What did the kidney disease meta-analysis measure?](findings/ST-140.md) Two studies supply 78.5% of the weight. Their counts match admission urea and creatinine categories. The pooled odds ratio reproduces exactly to the reported precision. The chronic disease classification needs verification.
 
-[Why do Alpha and Delta controls show the same tissue?](findings/ST-141.md) Two panels in one figure overlap. The same field also appears in an earlier paper.
+[Why do Alpha and Delta controls show the same tissue?](findings/ST-141.md) In two figures the same field appears under different headings. Both matches trace to an earlier paper.
 
 [Were there 38 deaths or 81?](findings/ST-137.md) A Milan heart attack study gives the same counts for deaths and hospital transfers. In [a Brazilian cohort](findings/ST-138.md) repeated cells change how a symptom compares across groups. In [another study](findings/ST-139.md) the gap exceeds the size of one group.
 

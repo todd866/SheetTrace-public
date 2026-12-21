@@ -998,8 +998,8 @@ ITEMS = [
         "ST-141",
         "control_fields",
         "10.3389/fimmu.2022.1025500 10.3390/vaccines10030435",
-        "Figure 2 in both papers, especially panels C and E in the later paper",
-        "Alpha D28 and Delta D28 controls share a microscopic field. The same region also appears in an earlier Alpha panel. The correct assignment needs verification.",
+        "Figures 1 and 2 in both papers, especially panels C and E in the later paper",
+        "In each of two figures, Alpha D28 and Delta D28 controls share a microscopic field that also appears in an earlier Alpha panel. The correct assignment needs verification.",
     ),
 ]
 
@@ -1027,7 +1027,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-21",
+            updated="2026-12-22" if key == "ST-141" else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )
