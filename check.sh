@@ -18,6 +18,7 @@ lean Cohorts.lean
 lean VisitCounts.lean
 lean Conditioning.lean
 lean ExposureSwap.lean
+lean TwoStudyBound.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

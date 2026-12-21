@@ -868,6 +868,13 @@ ITEMS = [
         "Table 1, persistent Long COVID column, BMI through vaccination",
         "Five BMI entries total 150 for 74 people. Six counts run from 28 to 33 at 38.4% each. One of 13,400 bounded BMI allocations matches the printed Pearson p-value under stated assumptions.",
     ),
+    (
+        "ST-123",
+        "long_forest",
+        "10.3390/biomedicines13122859",
+        "Table 1, Figures 2 and 3, sections 2.8 and 3.1–3.5",
+        "With the plotted proportions, tabulated sample sizes and specified random-effects method, a conservative lower bound exceeds 30% against the printed 18%. The actual analysis denominators need confirmation.",
+    ),
 ]
 
 

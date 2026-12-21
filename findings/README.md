@@ -126,6 +126,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-120](ST-120.md) | Two 28-day fields give 0/10 and 2/10 deaths | When did the adverse-event window start? |
 | [ST-121](ST-121.md) | Diabetes prevalence of 71% versus 28% | Was the total coded in the opposite direction? |
 | [ST-122](ST-122.md) | Six consecutive counts with identical percentages | Which counts generated the p-values? |
+| [ST-123](ST-123.md) | A pooled prevalence of 18% falls below a conditional 30% bound | Which denominators and weights generated the plot? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

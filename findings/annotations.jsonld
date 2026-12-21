@@ -1789,6 +1789,20 @@
       "target": [
         "https://doi.org/10.3390/v16121955"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-123.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "With the plotted proportions, tabulated sample sizes and specified random-effects method, a conservative lower bound exceeds 30% against the printed 18%. The actual analysis denominators need confirmation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-123.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/biomedicines13122859"
+      ]
     }
   ]
 }

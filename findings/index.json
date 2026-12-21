@@ -1787,5 +1787,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-123",
+    "title": "Can the 14 plotted studies give 18%?",
+    "dois": [
+      "10.3390/biomedicines13122859"
+    ],
+    "location": "Table 1, Figures 2 and 3, sections 2.8 and 3.1–3.5",
+    "summary": "With the plotted proportions, tabulated sample sizes and specified random-effects method, a conservative lower bound exceeds 30% against the printed 18%. The actual analysis denominators need confirmation.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-123.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/long_forest.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
