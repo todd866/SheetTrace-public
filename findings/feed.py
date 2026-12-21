@@ -861,6 +861,13 @@ ITEMS = [
         "Results and Tables 1 and 2, diabetes and solid cancer",
         "The diabetes total of 267 is the complement of the 106 cases in the outcome groups. The grouped counts recover the crude odds ratio and both limits. Solid cancer totals zero versus 29.",
     ),
+    (
+        "ST-122",
+        "long_column",
+        "10.3390/v16121955",
+        "Table 1, persistent Long COVID column, BMI through vaccination",
+        "Five BMI entries total 150 for 74 people. Six counts run from 28 to 33 at 38.4% each. One of 13,400 bounded BMI allocations matches the printed Pearson p-value under stated assumptions.",
+    ),
 ]
 
 

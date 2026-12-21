@@ -1773,5 +1773,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-122",
+    "title": "Six consecutive counts, each labelled 38.4%",
+    "dois": [
+      "10.3390/v16121955"
+    ],
+    "location": "Table 1, persistent Long COVID column, BMI through vaccination",
+    "summary": "Five BMI entries total 150 for 74 people. Six counts run from 28 to 33 at 38.4% each. One of 13,400 bounded BMI allocations matches the printed Pearson p-value under stated assumptions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-122.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/long_column.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

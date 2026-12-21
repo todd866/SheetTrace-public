@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Six counts rise from 28 to 33. Every one says 38.4%.](findings/ST-122.md) In a Long COVID study, five BMI categories total 150 people in a group of 74. Only one of 13,400 possible breakdowns fits the printed p-value under the test used for neighbouring rows.
+
 [Did 71% or 28% have diabetes?](findings/ST-121.md) Both readings give the published chi-square p-value. Only the smaller count reproduces the reported crude odds ratio and confidence interval under the stated coding.
 
 [How many participants died by day 28?](findings/ST-120.md) A trial registry gives **0/10** under overall survival and **2/10** under adverse events. Only one section explicitly starts the clock at plasma administration.

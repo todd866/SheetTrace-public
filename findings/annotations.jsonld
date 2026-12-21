@@ -1775,6 +1775,20 @@
       "target": [
         "https://doi.org/10.4235/agmr.23.0071"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-122.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Five BMI entries total 150 for 74 people. Six counts run from 28 to 33 at 38.4% each. One of 13,400 bounded BMI allocations matches the printed Pearson p-value under stated assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-122.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/v16121955"
+      ]
     }
   ]
 }
