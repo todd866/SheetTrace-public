@@ -266,6 +266,13 @@ ITEMS = [
         "Figure 2c and Tables S4, S7 and S8",
         "Two treatment arms share 15 controls counted twice. Ten plotted mortality comparisons become eleven in the subgroup tables. Rounded estimates cannot identify the extra input.",
     ),
+    (
+        "ST-037",
+        "vitamin_panels",
+        "10.3389/fnut.2024.1441847 10.3389/fnut.2022.979667 10.1001/jama.2020.26848",
+        "Table 1, Figures 3, 5, 6, 11, 15 and 18",
+        "Three cohorts supply 87.8% of the lower-dose mortality weight. Regrouping changes counts. Two hospital stay rows draw from the same trial.",
+    ),
 ]
 
 

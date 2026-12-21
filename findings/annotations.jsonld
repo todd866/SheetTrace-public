@@ -547,6 +547,22 @@
         "https://doi.org/10.4014/jmb.2009.09029",
         "https://doi.org/10.1016/j.phymed.2021.153612"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-037.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three cohorts supply 87.8% of the lower-dose mortality weight. Regrouping changes counts. Two hospital stay rows draw from the same trial. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-037.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fnut.2024.1441847",
+        "https://doi.org/10.3389/fnut.2022.979667",
+        "https://doi.org/10.1001/jama.2020.26848"
+      ]
     }
   ]
 }

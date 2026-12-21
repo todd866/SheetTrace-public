@@ -544,5 +544,21 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-037",
+    "title": "How much evidence favours the lower vitamin D dose?",
+    "dois": [
+      "10.3389/fnut.2024.1441847",
+      "10.3389/fnut.2022.979667",
+      "10.1001/jama.2020.26848"
+    ],
+    "location": "Table 1, Figures 3, 5, 6, 11, 15 and 18",
+    "summary": "Three cohorts supply 87.8% of the lower-dose mortality weight. Regrouping changes counts. Two hospital stay rows draw from the same trial.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-037.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/vitamin_panels.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -470,3 +470,22 @@ theorem sameMagnitude (b c : Int) : (b-c)*(b-c) = (c-b)*(c-b) := by
   grind
 
 end SheetTrace.Cabins
+
+namespace SheetTrace.Overlap
+
+-- Partition one source population by membership in two analysis sets.
+theorem minimumShared (leftOnly rightOnly shared neither population : Nat)
+    (all : leftOnly + rightOnly + shared + neither = population) :
+    (leftOnly + shared) + (rightOnly + shared) - population ≤ shared := by
+  omega
+
+-- ST-037. The two sets are drawn from a single 240-person randomisation.
+theorem hospitalStay (leftOnly rightOnly shared neither : Nat)
+    (all : leftOnly + rightOnly + shared + neither = 240)
+    (main : leftOnly + shared = 237)
+    (follow : rightOnly + shared = 144) :
+    141 ≤ shared ∧ shared ≤ 144 := by
+  have bound := minimumShared _ _ _ _ _ all
+  omega
+
+end SheetTrace.Overlap

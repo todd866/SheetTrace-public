@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Which dose of vitamin D works better?](findings/ST-037.md) A COVID review favours lower doses. Three observational cohorts supply **87.8% of the weight** in that estimate. Among randomised trials alone, the evidence is compatible with either dose category doing better.
+
 A [COVID mortality review](findings/ST-036.md) plots **ten comparisons**. Its subgroup tables add up to **eleven**. Repeating one trial reproduces two published subgroup intervals. So does a different, hypothetical study. We show exactly what the printed numbers can settle.
 
 [One trial enrolled 408 people](findings/ST-034.md). A single lottery decided which of two hospital cabins got the treatment. Three reviews gave the trial **13% to 27% of the weight**. Removing it moved all three estimates toward no effect.
