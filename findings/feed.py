@@ -567,6 +567,13 @@ ITEMS = [
         "Figures 2 and 21, PDF pages 4 and 17",
         "The assembled device repeats in place of a labelled sequence.",
     ),
+    (
+        "ST-080",
+        "periods",
+        "10.1007/s00404-022-06838-0 10.1186/s12890-023-02643-w",
+        "Table 1 and Results, page 3 and Table 2, page 5 respectively",
+        "The significant gravidity row is described as miscarriage history. A second study has two adjusted estimates outside their intervals.",
+    ),
 ]
 
 

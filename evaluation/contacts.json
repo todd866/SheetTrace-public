@@ -1,0 +1,346 @@
+{
+    "stamp": "2026-12-21T11:05:06+00:00",
+    "papers": 25936,
+    "earlier": 13629,
+    "missing": 0,
+    "separate": {
+        "with_link": 5056,
+        "base": {
+            "histories": 2473,
+            "exposed": 1190,
+            "all": {
+                "pairs": 153,
+                "exposed": 0.036437760891770136,
+                "control": 0.04401369117131669,
+                "difference": -0.007575930279546555,
+                "opportunities": 3832,
+                "left": 6,
+                "right": 9,
+                "both": 0
+            },
+            "disjoint": {
+                "pairs": 10,
+                "exposed": 0.1,
+                "control": 0.0736842105263158,
+                "difference": 0.026315789473684202,
+                "opportunities": 407,
+                "left": 1,
+                "right": 1,
+                "both": 0
+            },
+            "secondary": {
+                "pairs": 0
+            }
+        },
+        "cross": {
+            "histories": 2456,
+            "exposed": 1153,
+            "all": {
+                "pairs": 158,
+                "exposed": 0.05573279129450016,
+                "control": 0.029962624995009204,
+                "difference": 0.025770166299490953,
+                "opportunities": 3959,
+                "left": 10,
+                "right": 7,
+                "both": 0
+            },
+            "disjoint": {
+                "pairs": 8,
+                "exposed": 0.0,
+                "control": 0.09210526315789475,
+                "difference": -0.09210526315789475,
+                "opportunities": 414,
+                "left": 0,
+                "right": 1,
+                "both": 0
+            },
+            "secondary": {
+                "pairs": 0
+            }
+        },
+        "ordering": {
+            "reps": 2000,
+            "pairs": [
+                3,
+                7.0,
+                12
+            ],
+            "difference": [
+                -0.3333333333333333,
+                0.0,
+                0.3333333333333333
+            ],
+            "below": 321,
+            "above": 642
+        }
+    },
+    "site": {
+        "with_link": 5056,
+        "base": {
+            "histories": 2498,
+            "exposed": 1206,
+            "all": {
+                "pairs": 157,
+                "exposed": 0.052635060713922564,
+                "control": 0.0336215365331079,
+                "difference": 0.019013524180814662,
+                "opportunities": 3764,
+                "left": 9,
+                "right": 7,
+                "both": 0
+            },
+            "disjoint": {
+                "pairs": 11,
+                "exposed": 0.09090909090909091,
+                "control": 0.06698564593301436,
+                "difference": 0.023923444976076548,
+                "opportunities": 428,
+                "left": 1,
+                "right": 1,
+                "both": 0
+            },
+            "secondary": {
+                "pairs": 1,
+                "exposed": 0.0,
+                "control": 0.0,
+                "difference": 0.0,
+                "opportunities": 14,
+                "left": 0,
+                "right": 0,
+                "both": 0
+            }
+        },
+        "cross": {
+            "histories": 2479,
+            "exposed": 1166,
+            "all": {
+                "pairs": 156,
+                "exposed": 0.06266839311256206,
+                "control": 0.014606289972422696,
+                "difference": 0.04806210314013937,
+                "opportunities": 3532,
+                "left": 11,
+                "right": 4,
+                "both": 0
+            },
+            "disjoint": {
+                "pairs": 9,
+                "exposed": 0.0,
+                "control": 0.08187134502923978,
+                "difference": -0.08187134502923978,
+                "opportunities": 420,
+                "left": 0,
+                "right": 1,
+                "both": 0
+            },
+            "secondary": {
+                "pairs": 0
+            }
+        }
+    },
+    "orcid": {
+        "with_link": 13321,
+        "base": {
+            "histories": 1895,
+            "exposed": 239,
+            "all": {
+                "pairs": 102,
+                "exposed": 0.114451173442974,
+                "control": 0.09091354547322356,
+                "difference": 0.02353762796975043,
+                "opportunities": 2636,
+                "left": 13,
+                "right": 10,
+                "both": 2
+            },
+            "disjoint": {
+                "pairs": 51,
+                "exposed": 0.14059756738201054,
+                "control": 0.10494370601352658,
+                "difference": 0.03565386136848395,
+                "opportunities": 1090,
+                "left": 8,
+                "right": 6,
+                "both": 1
+            },
+            "secondary": {
+                "pairs": 1,
+                "exposed": 1.0,
+                "control": 0.0,
+                "difference": 1.0,
+                "opportunities": 22,
+                "left": 1,
+                "right": 0,
+                "both": 0
+            }
+        },
+        "cross": {
+            "histories": 1715,
+            "exposed": 199,
+            "all": {
+                "pairs": 85,
+                "exposed": 0.10902437902088105,
+                "control": 0.09530938316129835,
+                "difference": 0.013714995859582704,
+                "opportunities": 2191,
+                "left": 11,
+                "right": 9,
+                "both": 2
+            },
+            "disjoint": {
+                "pairs": 46,
+                "exposed": 0.14882134135550526,
+                "control": 0.0991586427980513,
+                "difference": 0.04966269855745397,
+                "opportunities": 944,
+                "left": 8,
+                "right": 5,
+                "both": 1
+            },
+            "secondary": {
+                "pairs": 1,
+                "exposed": 1.0,
+                "control": 0.0,
+                "difference": 1.0,
+                "opportunities": 22,
+                "left": 1,
+                "right": 0,
+                "both": 0
+            }
+        },
+        "ordering": {
+            "reps": 2000,
+            "pairs": [
+                48,
+                52.0,
+                56
+            ],
+            "difference": [
+                -0.07455454185628516,
+                0.03738523614482874,
+                0.137511443089686
+            ],
+            "below": 262,
+            "above": 1738
+        }
+    },
+    "award": {
+        "with_link": 4319,
+        "base": {
+            "histories": 118,
+            "exposed": 14,
+            "all": {
+                "pairs": 4,
+                "exposed": 0.0,
+                "control": 0.0,
+                "difference": 0.0,
+                "opportunities": 101,
+                "left": 0,
+                "right": 0,
+                "both": 0
+            },
+            "disjoint": {
+                "pairs": 4,
+                "exposed": 0.0,
+                "control": 0.0,
+                "difference": 0.0,
+                "opportunities": 101,
+                "left": 0,
+                "right": 0,
+                "both": 0
+            },
+            "secondary": {
+                "pairs": 0
+            }
+        },
+        "cross": {
+            "histories": 98,
+            "exposed": 9,
+            "all": {
+                "pairs": 3,
+                "exposed": 0.0,
+                "control": 0.0,
+                "difference": 0.0,
+                "opportunities": 74,
+                "left": 0,
+                "right": 0,
+                "both": 0
+            },
+            "disjoint": {
+                "pairs": 3,
+                "exposed": 0.0,
+                "control": 0.0,
+                "difference": 0.0,
+                "opportunities": 74,
+                "left": 0,
+                "right": 0,
+                "both": 0
+            },
+            "secondary": {
+                "pairs": 0
+            }
+        }
+    },
+    "short": {
+        "histories": 2445,
+        "exposed": 1136,
+        "all": {
+            "pairs": 154,
+            "exposed": 0.06368839270450938,
+            "control": 0.036365945576471895,
+            "difference": 0.02732244712803748,
+            "opportunities": 3760,
+            "left": 11,
+            "right": 7,
+            "both": 0
+        },
+        "disjoint": {
+            "pairs": 10,
+            "exposed": 0.1,
+            "control": 0.0736842105263158,
+            "difference": 0.026315789473684202,
+            "opportunities": 448,
+            "left": 1,
+            "right": 1,
+            "both": 0
+        },
+        "secondary": {
+            "pairs": 1,
+            "exposed": 0.0,
+            "control": 0.0,
+            "difference": 0.0,
+            "opportunities": 14,
+            "left": 0,
+            "right": 0,
+            "both": 0
+        }
+    },
+    "both": {
+        "histories": 928,
+        "exposed": 359,
+        "all": {
+            "pairs": 11,
+            "exposed": 0.0,
+            "control": 0.0,
+            "difference": 0.0,
+            "opportunities": 294,
+            "left": 0,
+            "right": 0,
+            "both": 0
+        },
+        "disjoint": {
+            "pairs": 4,
+            "exposed": 0.0,
+            "control": 0.0,
+            "difference": 0.0,
+            "opportunities": 140,
+            "left": 0,
+            "right": 0,
+            "both": 0
+        },
+        "secondary": {
+            "pairs": 0
+        }
+    }
+}

@@ -1186,6 +1186,21 @@
       "target": [
         "https://doi.org/10.1016/j.ohx.2021.e00223"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The significant gravidity row is described as miscarriage history. A second study has two adjusted estimates outside their intervals. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1007/s00404-022-06838-0",
+        "https://doi.org/10.1186/s12890-023-02643-w"
+      ]
     }
   ]
 }

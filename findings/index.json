@@ -1183,5 +1183,20 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-080",
+    "title": "Which pregnancy history did the results describe?",
+    "dois": [
+      "10.1007/s00404-022-06838-0",
+      "10.1186/s12890-023-02643-w"
+    ],
+    "location": "Table 1 and Results, page 3 and Table 2, page 5 respectively",
+    "summary": "The significant gravidity row is described as miscarriage history. A second study has two adjusted estimates outside their intervals.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/periods.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

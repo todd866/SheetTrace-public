@@ -83,6 +83,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-077](ST-077.md) | Identical charts and two selection totals | Which denominator supports the percentages? |
 | [ST-078](ST-078.md) | One diagram for direct and indirect effects | Did both procedures yield the same links? |
 | [ST-079](ST-079.md) | The missing prototype sequence | Which figure shows the individual panels? |
+| [ST-080](ST-080.md) | Two checks from matched institutional histories | Which pregnancy history does the reported comparison support? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
