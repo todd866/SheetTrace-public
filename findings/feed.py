@@ -854,6 +854,13 @@ ITEMS = [
         "Outcome 10 and adverse events, all-cause mortality",
         "Two fields labelled 28 days report zero and two deaths among ten people. Only the survival outcome specifies plasma administration as time zero.",
     ),
+    (
+        "ST-121",
+        "ordinal_groups",
+        "10.4235/agmr.23.0071",
+        "Results and Tables 1 and 2, diabetes and solid cancer",
+        "The diabetes total of 267 is the complement of the 106 cases in the outcome groups. The grouped counts recover the crude odds ratio and both limits. Solid cancer totals zero versus 29.",
+    ),
 ]
 
 

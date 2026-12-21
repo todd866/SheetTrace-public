@@ -1759,5 +1759,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-121",
+    "title": "Did 71% or 28% of the cohort have diabetes?",
+    "dois": [
+      "10.4235/agmr.23.0071"
+    ],
+    "location": "Results and Tables 1 and 2, diabetes and solid cancer",
+    "summary": "The diabetes total of 267 is the complement of the 106 cases in the outcome groups. The grouped counts recover the crude odds ratio and both limits. Solid cancer totals zero versus 29.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-121.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/ordinal_groups.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

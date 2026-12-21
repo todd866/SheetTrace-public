@@ -1761,6 +1761,20 @@
       "target": [
         "https://clinicaltrials.gov/study/NCT04340050"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-121.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The diabetes total of 267 is the complement of the 106 cases in the outcome groups. The grouped counts recover the crude odds ratio and both limits. Solid cancer totals zero versus 29. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-121.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.4235/agmr.23.0071"
+      ]
     }
   ]
 }
