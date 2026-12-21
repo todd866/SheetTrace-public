@@ -2145,6 +2145,22 @@
         "https://doi.org/10.3389/fendo.2025.1467303",
         "https://doi.org/10.1038/s41598-025-34514-1"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-148.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "One denominator counts 185 specimens from 125 participant labels. Two reports share 64 exact antibody profiles and contribute separate rows in three pooled estimates. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-148.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s13643-024-02597-y",
+        "https://doi.org/10.1038/s41467-021-22034-1",
+        "https://doi.org/10.3389/fimmu.2021.708523"
+      ]
     }
   ]
 }

@@ -32,6 +32,7 @@ lean FisherTails.lean
 lean Discharge.lean
 lean Comorbidity.lean
 lean TimeOrigin.lean
+lean ResponseUnits.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

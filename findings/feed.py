@@ -1043,6 +1043,13 @@ ITEMS = [
         "Kidney and diabetes matched workbooks, hypertension Discussion refs 28 and 30",
         "The matched samples share 41 exact laboratory profiles across 19 columns. The studies use different comparators.",
     ),
+    (
+        "ST-148",
+        "response_units",
+        "10.1186/s13643-024-02597-y 10.1038/s41467-021-22034-1 10.3389/fimmu.2021.708523",
+        "Methods, Table 1 and appendix Figures S4, S6 and S7",
+        "One denominator counts 185 specimens from 125 participant labels. Two reports share 64 exact antibody profiles and contribute separate rows in three pooled estimates.",
+    ),
 ]
 
 
@@ -1069,7 +1076,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

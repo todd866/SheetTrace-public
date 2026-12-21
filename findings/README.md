@@ -151,6 +151,7 @@ These records describe published numbers and figures. They leave the cause open.
 | [ST-145](ST-145.md) | A repeated microscopy field in Figure 4 | Which tissue do panels c and f show? |
 | [ST-146](ST-146.md) | Four displaced p-values in a sepsis study | Which condition met the model screening threshold? |
 | [ST-147](ST-147.md) | Overlap in two matched COVID-19 samples | Which reports provide independent evidence? |
+| [ST-148](ST-148.md) | Repeated specimens in three antibody estimates | Are we counting people, samples or tests? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

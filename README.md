@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[How many people are in the denominator?](findings/ST-148.md) A COVID-19 antibody review counts 185 samples from 125 participant labels. We traced the repeated measurements into three pooled estimates.
+
 [How many independent cohorts are behind ten papers?](findings/ST-147.md) Two COVID-19 studies share 41 exact laboratory profiles. A later paper cites both together. The studies used different comparators.
 
 [Which condition passed the regression screen?](findings/ST-146.md) A sepsis study singles out hypertension. The reported p-value matches the diabetes counts one row above.

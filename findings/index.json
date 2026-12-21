@@ -2143,5 +2143,21 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-148",
+    "title": "How many people are in the denominator?",
+    "dois": [
+      "10.1186/s13643-024-02597-y",
+      "10.1038/s41467-021-22034-1",
+      "10.3389/fimmu.2021.708523"
+    ],
+    "location": "Methods, Table 1 and appendix Figures S4, S6 and S7",
+    "summary": "One denominator counts 185 specimens from 125 participant labels. Two reports share 64 exact antibody profiles and contribute separate rows in three pooled estimates.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-148.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/response_units.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
