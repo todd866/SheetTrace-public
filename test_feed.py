@@ -42,3 +42,12 @@ class PublicFeed(unittest.TestCase):
             d = feed.compare(p)
             self.assertEqual(d["external_dois"], 1)
             self.assertEqual(set(d["shared"].values()), {"ST-001"})
+
+    def test_multiple_findings_per_doi(self):
+        with tempfile.TemporaryDirectory() as path:
+            p = Path(path) / "links.csv"
+            doi = "10.1371/journal.pone.0344866"
+            p.write_text("doi\n" + doi + "\n")
+            d = feed.compare(p)
+            self.assertEqual(d["shared"][doi], "ST-025")
+            self.assertEqual(d["shared_all"][doi], ["ST-018", "ST-025"])

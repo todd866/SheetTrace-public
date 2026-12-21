@@ -360,6 +360,22 @@
         "https://doi.org/10.1371/journal.pone.0302977.s015",
         "https://doi.org/10.1371/journal.pone.0302977.s020"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-025.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two subsets share 1,231 records. Ventilated patients were younger before weighting in both releases. Comparator availability changes with the precision of matching. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-025.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0293476",
+        "https://doi.org/10.1186/s12877-024-05411-5",
+        "https://doi.org/10.1371/journal.pone.0344866"
+      ]
     }
   ]
 }

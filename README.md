@@ -4,6 +4,8 @@
 
 A [COVID-19 metabolomics study](findings/ST-024.md) lists 96 people with severe or critical illness. Their 50 measurements form just 24 distinct profiles. Our random forest classified **92.4%** of held-out rows correctly. When we kept identical profiles together so the model had to classify unfamiliar profiles, accuracy fell to **50.5%**.
 
+In a [Bogotá ventilation study](findings/ST-025.md), 41 people have no opposite-treatment comparator when we match on sex, age decade and admission oxygenation band. Require the same recorded age and the count rises to 308. A calculation that preserves broad treatment rates but redistributes treatment labels predicts about 299.
+
 A COVID-19 trial announcement reports **50%, 71% and 100% protection** as the minimum treatment duration increases. The last comparison leaves out 37 people, including half the events. [Who would have stayed on either treatment?](findings/ST-023.md)
 
 A [study of 551 critically ill patients](findings/ST-022.md) reports zero strokes on standard dosing and nine on higher doses. Both estimated hazard ratios are below one. Can the stated model yield those estimates? We can answer that question without a single event date. The study was a [matched control in our coauthorship analysis](evaluation/NETWORK.md).

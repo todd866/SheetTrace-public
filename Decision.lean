@@ -299,3 +299,20 @@ theorem unavoidable (a b c d e : Bool) :
 theorem unseen : 6*3*100 + 12*4*10 + 6*5*1 = 2310 := by decide
 
 end SheetTrace.Profiles
+
+namespace SheetTrace.Comparators
+
+-- An opposite-treatment record in a fine cell remains one after coarsening.
+def supported {Record Key : Type} (records : List Record) (measure : Record → Key)
+    (treated : Record → Bool) (r : Record) : Prop :=
+  ∃ s ∈ records, measure s = measure r ∧ treated s ≠ treated r
+
+theorem refinement {Record Fine Coarse : Type} (records : List Record)
+    (measure : Record → Fine) (merge : Fine → Coarse)
+    (treated : Record → Bool) (r : Record) :
+    supported records measure treated r →
+      supported records (merge ∘ measure) treated r := by
+  rintro ⟨s, member, same, other⟩
+  exact ⟨s, member, congrArg merge same, other⟩
+
+end SheetTrace.Comparators

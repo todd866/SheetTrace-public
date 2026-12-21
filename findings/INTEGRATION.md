@@ -15,3 +15,5 @@ The Observatory toolkit has its own [run importer](https://github.com/The-Metasc
 Edit the reviewed Markdown note and the corresponding item in feed.py, then run `python findings/feed.py` and `python findings/feed.py --check`. Keep the record ID when publishing a correction. Update the date, summary and history together. Independent reviewers should inspect the original material before forwarding a finding. Avoid inferring intent or identity from a matching value.
 
 Registry-only records carry trial identifiers in the JSON trials field and target ClinicalTrials.gov in Web Annotations. The DOI crosswalk omits these records.
+
+For a DOI discussed in multiple records, the comparison returns every matching record ID in shared_all. The legacy shared field retains the last matching record ID.

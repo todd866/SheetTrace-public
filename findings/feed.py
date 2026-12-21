@@ -182,6 +182,13 @@ ITEMS = [
         "Section 3.3.2.2, Table 2, S1 and S6 Tables",
         "Among 96 severe or critical entries, 24 distinct metabolite profiles remain. Our random forest averaged 92.4% accuracy splitting rows and 50.5% holding profiles together. Original folds unknown.",
     ),
+    (
+        "ST-025",
+        "support",
+        "10.1371/journal.pone.0293476 10.1186/s12877-024-05411-5 10.1371/journal.pone.0344866",
+        "Cohort supplements, ventilation Results and Figure 1",
+        "Two subsets share 1,231 records. Ventilated patients were younger before weighting in both releases. Comparator availability changes with the precision of matching.",
+    ),
 ]
 
 
@@ -263,7 +270,10 @@ def render():
 
 
 def compare(path):
-    ours = {d: r["id"] for r in records() for d in r["dois"]}
+    ours = {}
+    for record in records():
+        for doi in record["dois"]:
+            ours.setdefault(normalize(doi), []).append(record["id"])
     with path.open(encoding="utf-8-sig", newline="") as f:
         rows = csv.DictReader(f)
         if "doi" not in (rows.fieldnames or []):
@@ -272,7 +282,8 @@ def compare(path):
         return dict(
             same_header=rows.fieldnames == FIELDS,
             external_dois=len(ids),
-            shared={d: ours[d] for d in sorted(ours.keys() & ids)},
+            shared={d: ours[d][-1] for d in sorted(ours.keys() & ids)},
+            shared_all={d: ours[d] for d in sorted(ours.keys() & ids)},
         )
 
 

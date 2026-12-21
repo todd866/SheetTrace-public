@@ -28,6 +28,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-022](ST-022.md) | Zero reference strokes and two finite hazard ratios | Which stroke events and model produced these estimates? |
 | [ST-023](ST-023.md) | Four of four drug events disappear after restricting treatment duration | Who would continue on either assignment? |
 | [ST-024](ST-024.md) | 96 severe or critical entries share 24 metabolite profiles | Were repeated profiles separated across validation folds? |
+| [ST-025](ST-025.md) | Two analyses share 1,231 rows and disagree on 247 diabetes indicators | Which measurements define a comparable patient? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
