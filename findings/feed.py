@@ -574,6 +574,13 @@ ITEMS = [
         "Table 1 and Results, page 3 and Table 2, page 5 respectively",
         "The significant gravidity row is described as miscarriage history. A second study has two adjusted estimates outside their intervals.",
     ),
+    (
+        "ST-081",
+        "cova",
+        "10.1016/j.eclinm.2023.102383",
+        "Methods page 5, Table 2 page 9 and Supplementary Figure S2",
+        "Three participants are mentioned for missing data. With observed binary outcomes fixed, the primary means require at least five participants overall and seven across disjoint protocol groups under common coding.",
+    ),
 ]
 
 

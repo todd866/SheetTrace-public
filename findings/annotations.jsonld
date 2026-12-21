@@ -1201,6 +1201,20 @@
         "https://doi.org/10.1007/s00404-022-06838-0",
         "https://doi.org/10.1186/s12890-023-02643-w"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three participants are mentioned for missing data. With observed binary outcomes fixed, the primary means require at least five participants overall and seven across disjoint protocol groups under common coding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.eclinm.2023.102383"
+      ]
     }
   ]
 }

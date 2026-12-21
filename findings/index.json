@@ -1198,5 +1198,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-081",
+    "title": "How many outcomes were imputed in COVA?",
+    "dois": [
+      "10.1016/j.eclinm.2023.102383"
+    ],
+    "location": "Methods page 5, Table 2 page 9 and Supplementary Figure S2",
+    "summary": "Three participants are mentioned for missing data. With observed binary outcomes fixed, the primary means require at least five participants overall and seven across disjoint protocol groups under common coding.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cova.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
