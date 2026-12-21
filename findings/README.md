@@ -53,6 +53,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-047](ST-047.md) | Five adjusted survival estimates recur in a study with seven deaths. | Which fitted models produced the estimates and p values? |
 | [ST-048](ST-048.md) | A vascular predictor row repeats across four models. | Which comparison gave the reported mortality p value? |
 | [ST-049](ST-049.md) | Identical recovery estimates change dose and sex labels. | How were the categories and outcome coded? |
+| [ST-050](ST-050.md) | 24 of 28 mortality estimates and intervals match across two hospitals. | Which patients contributed to the later estimates? |
+| [ST-051](ST-051.md) | Two analyses of one cohort enter a cardiovascular review. | How much influence does the overlap have? |
+| [ST-052](ST-052.md) | Four psychiatric admission estimates change labels between Geneva and Bologna. | Which observations and model produced the intervals? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

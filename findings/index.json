@@ -738,5 +738,49 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-050",
+    "title": "Different cardiac cohorts, 24 matching mortality estimates",
+    "dois": [
+      "10.1155/2021/3440714",
+      "10.3390/v14102149"
+    ],
+    "location": "Tables 1 and 3 in the first paper, Tables 2 and 3 in the second",
+    "summary": "Two reports describing 157 and 500 patients share 24 of 28 univariable odds ratios and both limits. The same printed severity statistic fits only the first displayed count table.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-050.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cardiac_tables.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-051",
+    "title": "Two mortality estimates from one Valladolid cohort",
+    "dois": [
+      "10.1186/s12889-021-11051-w"
+    ],
+    "location": "Table 1 and Figure 2A",
+    "summary": "Two reports of 576 consecutive admissions with the same dates, hospital and protocol each receive 0.9% weight. Omitting either changes the reconstructed pooled odds ratio by about 0.002.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-051.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/valladolid.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-052",
+    "title": "Four psychiatric admission estimates recur under different labels",
+    "dois": [
+      "10.3390/ijerph18031174",
+      "10.5498/wjp.v11.i11.1095"
+    ],
+    "location": "Geneva Table 2 and Bologna Tables 3 and 5",
+    "summary": "Four odds ratios and intervals recur across different predictors. With ordinary binary logistic Wald intervals, each requires more observations than the corresponding listed admissions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-052.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/admission_precision.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

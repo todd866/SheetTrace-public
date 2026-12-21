@@ -741,6 +741,50 @@
         "https://doi.org/10.3390/jcm12062242",
         "https://doi.org/10.3389/fpubh.2025.1460324"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-050.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two reports describing 157 and 500 patients share 24 of 28 univariable odds ratios and both limits. The same printed severity statistic fits only the first displayed count table. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-050.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1155/2021/3440714",
+        "https://doi.org/10.3390/v14102149"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-051.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two reports of 576 consecutive admissions with the same dates, hospital and protocol each receive 0.9% weight. Omitting either changes the reconstructed pooled odds ratio by about 0.002. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-051.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12889-021-11051-w"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-052.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Four odds ratios and intervals recur across different predictors. With ordinary binary logistic Wald intervals, each requires more observations than the corresponding listed admissions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-052.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/ijerph18031174",
+        "https://doi.org/10.5498/wjp.v11.i11.1095"
+      ]
     }
   ]
 }

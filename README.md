@@ -2,11 +2,26 @@
 
 **What clinical decision can the evidence support?**
 
-[How much can seven deaths tell us?](findings/ST-047.md) Five adjusted hazard ratios and intervals recur in a second study. Three describe different predictors. Under standard Cox Wald assumptions, the reported precision for one of them would require **at least 36 deaths in a study of 26 people**.
+Two studies report **157 and 500 patients**. [Their mortality tables](findings/ST-050.md) share 24 of 28 odds ratios and both confidence limits, including every laboratory row. The same severity statistic appears beside different counts. Only one set of counts reproduces it.
 
 [What would a trial have to report?](findings/ST-043.md#what-would-the-trial-have-to-report) Two possible follow-ups give **52 deaths among 152 people** and opposite answers about which arm had lower mortality. A Lean proof identifies exactly which totals leave the answer open.
 
-[What survives a retraction?](findings/ST-045.md) Removing one study changes a pooled hazard ratio from **0.55 (0.34–0.90) to 0.78 (0.59–1.02)**. The subgroup that gave the study 76.5% of its weight still has an interval below 1.
+SheetTrace checks the numbers behind clinical claims and asks what a decision system could infer from them. Each record links to the evidence, the calculation and the question that remains open.
+
+[Browse all findings](findings/README.md) · [Medical AI evaluation](evaluation/README.md) · [Matched publication histories](evaluation/NETWORK.md)
+
+## When does a discrepancy change the answer?
+
+| Check | Result |
+|---|---|
+| [Remove a retracted study](findings/ST-045.md) | The pooled hazard ratio moves from 0.55 (0.34–0.90) to 0.78 (0.59–1.02). |
+| [Count a Spanish cohort once](findings/ST-051.md) | The pooled odds ratio changes by about 0.002. |
+| [Check the precision of a psychiatric admission model](findings/ST-052.md) | One interval needs at least 805 observations under ordinary binary logistic Wald assumptions. The listed comparison periods account for 259 admissions. |
+| [Check a survival model against seven deaths](findings/ST-047.md) | One adjusted result would require at least 36 deaths under the stated model assumptions. |
+| [Compare two national recovery reports](findings/ST-049.md) | Three estimates and their reference category shift by one vaccine dose. |
+
+<details>
+<summary>More investigations and sensitivity analyses</summary>
 
 [One trial, two possible answers](findings/ST-043.md). The published day-60 counts allow a mortality difference from **−29.3 to +6.2 percentage points**. Across the same possibilities the [pooled estimate](findings/ST-042.md) stays on one side of the null.
 
@@ -61,6 +76,8 @@ In a [Bogotá COVID-19 study](findings/ST-018.md), 65.3% of patients who receive
 The spreadsheet records oxygenation on admission, at diagnosis and at its lowest point. Two patients can have identical values for all three, yet one reached that low before intubation and the other afterwards. [The Lean proof](Decision.lean) shows exactly which distinction disappears.
 
 The same study reports 26 patients with diabetes. We matched every record to the earlier cohort and found 304 flagged for diabetes. The published counts match the malignancy field in both survival groups. [See the comparison](findings/ST-018.md) · [Inspect the calculation](findings/checks/bogota.py)
+
+</details>
 
 ## How many observations support a result?
 

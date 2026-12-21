@@ -357,6 +357,27 @@ ITEMS = [
         "Tables 2 and 5 of both reports",
         "Three pairs of estimates and the reference category shift by one dose between two national reports. An adjusted odds ratio of 0.72 changes sex labels.",
     ),
+    (
+        "ST-050",
+        "cardiac_tables",
+        "10.1155/2021/3440714 10.3390/v14102149",
+        "Tables 1 and 3 in the first paper, Tables 2 and 3 in the second",
+        "Two reports describing 157 and 500 patients share 24 of 28 univariable odds ratios and both limits. The same printed severity statistic fits only the first displayed count table.",
+    ),
+    (
+        "ST-051",
+        "valladolid",
+        "10.1186/s12889-021-11051-w",
+        "Table 1 and Figure 2A",
+        "Two reports of 576 consecutive admissions with the same dates, hospital and protocol each receive 0.9% weight. Omitting either changes the reconstructed pooled odds ratio by about 0.002.",
+    ),
+    (
+        "ST-052",
+        "admission_precision",
+        "10.3390/ijerph18031174 10.5498/wjp.v11.i11.1095",
+        "Geneva Table 2 and Bologna Tables 3 and 5",
+        "Four odds ratios and intervals recur across different predictors. With ordinary binary logistic Wald intervals, each requires more observations than the corresponding listed admissions.",
+    ),
 ]
 
 

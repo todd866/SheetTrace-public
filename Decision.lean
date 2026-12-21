@@ -665,3 +665,33 @@ theorem total (ps : List Rat) :
     grind
 
 end SheetTrace.EventInformation
+
+namespace SheetTrace.Cardiac
+
+-- For a/b rounded to three decimal places, permit both half-unit ties.
+def fits (a b target : Nat) : Bool :=
+  decide (0 < b ∧ (2*target-1)*b ≤ 2000*a ∧ 2000*a ≤ (2*target+1)*b)
+
+-- i of 43 discharges are in the first group; deaths fill the remaining cells.
+def possible (n m target : Nat) : Bool :=
+  (List.range 44).any fun i =>
+    let j := 43-i
+    let a := (n-i)*j
+    let b := (m-j)*i
+    i < n && j < m && (fits a b target || fits b a target)
+
+theorem sexMargins : possible 351 149 618 = false := by decide
+theorem severityMargins : possible 467 33 2621 = false := by decide
+
+end SheetTrace.Cardiac
+
+namespace SheetTrace.EventInformation
+-- In ordinary logistic regression with an intercept the information
+-- after nuisance adjustment cannot exceed the weighted residual sum
+-- for the constant prediction 1/2 of a zero-one predictor.
+theorem centeredBinary (ps : List Rat) (info : Rat)
+    (residual : 4*info ≤ (ps.map (fun p => p*(1-p))).sum) :
+    16*info ≤ (ps.length : Rat) := by
+  have h := total ps
+  grind
+end SheetTrace.EventInformation
