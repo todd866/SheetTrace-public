@@ -2042,6 +2042,21 @@
       "target": [
         "https://doi.org/10.7759/cureus.14279"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Alpha D28 and Delta D28 controls share a microscopic field. The same region also appears in an earlier Alpha panel. The correct assignment needs verification. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fimmu.2022.1025500",
+        "https://doi.org/10.3390/vaccines10030435"
+      ]
     }
   ]
 }

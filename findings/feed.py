@@ -994,6 +994,13 @@ ITEMS = [
         "Figure 5 and the Mei and Zhou source tables",
         "Two rows carrying 78.5% of the mortality analysis match admission laboratory counts. Zhou separately reports different chronic kidney disease counts. Excluding both widens the interval from 3.27–9.54 to 1.58–15.99.",
     ),
+    (
+        "ST-141",
+        "control_fields",
+        "10.3389/fimmu.2022.1025500 10.3390/vaccines10030435",
+        "Figure 2 in both papers, especially panels C and E in the later paper",
+        "Alpha D28 and Delta D28 controls share a microscopic field. The same region also appears in an earlier Alpha panel. The correct assignment needs verification.",
+    ),
 ]
 
 

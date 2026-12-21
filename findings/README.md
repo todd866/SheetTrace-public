@@ -1,6 +1,6 @@
 # Reproducible observations
 
-These records describe published numbers. They leave the cause open. We have no basis for assigning intent or estimating how often these issues occur across research. The selection was exploratory and followed several rounds of screening.
+These records describe published numbers and figures. They leave the cause open. We have no basis for assigning intent or estimating how often these issues occur across research. The selection was exploratory and followed several rounds of screening.
 
 | Record | What can be checked | Open question |
 |---|---|---|
@@ -144,6 +144,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-138](ST-138.md) | RECOVER-SUS baseline symptoms | A repeated pair of counts reverses the ordering relative to the unique Pearson-compatible split. |
 | [ST-139](ST-139.md) | Cardiac and kidney injury | Two complications share the same subgroup counts. Neither p-value follows from the printed split. |
 | [ST-140](ST-140.md) | Chronic kidney disease and COVID-19 mortality | The pooled arithmetic reproduces, but two influential rows match laboratory categories. |
+| [ST-141](ST-141.md) | Overlapping tissue under Alpha and Delta headings | Which control does the field represent? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
