@@ -840,6 +840,13 @@ ITEMS = [
         "Tables 2 and 5",
         "The admission groups give eight cases of bilateral pneumonia. The overall cell gives 25.",
     ),
+    (
+        "ST-119",
+        "diabetes_pair",
+        "10.3390/microorganisms12112149",
+        "Table 1, diabetes by HIV status",
+        "The two papers report identical diabetes fractions. The later p-value does not follow from the printed counts or any counts consistent with its percentages under three standard tests.",
+    ),
 ]
 
 

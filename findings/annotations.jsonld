@@ -1733,6 +1733,20 @@
       "target": [
         "https://doi.org/10.3390/jcm14145136"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-119.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The two papers report identical diabetes fractions. The later p-value does not follow from the printed counts or any counts consistent with its percentages under three standard tests. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-119.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/microorganisms12112149"
+      ]
     }
   ]
 }

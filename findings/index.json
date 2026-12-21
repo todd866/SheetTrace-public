@@ -1730,5 +1730,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-119",
+    "title": "Same diabetes counts, different percentages and tests",
+    "dois": [
+      "10.3390/microorganisms12112149"
+    ],
+    "location": "Table 1, diabetes by HIV status",
+    "summary": "The two papers report identical diabetes fractions. The later p-value does not follow from the printed counts or any counts consistent with its percentages under three standard tests.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-119.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/diabetes_pair.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

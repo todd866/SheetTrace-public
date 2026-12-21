@@ -122,6 +122,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-116](ST-116.md) | Critical care biomarkers | Which side of the threshold was counted? |
 | [ST-117](ST-117.md) | C-reactive protein | How many measurements were below four? |
 | [ST-118](ST-118.md) | Pregnancy cohort | Was the frequency 3.2% or 10.0%? |
+| [ST-119](ST-119.md) | Diabetes in COVID-19 admissions | Which test and denominators give .003? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
