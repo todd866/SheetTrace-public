@@ -236,5 +236,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-017",
+    "title": "What can a count of near-miss reports tell us?",
+    "dois": [
+      "10.1177/23779608261504114"
+    ],
+    "location": "Methods, Results, Tables 3 and 4",
+    "summary": "Under conventional two-predictor ordinary least squares, the reported standardized slopes, R-squared and sample limit imply an absolute burnout t statistic at most 5.405. Table 4 prints 5.88 in magnitude.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-017.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/burnout.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

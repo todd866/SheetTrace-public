@@ -14,6 +14,8 @@ A [120-patient mortality study](findings/ST-016.md) reports 92.31% sensitivity f
 
 ## Can a result answer the clinical question?
 
+Do fewer near-miss reports imply less willingness to report? A [study of 180 nurses](findings/ST-017.md) measured reports submitted. The number of opportunities to report could change the answer.
+
 In a [61-person trial](findings/ST-015.md), two tables assign the same means to opposite treatment groups. The reported difference grows from 1.9 to 6.7 ventilation-free days as the analysis narrows to 28 people. How much came from changing the sample?
 
 Where did [WHO’s 2.8 hours per day](PRONING.md) come from? We traced the practical target and the intubation estimate separately.

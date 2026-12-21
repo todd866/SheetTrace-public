@@ -113,3 +113,18 @@ theorem scaledRates :
     12*(36+42) = 36*(12+14) ∧ 33*(99+3) = 99*(33+1) := by decide
 
 end SheetTrace.Severity
+
+namespace SheetTrace.Reporting
+
+-- Same count pair, opposite rankings of the fraction of opportunities reported.
+theorem countsDoNotRank :
+    ¬ ∃ rank : Nat → Nat → Bool, ∀ a b m n : Nat,
+      0 < a → 0 < b → a ≤ m → b ≤ n → rank a b = decide (a*n > b*m) := by
+  rintro ⟨rank, ok⟩
+  have x := ok 20 30 25 100 (by decide) (by decide) (by decide) (by decide)
+  have y := ok 20 30 100 40 (by decide) (by decide) (by decide) (by decide)
+  change rank 20 30 = true at x
+  change rank 20 30 = false at y
+  simp [x] at y
+
+end SheetTrace.Reporting

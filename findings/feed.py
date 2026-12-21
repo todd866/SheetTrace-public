@@ -126,6 +126,13 @@ ITEMS = [
         "First report Tables 1 and 4–6, second report Tables 1–2",
         "The first report describes mortality curves for 120 patients. Exact binomial intervals fit 13 deaths and 47 survivors. Its Pearson table also fits 60 observations. The analysis populations remain unresolved.",
     ),
+    (
+        "ST-017",
+        "burnout",
+        "10.1177/23779608261504114",
+        "Methods, Results, Tables 3 and 4",
+        "Under conventional two-predictor ordinary least squares, the reported standardized slopes, R-squared and sample limit imply an absolute burnout t statistic at most 5.405. Table 4 prints 5.88 in magnitude.",
+    ),
 ]
 
 

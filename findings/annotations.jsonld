@@ -240,6 +240,20 @@
         "https://doi.org/10.2144/fsoa-2022-0082",
         "https://doi.org/10.3389/fimmu.2023.1145840"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-017.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Under conventional two-predictor ordinary least squares, the reported standardized slopes, R-squared and sample limit imply an absolute burnout t statistic at most 5.405. Table 4 prints 5.88 in magnitude. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-017.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1177/23779608261504114"
+      ]
     }
   ]
 }
