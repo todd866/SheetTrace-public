@@ -1,5 +1,9 @@
 # SheetTrace
 
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) · [Upstream text](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
+
+The NC stands for No Claude. Commercial use is allowed subject to the licence, including its Anthropic exclusion and redistribution conditions.
+
 A local research-integrity toolkit for checking numerical reuse in published spreadsheets. It answers two narrow questions. Do different columns contain the same ordered sequence? Do two aligned series differ mostly by a constant scale factor?
 
 [Read the first audit](FINDINGS.md) · [Propose a test or discuss a failure mode](https://github.com/todd866/SheetTrace-public/discussions) · [Contribute a synthetic case](CONTRIBUTING.md)
