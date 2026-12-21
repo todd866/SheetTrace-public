@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A [study of 551 critically ill patients](findings/ST-022.md) reports zero strokes on standard dosing and nine on higher doses. Both estimated hazard ratios are below one. Can the stated model yield those estimates? We can answer that question without a single event date. The study was a [matched control in our coauthorship analysis](evaluation/NETWORK.md).
+
 A [COVID-19 trial](findings/ST-021.md) reports 14 days of cough scores. Keep every daily score fixed and change only which scores belong to the same person. The average difference stays at −0.48 points. One possible set of diaries gives a 95% interval from −2.18 to +1.22, another from −0.75 to −0.22. [How the trial entered the screen](evaluation/TRAJECTORIES.md)
 
 A [guideline calculation](findings/ST-020.md) needs to know how often patients bleed in the 35 days after leaving hospital. The trial started counting in hospital. Keep every bleed on the same date and change only the discharge dates. The estimated balance of benefit and harm can switch signs.

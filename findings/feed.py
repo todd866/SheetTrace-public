@@ -161,6 +161,13 @@ ITEMS = [
         "Active COVID-19 cohort, Table 1 and Figure 2C, NCT04824365 outcome 7 and protocol section 18.2",
         "With a decimal correction hypothesis, an independent-observation calculation reproduces the cough statistic. Identical daily distributions permit different participant-level intervals.",
     ),
+    (
+        "ST-022",
+        "stroke",
+        "10.3389/fcvm.2022.978420",
+        "Methods and Table 3, panels A and B",
+        "Zero reference strokes preclude two identified finite contrasts under an ordinary categorical Cox fit to the displayed events. Two other interval entries need reconciliation.",
+    ),
 ]
 
 

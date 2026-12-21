@@ -316,6 +316,20 @@
       "target": [
         "https://doi.org/10.31488/EJRM.121"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-022.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Zero reference strokes preclude two identified finite contrasts under an ordinary categorical Cox fit to the displayed events. Two other interval entries need reconciliation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-022.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fcvm.2022.978420"
+      ]
     }
   ]
 }

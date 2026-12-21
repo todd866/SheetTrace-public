@@ -235,3 +235,17 @@ theorem welchBound (a b : Int) :
       grind
   grind
 end SheetTrace.Diary
+
+namespace SheetTrace.Stroke
+
+-- Cross-products for one event term after scaling both non-reference hazards.
+-- a is event weight, b total non-reference risk, r reference risk.
+theorem rising (a b r c : Nat) (ha : 0 < a) (hr : 0 < r) (hc : 1 < c) :
+    a * (r + c*b) < c*a * (r + b) := by
+  have h := Nat.mul_lt_mul_of_pos_right hc (Nat.mul_pos ha hr)
+  grind
+
+theorem flat (a b c : Nat) : a * (0 + c*b) = c*a * (0 + b) := by
+  grind
+
+end SheetTrace.Stroke

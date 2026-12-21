@@ -18,6 +18,8 @@ A larger model given only the same summary cannot distinguish the two histories 
 
 [When do the 35 days start?](../findings/ST-020.md) gives a worked example. Even retaining the day of every event can lose the answer to a question about events after discharge.
 
+[Do reporting discrepancies recur across coauthor networks?](NETWORK.md) compares two ways of following a published result into other papers.
+
 ## Three studies
 
 1. [Outcome priority](SELECTION.md) asks whether simpler schedules have higher status in registry records. A schedule is a proxy for how observations are described. It cannot establish biological complexity.
