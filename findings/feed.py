@@ -812,6 +812,34 @@ ITEMS = [
         "Tables 1–3, study 7 and source Table 3",
         "The review reports ICU admission by condition under headings for condition prevalence by severity. Transposition preserves the odds ratio and Peto inputs.",
     ),
+    (
+        "ST-115",
+        "partition_witnesses",
+        "10.1016/j.heliyon.2024.e39044",
+        "Tables 5–1 and 5–2",
+        "Two subgroup counts and the survival table support 54 deaths among 75 ventilated patients. The overall cell gives 31.",
+    ),
+    (
+        "ST-116",
+        "partition_witnesses",
+        "10.3390/v13122445",
+        "Table 1, two hemoglobin thresholds",
+        "Two published totals equal the complements of the subgroup counts. The reported tests fit both orientations.",
+    ),
+    (
+        "ST-117",
+        "partition_witnesses",
+        "10.3389/fpubh.2022.925519",
+        "Table 3, C-reactive protein",
+        "The total column gives ten of 45 values below four. The median requires at least 23 and the subgroups give 28.",
+    ),
+    (
+        "ST-118",
+        "partition_witnesses",
+        "10.3390/jcm14145136",
+        "Tables 2 and 5",
+        "The admission groups give eight cases of bilateral pneumonia. The overall cell gives 25.",
+    ),
 ]
 
 

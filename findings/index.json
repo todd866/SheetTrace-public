@@ -1674,5 +1674,61 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-115",
+    "title": "Was 30-day mortality 41% or 72% among ventilated patients?",
+    "dois": [
+      "10.1016/j.heliyon.2024.e39044"
+    ],
+    "location": "Tables 5–1 and 5–2",
+    "summary": "Two subgroup counts and the survival table support 54 deaths among 75 ventilated patients. The overall cell gives 31.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-115.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/partition_witnesses.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-116",
+    "title": "Two biomarker totals count the opposite group",
+    "dois": [
+      "10.3390/v13122445"
+    ],
+    "location": "Table 1, two hemoglobin thresholds",
+    "summary": "Two published totals equal the complements of the subgroup counts. The reported tests fit both orientations.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-116.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/partition_witnesses.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-117",
+    "title": "A median below four with only ten of 45 values below four",
+    "dois": [
+      "10.3389/fpubh.2022.925519"
+    ],
+    "location": "Table 3, C-reactive protein",
+    "summary": "The total column gives ten of 45 values below four. The median requires at least 23 and the subgroups give 28.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-117.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/partition_witnesses.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-118",
+    "title": "Eight or 25 cases of bilateral pneumonia?",
+    "dois": [
+      "10.3390/jcm14145136"
+    ],
+    "location": "Tables 2 and 5",
+    "summary": "The admission groups give eight cases of bilateral pneumonia. The overall cell gives 25.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-118.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/partition_witnesses.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

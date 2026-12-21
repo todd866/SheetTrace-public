@@ -118,6 +118,10 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-112](ST-112.md) | Thoracic cancer registry | Which prevalence should be extracted? |
 | [ST-113](ST-113.md) | Myocarditis cohort | Which count agrees with the reported 15.7%? |
 | [ST-114](ST-114.md) | COVID-19 meta-analysis | Which question does the denominator answer? |
+| [ST-115](ST-115.md) | Omicron pneumonia | Was 30-day mortality 41% or 72%? |
+| [ST-116](ST-116.md) | Critical care biomarkers | Which side of the threshold was counted? |
+| [ST-117](ST-117.md) | C-reactive protein | How many measurements were below four? |
+| [ST-118](ST-118.md) | Pregnancy cohort | Was the frequency 3.2% or 10.0%? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

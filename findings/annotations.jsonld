@@ -1677,6 +1677,62 @@
       "target": [
         "https://doi.org/10.14740/jocmr4218"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-115.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two subgroup counts and the survival table support 54 deaths among 75 ventilated patients. The overall cell gives 31. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-115.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.heliyon.2024.e39044"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-116.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two published totals equal the complements of the subgroup counts. The reported tests fit both orientations. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-116.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/v13122445"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-117.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The total column gives ten of 45 values below four. The median requires at least 23 and the subgroups give 28. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-117.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fpubh.2022.925519"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-118.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The admission groups give eight cases of bilateral pneumonia. The overall cell gives 25. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-118.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/jcm14145136"
+      ]
     }
   ]
 }
