@@ -2087,6 +2087,20 @@
         "https://doi.org/10.1097/MD.0000000000038289",
         "https://doi.org/10.1186/s13063-020-04765-6"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-144.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Eight losses in one arm affect discharge comparisons differently. Four baseline p-values match the next binary row. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-144.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1155/2023/5734675"
+      ]
     }
   ]
 }

@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Eight missing outcomes in one trial arm](findings/ST-144.md) One additional case would change the myalgia result at the .05 threshold. The fatigue comparison stays below .05 in every scenario.
+
 [Which outcome did the ginger trial test?](findings/ST-143.md) Two registry versions document an endpoint change. In the symptom table, 28 of 30 p-values match the smaller one-sided Fisher tail.
 
 [Four microscopy fields, two cell types](findings/ST-142.md) Two papers show the same grid as evidence about different cells. A correction to one paper covers a different figure.

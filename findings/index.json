@@ -2085,5 +2085,19 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-144",
+    "title": "Eight missing outcomes in one trial arm",
+    "dois": [
+      "10.1155/2023/5734675"
+    ],
+    "location": "Figure 1, Results and Tables 1 and 2",
+    "summary": "Eight losses in one arm affect discharge comparisons differently. Four baseline p-values match the next binary row.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-144.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/nano_discharge.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -29,6 +29,7 @@ lean CardiacMargins.lean
 lean RepeatedSplit.lean
 lean ProxyWeight.lean
 lean FisherTails.lean
+lean Discharge.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess
