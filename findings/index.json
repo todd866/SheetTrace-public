@@ -467,5 +467,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-032",
+    "title": "A lookup table scores 100% on a COVID mortality test",
+    "dois": [
+      "10.7717/peerj.9945"
+    ],
+    "location": "Supplementary files 4, 6, 7 and 9, Figure 2",
+    "summary": "All 20 test deaths match training profiles on all 11 predictors. No test survivor matches. Training membership alone scores AUC 1.00.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-032.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/profile_overlap.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

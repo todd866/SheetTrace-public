@@ -411,3 +411,14 @@ theorem missingScore (n : Nat) : ¬ assigned n ↔ n = 8 := by
 -- Five possible single-lobe scores, all away from boundary percentages.
 theorem attainable : 1 + 1 + 2 + 2 + 2 = 8 := by decide
 end SheetTrace.CTScore
+
+namespace SheetTrace.ProfileOverlap
+-- Conditional on perfect separation by training membership, a score of one
+-- for seen profiles and zero otherwise ranks every case above every control.
+theorem membershipRanking {X : Type} (seen death : X → Bool)
+    (test : X → Prop) (agrees : ∀ x, test x → seen x = death x)
+    (a b : X) (ha : test a) (hb : test b) (da : death a = true) (db : death b = false) :
+    (seen b).toNat < (seen a).toNat := by
+  rw [agrees a ha, agrees b hb, da, db]
+  decide
+end SheetTrace.ProfileOverlap

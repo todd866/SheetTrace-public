@@ -470,6 +470,20 @@
         "https://doi.org/10.1371/journal.pone.0282045",
         "https://doi.org/10.2196/19091"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-032.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All 20 test deaths match training profiles on all 11 predictors. No test survivor matches. Training membership alone scores AUC 1.00. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-032.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7717/peerj.9945"
+      ]
     }
   ]
 }

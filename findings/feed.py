@@ -231,6 +231,13 @@ ITEMS = [
         "CT Figures 2 and 3, stroke Figures 1 and 2, ICU survey Figures 5 and 6",
         "Three pairs of identical images have different captions in journal PDFs. One CT image illustrates both 6/25 and 11/25. The printed severity ranges also leave score 8 unassigned.",
     ),
+    (
+        "ST-032",
+        "profile_overlap",
+        "10.7717/peerj.9945",
+        "Supplementary files 4, 6, 7 and 9, Figure 2",
+        "All 20 test deaths match training profiles on all 11 predictors. No test survivor matches. Training membership alone scores AUC 1.00.",
+    ),
 ]
 
 
