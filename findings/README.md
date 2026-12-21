@@ -137,6 +137,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-131](ST-131.md) | Drug exposure and hepatic steatosis | The counts give 7.90 where the crude odds ratio reads 0.91. |
 | [ST-132](ST-132.md) | ICU admission by 48 hours | Table counts and estimate point in opposite directions. |
 | [ST-133](ST-133.md) | Secondary co-infection | One comparison reverses direction and a confidence interval changes rows. |
+| [ST-134](ST-134.md) | EPIC-IC baseline characteristics | A subgroup reports 20 solid tumours against 19 in the full population. |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

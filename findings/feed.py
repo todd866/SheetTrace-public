@@ -945,6 +945,13 @@ ITEMS = [
         "Tables 3 and 5 and results text",
         "The leukocytosis counts give 0.20 against 3.95. The text gives ICU admission the interval displayed for ventilation.",
     ),
+    (
+        "ST-134",
+        "arm_partition",
+        "10.1186/s12955-026-02518-8",
+        "Table 1, baseline subgroups across three arms of EPIC-IC",
+        "Three categories add across arms but disagree across complementary severity groups. An earlier report of the same trial provides a comparison.",
+    ),
 ]
 
 

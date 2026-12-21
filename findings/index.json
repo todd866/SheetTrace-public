@@ -1942,5 +1942,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-134",
+    "title": "A subgroup contains more people with solid tumours than the full trial",
+    "dois": [
+      "10.1186/s12955-026-02518-8"
+    ],
+    "location": "Table 1, baseline subgroups across three arms of EPIC-IC",
+    "summary": "Three categories add across arms but disagree across complementary severity groups. An earlier report of the same trial provides a comparison.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-134.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/arm_partition.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

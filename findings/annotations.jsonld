@@ -1944,6 +1944,20 @@
       "target": [
         "https://doi.org/10.1186/s12866-026-05175-5"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-134.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three categories add across arms but disagree across complementary severity groups. An earlier report of the same trial provides a comparison. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-134.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12955-026-02518-8"
+      ]
     }
   ]
 }
