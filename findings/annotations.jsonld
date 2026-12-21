@@ -1747,6 +1747,20 @@
       "target": [
         "https://doi.org/10.3390/microorganisms12112149"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-120.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two fields labelled 28 days report zero and two deaths among ten people. Only the survival outcome specifies plasma administration as time zero. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-120.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://clinicaltrials.gov/study/NCT04340050"
+      ]
     }
   ]
 }

@@ -847,6 +847,13 @@ ITEMS = [
         "Table 1, diabetes by HIV status",
         "The two papers report identical diabetes fractions. The later p-value does not follow from the printed counts or any counts consistent with its percentages under three standard tests.",
     ),
+    (
+        "ST-120",
+        "plasma_clock",
+        "NCT04340050",
+        "Outcome 10 and adverse events, all-cause mortality",
+        "Two fields labelled 28 days report zero and two deaths among ten people. Only the survival outcome specifies plasma administration as time zero.",
+    ),
 ]
 
 

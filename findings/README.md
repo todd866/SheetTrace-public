@@ -123,6 +123,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-117](ST-117.md) | C-reactive protein | How many measurements were below four? |
 | [ST-118](ST-118.md) | Pregnancy cohort | Was the frequency 3.2% or 10.0%? |
 | [ST-119](ST-119.md) | Diabetes in COVID-19 admissions | Which test and denominators give .003? |
+| [ST-120](ST-120.md) | Two 28-day fields give 0/10 and 2/10 deaths | When did the adverse-event window start? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
