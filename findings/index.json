@@ -1478,5 +1478,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-101",
+    "title": "How many measurements were above the threshold?",
+    "dois": [
+      "10.7150/ijms.50039"
+    ],
+    "location": "Table 3, interleukin-8 before invasive ventilation",
+    "summary": "The median allows at most 11 of 23 measurements at or above 62. The table reports 14. No split at the given group sizes yields the printed p-value under three standard tests.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-101.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/il8_threshold.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

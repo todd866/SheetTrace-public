@@ -1481,6 +1481,20 @@
       "target": [
         "https://doi.org/10.3390/jpm13020195"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-101.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The median allows at most 11 of 23 measurements at or above 62. The table reports 14. No split at the given group sizes yields the printed p-value under three standard tests. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-101.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7150/ijms.50039"
+      ]
     }
   ]
 }

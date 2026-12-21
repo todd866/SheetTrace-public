@@ -104,6 +104,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-098](ST-098.md) | Long COVID duration | Can a subgroup of 56 fit inside 41? |
 | [ST-099](ST-099.md) | Mortality regression | How many exclusions could reconcile the estimates? |
 | [ST-100](ST-100.md) | COVID-19 intensive care | Which cohort do the 14 rows describe? |
+| [ST-101](ST-101.md) | COVID-19 ventilation | Which threshold counts agree with the median and the reported test? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

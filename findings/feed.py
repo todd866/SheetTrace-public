@@ -714,6 +714,13 @@ ITEMS = [
         "Table 2, signs and symptoms and treatment",
         "Fourteen rows recur under new group sizes. All 28 percentages disagree with the ICU denominators and fatigue is reported for 72 of 71 cases.",
     ),
+    (
+        "ST-101",
+        "il8_threshold",
+        "10.7150/ijms.50039",
+        "Table 3, interleukin-8 before invasive ventilation",
+        "The median allows at most 11 of 23 measurements at or above 62. The table reports 14. No split at the given group sizes yields the printed p-value under three standard tests.",
+    ),
 ]
 
 
