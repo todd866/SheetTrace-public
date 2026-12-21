@@ -406,6 +406,13 @@ ITEMS = [
         "Supplement Figure S1 page 15 and source Tables 4 and 2",
         "Repeat scans were selected by earlier abnormalities. Among returning patients abnormality fell from 100% to 78.8%. The full group trajectory remains unresolved.",
     ),
+    (
+        "ST-057",
+        "pe_screening",
+        "10.1371/journal.pone.0283459",
+        "Results, S1 Figure and S1 File",
+        "Both continuous AUCs reproduce. The information ordering of two binary test flags changes after accounting for screening status.",
+    ),
 ]
 
 

@@ -846,6 +846,20 @@
         "https://doi.org/10.1186/s12931-022-02166-8",
         "https://doi.org/10.1165/rcmb.2022-0474OC"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-057.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Both continuous AUCs reproduce. The information ordering of two binary test flags changes after accounting for screening status. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-057.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0283459"
+      ]
     }
   ]
 }

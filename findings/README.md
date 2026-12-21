@@ -60,6 +60,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-054](ST-054.md) | Two reports of 119 children | How many children contributed to both studies? |
 | [ST-055](ST-055.md) | Overlapping ventilation analyses | Which mortality rates are compatible with the two reports? |
 | [ST-056](ST-056.md) | Which patients returned for chest CT? | Can two scan percentages establish a trajectory? |
+| [ST-057](ST-057.md) | When the predictor helps decide who is tested | Does a diagnosis label capture the disease or the detection process? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
