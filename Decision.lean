@@ -752,3 +752,48 @@ theorem endpoints :
   decide
 
 end SheetTrace.Ventilation
+
+namespace SheetTrace.Scan
+
+-- Among 200 initially abnormal scans, 123 remain abnormal, 33 resolve,
+-- 44 lack follow-up. The other 125 were initially normal.
+def improved (persist incident : Nat) : Prop := 123 + persist + incident < 200
+
+theorem threshold (persist incident : Nat) :
+    improved persist incident ↔ persist + incident ≤ 76 := by
+  unfold improved
+  omega
+
+-- Even all 44 outstanding results from the initially abnormal stratum
+-- cannot settle direction alone. The initially normal stratum can sometimes do so.
+theorem unresolved (persist : Nat) (h : persist ≤ 44) :
+    improved persist 0 ∧ ¬ improved persist 125 := by
+  unfold improved
+  omega
+
+theorem needBoth (incident : Nat) :
+    (∃ a b : Nat, a ≤ 44 ∧ b ≤ 44 ∧ improved a incident ∧ ¬ improved b incident)
+      ↔ 33 ≤ incident ∧ incident ≤ 76 := by
+  constructor
+  · rintro ⟨a,b,ha,hb,yes,no⟩
+    unfold improved at *
+    omega
+  · intro h
+    refine ⟨0,44,by decide,by decide,?_⟩
+    unfold improved
+    omega
+
+theorem commonScans (abnormal normal : Nat)
+    (ha : abnormal ≤ 46) (hn : normal ≤ 33) :
+    abnormal + normal ≤ 79 ∧ 126 - (abnormal + normal) ≥ 47 := by omega
+
+end SheetTrace.Scan
+
+namespace SheetTrace.Alarm
+-- Restricted to the reported non-severe stratum. Loss per missed case m,
+-- per false alarm f. No causal claim about what acting would prevent.
+theorem beatsUniform (m f : Nat) :
+    (4*m + 44*f < 6*m ∧ 4*m + 44*f < 3363*f) ↔
+    (22*f < m ∧ 4*m < 3319*f) := by omega
+
+end SheetTrace.Alarm

@@ -399,6 +399,13 @@ ITEMS = [
         "Review Table 3 references 23–24, both primary Tables 1 and supplementary flowcharts",
         "At least 457 patients appear in both ventilation analyses. The review lists 94 women where the source counts imply 194 under binary coding.",
     ),
+    (
+        "ST-056",
+        "scan_followup",
+        "10.3390/diagnostics14060621 10.1186/s12931-022-02166-8 10.1165/rcmb.2022-0474OC",
+        "Supplement Figure S1 page 15 and source Tables 4 and 2",
+        "Repeat scans were selected by earlier abnormalities. Among returning patients abnormality fell from 100% to 78.8%. The full group trajectory remains unresolved.",
+    ),
 ]
 
 
