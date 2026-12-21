@@ -344,6 +344,22 @@
       "target": [
         "https://clinicaltrials.gov/study/NCT04870606"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-024.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Among 96 severe or critical entries, 24 distinct metabolite profiles remain. Our random forest averaged 92.4% accuracy splitting rows and 50.5% holding profiles together. Original folds unknown. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-024.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0302977",
+        "https://doi.org/10.1371/journal.pone.0302977.s015",
+        "https://doi.org/10.1371/journal.pone.0302977.s020"
+      ]
     }
   ]
 }

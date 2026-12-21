@@ -279,3 +279,23 @@ end SheetTrace.Duration
 example : SheetTrace.Duration.feasible 339 9 6 11 0 := by
   unfold SheetTrace.Duration.feasible
   decide
+
+namespace SheetTrace.Profiles
+
+-- A fixed binary prediction pays one of the two class counts as errors.
+def errors (predictCritical : Bool) (severe critical : Nat) :=
+  if predictCritical then severe else critical
+
+-- Five mixed profiles. Each prediction may be chosen independently.
+theorem unavoidable (a b c d e : Bool) :
+    5 ≤ errors a 1 3 + errors b 1 3 + errors c 1 3 +
+        errors d 4 1 + errors e 1 2 := by
+  unfold errors
+  split <;> split <;> split <;> split <;> split <;> decide
+
+-- Count rows without a training twin, in units of 1/10000 expected rows.
+-- Under independent ten-fold assignments all m-1 companions must land
+-- in the test row's fold. There are 6 triples, 12 quadruples and 6 quintuples.
+theorem unseen : 6*3*100 + 12*4*10 + 6*5*1 = 2310 := by decide
+
+end SheetTrace.Profiles

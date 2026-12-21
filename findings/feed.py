@@ -175,6 +175,13 @@ ITEMS = [
         "Registry outcomes 1–4, analysis plan pages 6 and 25–28, sponsor release of 5 April 2022",
         "A duration restriction removes 37 people and half the events. Identical arm marginals permit different outcomes among those who would continue on either assignment.",
     ),
+    (
+        "ST-024",
+        "metabolites",
+        "10.1371/journal.pone.0302977 10.1371/journal.pone.0302977.s015 10.1371/journal.pone.0302977.s020",
+        "Section 3.3.2.2, Table 2, S1 and S6 Tables",
+        "Among 96 severe or critical entries, 24 distinct metabolite profiles remain. Our random forest averaged 92.4% accuracy splitting rows and 50.5% holding profiles together. Original folds unknown.",
+    ),
 ]
 
 
