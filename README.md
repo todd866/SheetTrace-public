@@ -67,6 +67,8 @@ All 13 symptom improvement fractions also agree. The studies shared a site, date
 
 ## Evidence and open questions
 
+[Do flagged papers enter more review tables?](evaluation/UPTAKE.md) In 677 matched pairs, 133 flagged papers and 134 controls appeared in a review table over the next two calendar years.
+
 SheetTrace checks published tables, figures and spreadsheets. Each finding links to its sources, gives a reproducible calculation and explains what evidence could resolve the discrepancy.
 
 | Question | Published check |
