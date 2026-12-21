@@ -78,6 +78,11 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-072](ST-072.md) | Linked and matched papers | Which table flags survive a source check? |
 | [ST-073](ST-073.md) | Equivalent integer cutoffs yield different classifications | Which predictor and cohort entered each row? |
 | [ST-074](ST-074.md) | Seven disjoint admission rates in one threshold table | How were the denominators and rates aggregated? |
+| [ST-075](ST-075.md) | Six panels for five risk profiles | Where is the comparison for test-negative patients? |
+| [ST-076](ST-076.md) | A map in place of the study design | Which PDF did the reader see? |
+| [ST-077](ST-077.md) | Identical charts and two selection totals | Which denominator supports the percentages? |
+| [ST-078](ST-078.md) | One diagram for direct and indirect effects | Did both procedures yield the same links? |
+| [ST-079](ST-079.md) | The missing prototype sequence | Which figure shows the individual panels? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

@@ -1113,5 +1113,75 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-075",
+    "title": "Six panels for five risk profiles",
+    "dois": [
+      "10.1016/j.compbiomed.2021.104753"
+    ],
+    "location": "Figures 4–6, PDF pages 7–8",
+    "summary": "Six panels repeat for the five-profile negative group in the PDF and publisher files.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-075.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/figure_pairs.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-076",
+    "title": "A map in one copy, a study design in another",
+    "dois": [
+      "10.1136/bmjopen-2021-051284"
+    ],
+    "location": "Figures 1 and 2, pages 3–4",
+    "summary": "The map repeats in one archived copy. Another copy contains the study design.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-076.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/figure_sources.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-077",
+    "title": "A morale chart where the resources should be",
+    "dois": [
+      "10.1016/j.oooo.2021.09.011"
+    ],
+    "location": "Figures 2 and 3 and Table III",
+    "summary": "A repeated morale chart and a response denominator that only fits one block.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-077.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/figure_sources.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-078",
+    "title": "One diagram for direct and indirect effects",
+    "dois": [
+      "10.1093/hmg/ddac007"
+    ],
+    "location": "Figures 2 and 4, PDF pages 4–5",
+    "summary": "Two selection procedures share one displayed diagram.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-078.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/figure_pairs.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-079",
+    "title": "The prototype sequence is missing",
+    "dois": [
+      "10.1016/j.ohx.2021.e00223"
+    ],
+    "location": "Figures 2 and 21, PDF pages 4 and 17",
+    "summary": "The assembled device repeats in place of a labelled sequence.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/figure_sources.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

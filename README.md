@@ -10,6 +10,10 @@ SheetTrace checks the numbers behind clinical claims and asks what a decision sy
 
 [Browse all findings](findings/README.md) · [Medical AI evaluation](evaluation/README.md) · [Matched publication histories](evaluation/NETWORK.md)
 
+## Which copy did the model read?
+
+A COVID study reports six profiles for test-positive patients and five for test-negative patients. [The same six panels](findings/ST-075.md) appear under both captions in the PDF and the publisher's image files. In [another study](findings/ST-076.md), a repeated map in one PDF becomes a study diagram in a second copy. A DOI alone cannot tell an auditor which evidence reached a model.
+
 ## When does a discrepancy change the answer?
 
 | Check | Result |

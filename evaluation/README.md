@@ -57,3 +57,9 @@ These are selected demonstrations. The extra text often supplies the result of a
 [The five-test example](../findings/ST-071.md) holds the distribution of inputs and the entire additive logistic likelihood fixed. At least four million outcome tables survive. Even the majority answer for a particular profile can reverse. [Two equivalent cutoffs](../findings/ST-073.md) and [a shifting admission rate](../findings/ST-074.md) illustrate a different problem. Under the stated assumptions, no common table works.
 
 In an exploratory COVID screen, 1,172 articles had extracted diagnostic values, 910 had multiple eligible rows under at least one heading and 555 had separated prevalence intervals. These are retrieval counts. A table comparing different populations, disease definitions or anatomical regions can legitimately produce this result. We selected examples for close reading. The counts cannot estimate error prevalence.
+
+## Following an image across copies
+
+At one checkpoint the COVID figure screen found 134 within-paper pairs with identical decoded pixels. Requiring two nonempty, distinct figure labels and two nonempty, distinct captions left 26 pairs. These are candidate pairs, including previously examined papers. They do not estimate duplication prevalence. Graphical abstracts, reused reference panels, translations and archive substitutions all require separate review.
+
+For the four 10.1016 papers in that subset, we checked [all four pairs](../findings/checks/figure_sources.py) at the publisher's image host. Every pair matched there too. A publisher JPEG and its PDF rendering may share an upstream file. Agreement establishes what a reader could see, without providing independent evidence about how the figures were prepared. A [separately held protocol](../findings/ST-076.md) shows why the chain of copies matters even after checking a PDF.

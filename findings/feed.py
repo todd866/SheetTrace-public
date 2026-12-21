@@ -532,6 +532,41 @@ ITEMS = [
         "Table 7",
         "Seven thresholds imply disjoint admission rates under ordinary single-cohort ratios.",
     ),
+    (
+        "ST-075",
+        "figure_pairs",
+        "10.1016/j.compbiomed.2021.104753",
+        "Figures 4–6, PDF pages 7–8",
+        "Six panels repeat for the five-profile negative group in the PDF and publisher files.",
+    ),
+    (
+        "ST-076",
+        "figure_sources",
+        "10.1136/bmjopen-2021-051284",
+        "Figures 1 and 2, pages 3–4",
+        "The map repeats in one archived copy. Another copy contains the study design.",
+    ),
+    (
+        "ST-077",
+        "figure_sources",
+        "10.1016/j.oooo.2021.09.011",
+        "Figures 2 and 3 and Table III",
+        "A repeated morale chart and a response denominator that only fits one block.",
+    ),
+    (
+        "ST-078",
+        "figure_pairs",
+        "10.1093/hmg/ddac007",
+        "Figures 2 and 4, PDF pages 4–5",
+        "Two selection procedures share one displayed diagram.",
+    ),
+    (
+        "ST-079",
+        "figure_sources",
+        "10.1016/j.ohx.2021.e00223",
+        "Figures 2 and 21, PDF pages 4 and 17",
+        "The assembled device repeats in place of a labelled sequence.",
+    ),
 ]
 
 

@@ -1116,6 +1116,76 @@
       "target": [
         "https://doi.org/10.1371/journal.pone.0261508"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-075.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Six panels repeat for the five-profile negative group in the PDF and publisher files. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-075.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.compbiomed.2021.104753"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-076.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The map repeats in one archived copy. Another copy contains the study design. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-076.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1136/bmjopen-2021-051284"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-077.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A repeated morale chart and a response denominator that only fits one block. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-077.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.oooo.2021.09.011"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-078.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two selection procedures share one displayed diagram. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-078.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1093/hmg/ddac007"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The assembled device repeats in place of a labelled sequence. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.ohx.2021.e00223"
+      ]
     }
   ]
 }

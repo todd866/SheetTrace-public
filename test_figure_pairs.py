@@ -41,3 +41,29 @@ class Raster(TestCase):
             pixels[8] = b"abd"
             with self.assertRaises(ValueError):
                 verify_data(b"pdf", case)
+
+
+class FigureSources(TestCase):
+    def test_denominators(self):
+        from findings.checks.figure_sources import denominators
+
+        self.assertEqual(denominators(), [(76, True), (102, True)])
+
+    def test_changed_file(self):
+        from findings.checks.figure_sources import fetch
+
+        with patch(
+            "findings.checks.figure_sources.check_output", return_value=b"changed"
+        ):
+            with self.assertRaises(ValueError):
+                fetch("https://example.org", sha256(b"original").hexdigest())
+
+    def test_pair_identity(self):
+        from findings.checks.figure_sources import CDN, publisher
+
+        with patch(
+            "findings.checks.figure_sources.fetch",
+            side_effect=[b"\xff\xd8x", b"\xff\xd8y"],
+        ):
+            with self.assertRaises(ValueError):
+                publisher(next(iter(CDN)))
