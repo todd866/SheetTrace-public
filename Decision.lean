@@ -45,3 +45,19 @@ theorem signNotIdentified :
   simp [h] at k
 
 end SheetTrace
+
+namespace SheetTrace.Rapid
+
+-- x and y count primary events among six and five people removed.
+-- Only the two subgroup interpretations in ST-013 are considered.
+theorem literalLower (x y : Nat) (hx : x ≤ 6) (hy : y ≤ 5) :
+    (14-x)*120 < (26-y)*107 := by omega
+
+theorem swappedBothSigns :
+    (23-6)*107 < (26-0)*109 ∧ (23-0)*107 > (26-5)*109 := by decide
+
+-- No deaths in the therapeutic Brazil arm, four in the prophylactic arm.
+theorem deathOrder (z : Nat) (hz : z ≤ 4) :
+    2*120 < (9-z)*107 ∧ 2*107 < (9-z)*109 := by omega
+
+end SheetTrace.Rapid

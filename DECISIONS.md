@@ -35,6 +35,16 @@ Move ten favourable outcomes between the two treated subgroups. The published ar
 
 The example concerns the information in two binary totals. It does not reconstruct the trial participants, preserve every covariate or reproduce the ordinal model. Even an observed subgroup difference would have sampling uncertainty. Neither example establishes a causal effect, an optimal threshold or net benefit after bleeding.
 
+## Do the other trials isolate that band?
+
+| Evidence | What the published comparison can tell us |
+|---|---|
+| [RAPID](https://doi.org/10.1136/bmj.n2400) | The lower band comes close. Table 1 and Figure 2 reverse the stratum sizes, and 11 participants had normal results. [Reconstruct both readings](findings/ST-013.md). |
+| [FREEDOM, Figure 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC9987252.1/gr2_lrg.jpg) | The figure splits at a median of 0.57 in the reported assay units. It combines therapeutic enoxaparin and apixaban. The split cannot recover a band defined by each laboratory's normal limit. |
+| [HEP-COVID](https://doi.org/10.1001/jamainternmed.2021.6203) | Selection required very elevated D-dimer (over four times normal in the amended criteria) or a sepsis-induced coagulopathy score of at least four. This design does not directly compare both sides of the normal limit. |
+
+A separate [pooled review](https://doi.org/10.1007/s10238-022-00876-3) combined individual D-dimer strata with entire studies classified by average levels. Its subgroup totals cannot recover the missing individual comparison. These checks concern the specified reports and leave open what could be estimated from individual trial data.
+
 ## What would resolve the question?
 
 The NIH panel considered FREEDOM, RAPID and HEP-COVID as well. A pragmatic threshold may be justified by baseline risk and bleeding trade-offs even when biology has no discontinuity there. A [secondary analysis in JAMA](https://doi.org/10.1001/jama.2023.3651) used subgroup analyses, a risk model and a causal forest to study variation in heparin effects. Its results suggested differences by baseline organ support and body mass index. That is a reason to test what the coarse category misses. It does not validate an alternative dosing rule.

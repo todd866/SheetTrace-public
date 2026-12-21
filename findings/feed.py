@@ -98,6 +98,13 @@ ITEMS = [
         "2024 Table 8 and 2025 Table 5",
         "Six ROC rows coincide across reports with different cohort sizes. Five predictive-value and accuracy triples each imply 150 deaths and 103 discharges under ordinary rounding. The analysis populations remain unresolved.",
     ),
+    (
+        "ST-013",
+        "rapid",
+        "10.1007/s10238-022-00876-3 10.1136/bmj.n2400",
+        "Review pp. 2–4, RAPID Table 1, Figure 2 and Figure S6",
+        "The review mixes trial averages and individual measurements. RAPID contributes 227 or 238 participants below the cutoff to the high group of 1,348. The trial table and figures reverse the subgroup sizes.",
+    ),
 ]
 
 

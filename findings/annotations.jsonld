@@ -180,6 +180,21 @@
         "https://doi.org/10.7759/cureus.57551",
         "https://doi.org/10.7759/cureus.77602"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-013.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The review mixes trial averages and individual measurements. RAPID contributes 227 or 238 participants below the cutoff to the high group of 1,348. The trial table and figures reverse the subgroup sizes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-013.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1007/s10238-022-00876-3",
+        "https://doi.org/10.1136/bmj.n2400"
+      ]
     }
   ]
 }
