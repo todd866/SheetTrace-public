@@ -74,5 +74,47 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-006",
+    "title": "Baseline counts in the Australian PACT study",
+    "dois": [
+      "10.1097/mjt.0000000000002118"
+    ],
+    "location": "Table 1, pages e125–e126",
+    "summary": "Two baseline totals disagree with the arm counts. Four pairs of rows have the same printed counts and differing p-values. The test comparison assumes equal denominators across rows.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-006.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/arms.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-007",
+    "title": "Heart failure counts differ between two tables",
+    "dois": [
+      "10.1016/j.chest.2022.05.009"
+    ],
+    "location": "Tables 1 and 2",
+    "summary": "Baseline heart failure counts sum to 15 against 18 printed. Table 2 subgroup denominators support 18. A transcription error is plausible.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-007.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/arms.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-008",
+    "title": "Discharge counts on study day three",
+    "dois": [
+      "10.1186/s12879-023-08856-y"
+    ],
+    "location": "Table 1, study day of discharge",
+    "summary": "Day three lists seven overall and one in each arm. The original tabulation would clarify the five-person difference.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-008.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/arms.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -78,6 +78,48 @@
         "https://doi.org/10.1016/j.amsu.2022.104748",
         "https://doi.org/10.1177/10760296221131802"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-006.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two baseline totals disagree with the arm counts. Four pairs of rows have the same printed counts and differing p-values. The test comparison assumes equal denominators across rows. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-006.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1097/mjt.0000000000002118"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-007.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Baseline heart failure counts sum to 15 against 18 printed. Table 2 subgroup denominators support 18. A transcription error is plausible. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-007.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.chest.2022.05.009"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-008.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Day three lists seven overall and one in each arm. The original tabulation would clarify the five-person difference. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-008.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12879-023-08856-y"
+      ]
     }
   ]
 }

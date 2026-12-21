@@ -9,6 +9,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-003](ST-003.md) | Two trials report the same placebo outcome series | Did the trials use a planned common comparator? |
 | [ST-004](ST-004.md) | Five entries under p-value exceed one | Are values or column headings misplaced? |
 | [ST-005](ST-005.md) | Mixed alphabets disrupt literal searches in five PDFs | Which processing step introduced the characters? |
+| [ST-006](ST-006.md) | Two baseline totals and four pairs of p-values need reconciliation | Did the tests use the printed denominators? |
+| [ST-007](ST-007.md) | Heart failure counts differ between two tables | Was a neighbouring cell copied? |
+| [ST-008](ST-008.md) | Day-three discharge counts sum to two against seven printed | Which discharge count should change? |
 
 ## Reproduce a check
 

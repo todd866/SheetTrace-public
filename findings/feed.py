@@ -49,6 +49,27 @@ ITEMS = [
         "Archived PDF text",
         "Latin and Cyrillic letters occur in the same words in five PDFs. The origin is unknown. This observation concerns search reliability only.",
     ),
+    (
+        "ST-006",
+        "arms",
+        "10.1097/mjt.0000000000002118",
+        "Table 1, pages e125–e126",
+        "Two baseline totals disagree with the arm counts. Four pairs of rows have the same printed counts and differing p-values. The test comparison assumes equal denominators across rows.",
+    ),
+    (
+        "ST-007",
+        "arms",
+        "10.1016/j.chest.2022.05.009",
+        "Tables 1 and 2",
+        "Baseline heart failure counts sum to 15 against 18 printed. Table 2 subgroup denominators support 18. A transcription error is plausible.",
+    ),
+    (
+        "ST-008",
+        "arms",
+        "10.1186/s12879-023-08856-y",
+        "Table 1, study day of discharge",
+        "Day three lists seven overall and one in each arm. The original tabulation would clarify the five-person difference.",
+    ),
 ]
 
 
