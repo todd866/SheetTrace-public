@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Six counts and six percentages](findings/ST-096.md) appear in two studies under different headings. They fit the second and third vaccination groups exactly. In the dengue study the counts exceed the groups by **63 and 160 people**.
+
 A review reports no significant effect of reminders on COVID-19 vaccination. [Its only study for that outcome](findings/ST-092.md) measured **influenza vaccination in 2018–19**. The reported p-value checks out. Removing that row leaves no COVID-19 estimate.
 
 Two studies report **157 and 500 patients**. [Their mortality tables](findings/ST-050.md) share 24 of 28 odds ratios and both confidence limits, including every laboratory row. The same severity statistic appears beside different counts. Only one set of counts reproduces it.

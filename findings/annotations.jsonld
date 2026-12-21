@@ -1411,6 +1411,20 @@
       "target": [
         "https://doi.org/10.1093/ofid/ofaf039"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-096.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Six counts and six percentages also appear under different headings in a vaccine study. They fit the vaccine groups and exceed the infection groups by 63 and 160. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-096.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1093/ofid/ofaf039"
+      ]
     }
   ]
 }

@@ -99,6 +99,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-093](ST-093.md) | COVID-19 preventive measures | Can the age bands support the reported spread? |
 | [ST-094](ST-094.md) | Supplement use in COVID-19 | Can the direction of a mortality comparison be recovered? |
 | [ST-095](ST-095.md) | Dengue and COVID-19 | Who supplied the negative comparison group? |
+| [ST-096](ST-096.md) | Health service access | Which denominators fit the repeated columns? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

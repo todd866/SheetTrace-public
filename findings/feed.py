@@ -679,6 +679,13 @@ ITEMS = [
         "Results and Tables 1–4",
         "All participants are described as COVID-19 positive, yet two models compare positive and negative status. The reported coinfection age counts also sum to 796 for 763 people.",
     ),
+    (
+        "ST-096",
+        "access",
+        "10.1093/ofid/ofaf039",
+        "Table 1, access to health services",
+        "Six counts and six percentages also appear under different headings in a vaccine study. They fit the vaccine groups and exceed the infection groups by 63 and 160.",
+    ),
 ]
 
 
