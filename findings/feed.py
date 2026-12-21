@@ -133,6 +133,13 @@ ITEMS = [
         "Methods, Results, Tables 3 and 4",
         "Under conventional two-predictor ordinary least squares, the reported standardized slopes, R-squared and sample limit imply an absolute burnout t statistic at most 5.405. Table 4 prints 5.88 in magnitude.",
     ),
+    (
+        "ST-018",
+        "bogota",
+        "10.1371/journal.pone.0344866 10.1371/journal.pone.0293476",
+        "Secondary analysis Table 1 and Figure 1, both cohort workbooks",
+        "Table 1 reports diabetes in 26 patients. The matched parent records flag 304 for diabetes and 26 for malignancy. Six P/F centres labelled as medians agree with means.",
+    ),
 ]
 
 

@@ -128,3 +128,23 @@ theorem countsDoNotRank :
   simp [x] at y
 
 end SheetTrace.Reporting
+
+namespace SheetTrace.Ventilation
+
+-- All examples have a single intubation, between the two later P/F readings.
+-- Hold admission, diagnosis and discharge status fixed.
+def summaryPF (before after : Nat) := (200, 160, min before after, true, true)
+
+theorem minimumCannotDateNadir :
+    ¬ ∃ infer : (Nat × Nat × Nat × Bool × Bool) → Bool,
+      ∀ before after : Nat, 0 < before → 0 < after →
+        before < 160 → after < 160 → before ≠ after →
+        infer (summaryPF before after) = decide (before < after) := by
+  rintro ⟨infer, ok⟩
+  have x := ok 70 130 (by decide) (by decide) (by decide) (by decide) (by decide)
+  have y := ok 130 70 (by decide) (by decide) (by decide) (by decide) (by decide)
+  change infer (200, 160, 70, true, true) = true at x
+  change infer (200, 160, 70, true, true) = false at y
+  simp [x] at y
+
+end SheetTrace.Ventilation

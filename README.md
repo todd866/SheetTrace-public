@@ -1,6 +1,14 @@
 # SheetTrace
 
-**Can we reconstruct a biomedical result from the numbers published alongside it?**
+**What clinical decision can the evidence support?**
+
+In a [Bogotá COVID-19 study](findings/ST-018.md), 65.3% of patients who received invasive ventilation died, compared with 22.6% of those who never received it. Both counts check out. What would happen if a clinician intubated a patient now or continued non-invasive support?
+
+The spreadsheet records oxygenation on admission, at diagnosis and at its lowest point. Two patients can have identical values for all three, yet one reached that low before intubation and the other afterwards. [The Lean proof](Decision.lean) shows exactly which distinction disappears.
+
+The same study reports 26 patients with diabetes. We matched every record to the earlier cohort and found 304 flagged for diabetes. The published counts match the malignancy field in both survival groups. [See the comparison](findings/ST-018.md) · [Inspect the calculation](findings/checks/bogota.py)
+
+## How many observations support a result?
 
 In a [trial of CPR training](https://doi.org/10.1371/journal.pone.0251277), the supplementary spreadsheet contains 62 distinct serial numbers. Set the serial numbers aside and just 47 distinct records remain. Each of the final 15 rows repeats an earlier row across all 57 other fields.
 
@@ -8,11 +16,9 @@ When did the repeats enter the analysis? Recomputing the ranks and regression re
 
 [Read the analysis](findings/ST-001.md) · [Inspect the calculation](findings/checks/cpr.py) · [Open the original workbook](https://doi.org/10.1371/journal.pone.0251277.s001)
 
-## How many observations support a prediction?
-
 A [120-patient mortality study](findings/ST-016.md) reports 92.31% sensitivity for C-reactive protein. Both 12/13 and 24/26 give that percentage. The published interval fits 12/13 under the exact binomial method. The specificity intervals point to 47 survivors, and all 15 correlations in a separate table fit a sample of 60.
 
-## Can a result answer the clinical question?
+## What did the study measure?
 
 Do fewer near-miss reports imply less willingness to report? A [study of 180 nurses](findings/ST-017.md) measured reports submitted. The number of opportunities to report could change the answer.
 

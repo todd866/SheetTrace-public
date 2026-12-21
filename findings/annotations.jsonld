@@ -254,6 +254,21 @@
       "target": [
         "https://doi.org/10.1177/23779608261504114"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-018.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Table 1 reports diabetes in 26 patients. The matched parent records flag 304 for diabetes and 26 for malignancy. Six P/F centres labelled as medians agree with means. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-018.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0344866",
+        "https://doi.org/10.1371/journal.pone.0293476"
+      ]
     }
   ]
 }

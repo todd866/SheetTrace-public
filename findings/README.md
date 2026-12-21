@@ -21,6 +21,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-015](ST-015.md) | Consecutive tables reverse the group means for ventilation-free days | How much of the adjusted difference comes from changing the sample? |
 | [ST-016](ST-016.md) | A 120-patient report has mortality intervals and correlations consistent with 60 observations | Which patients contributed to each analysis? |
 | [ST-017](ST-017.md) | The final burnout regression exceeds a bound under conventional standard errors | How does the number of reports relate to reporting opportunities? |
+| [ST-018](ST-018.md) | The diabetes counts match the malignancy field in the earlier cohort | Which variables entered the ventilation model? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
