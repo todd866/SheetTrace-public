@@ -94,6 +94,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-088](ST-088.md) | Two windows of one anticoagulation trial | How does retaining one follow-up change the pooled estimate? |
 | [ST-089](ST-089.md) | 6,342 dose-comparison entries | How many distinct trial participants and which doses contribute? |
 | [ST-090](ST-090.md) | One hip-fracture cohort in two rows | Which patients contribute to each mortality estimate? |
+| [ST-091](ST-091.md) | Acute kidney injury in COVID-19 | What happens when only documented recognition counts? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

@@ -1341,6 +1341,20 @@
       "target": [
         "https://doi.org/10.1007/s43465-021-00386-6"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-091.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A second estimate retains the same 59 controls and omits 22 injuries without documented recognition. Removing it leaves the pooled odds ratio at 1.37 after rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-091.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fmed.2021.719472"
+      ]
     }
   ]
 }

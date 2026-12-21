@@ -644,6 +644,13 @@ ITEMS = [
         "Table 2 and Figures 4, 5 and 9",
         "Two reports of overlapping New York hip-fracture admissions receive separate weights. Figure 9 pairs nine confirmed deaths with the combined denominator of 31.",
     ),
+    (
+        "ST-091",
+        "recognition",
+        "10.3389/fmed.2021.719472",
+        "Table 2 and Figure 2A",
+        "A second estimate retains the same 59 controls and omits 22 injuries without documented recognition. Removing it leaves the pooled odds ratio at 1.37 after rounding.",
+    ),
 ]
 
 
