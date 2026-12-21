@@ -10,7 +10,9 @@ When did the repeats enter the analysis? Recomputing the ranks and regression re
 
 ## Can a result answer the clinical question?
 
-How many hours a day should patients spend prone? A [review of ten trials](findings/ST-014.md) counted six hours over three days as six hours per day. Removing that trial barely changes the overall result. The proposed four-hour threshold rests on a comparison in which just one small trial supplied the shorter group’s estimate.
+Where did [WHO’s 2.8 hours per day](PRONING.md) come from? We traced the practical target and the intubation estimate separately.
+
+A separate [review of ten trials](findings/ST-014.md) counted six hours over three days as six hours per day. Removing that trial barely changes the overall result. The proposed four-hour threshold rests on a comparison in which just one small trial supplied the shorter group’s estimate.
 
 In a [five-trial review](findings/ST-013.md), at least 227 of the 1,348 people in the high D-dimer group measured below the cutoff. The review classified some people by their own test results and others by their trial’s average.
 
