@@ -76,3 +76,24 @@ theorem bothDirections :
   exact ⟨1, 5, 6, 1, by decide⟩
 
 end SheetTrace.Prone
+
+namespace SheetTrace.Lsalt
+
+-- Rounding to 90.3 percent requires 0.9025 ≤ 27/n ≤ 0.9035.
+theorem noDenominator (n : Nat) :
+    ¬ (9025*n ≤ 270000 ∧ 270000 ≤ 9035*n) := by omega
+
+-- Frequencies for days 0, 9, 22, 28 and 0, 3, 4, 23, 28 respectively.
+def feasible (p t : Nat) : Prop :=
+  (∃ a b c d : Nat, a ≤ 2 ∧ b ≤ 8 ∧ c ≤ 2 ∧ d ≤ 19 ∧
+    a+b+c+d = 18 ∧ 9*b+22*c+28*d = p) ∧
+  (∃ a b c d e : Nat, a ≤ 1 ∧ b ≤ 1 ∧ c ≤ 1 ∧ d ≤ 16 ∧ e ≤ 11 ∧
+    a+b+c+d+e = 10 ∧ 3*b+4*c+23*d+28*e = t)
+
+theorem subsetContrast :
+    feasible 322 246 ∧ feasible 504 168 ∧
+    246*18 > 322*10 ∧ 168*18 < 504*10 := by
+  exact ⟨⟨⟨2,6,2,8,by decide⟩,⟨0,0,1,2,7,by decide⟩⟩,
+         ⟨⟨0,0,0,18,by decide⟩,⟨1,1,1,7,0,by decide⟩⟩,by decide⟩
+
+end SheetTrace.Lsalt

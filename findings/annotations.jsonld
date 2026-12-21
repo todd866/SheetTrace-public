@@ -211,6 +211,20 @@
         "https://doi.org/10.1136/bmj-2021-068585",
         "https://doi.org/10.1007/s11739-023-03434-1"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-015.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two tables assign the same ventilation-free means to opposite arms. The registry agrees with Table 3. The last adjusted analysis includes 28 of 61 people. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-015.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1136/bmjopen-2023-076142"
+      ]
     }
   ]
 }

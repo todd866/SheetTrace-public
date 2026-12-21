@@ -18,6 +18,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-012](ST-012.md) | Six mortality test rows agree across two ICU reports | Which patients contributed to each calculation? |
 | [ST-013](ST-013.md) | A pooled D-dimer group mixes individual and study classifications | How many people fell below the cutoff? |
 | [ST-014](ST-014.md) | A 72-hour total appears as daily exposure in an awake-proning review | Does the evidence support a four-hour threshold? |
+| [ST-015](ST-015.md) | Consecutive tables reverse the group means for ventilation-free days | How much of the adjusted difference comes from changing the sample? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

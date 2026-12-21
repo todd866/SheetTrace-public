@@ -10,6 +10,8 @@ When did the repeats enter the analysis? Recomputing the ranks and regression re
 
 ## Can a result answer the clinical question?
 
+In a [61-person trial](findings/ST-015.md), two tables assign the same means to opposite treatment groups. The reported difference grows from 1.9 to 6.7 ventilation-free days as the analysis narrows to 28 people. How much came from changing the sample?
+
 Where did [WHO’s 2.8 hours per day](PRONING.md) come from? We traced the practical target and the intubation estimate separately.
 
 A separate [review of ten trials](findings/ST-014.md) counted six hours over three days as six hours per day. Removing that trial barely changes the overall result. The proposed four-hour threshold rests on a comparison in which just one small trial supplied the shorter group’s estimate.

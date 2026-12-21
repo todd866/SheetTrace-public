@@ -207,5 +207,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-015",
+    "title": "Which group had more ventilation-free days?",
+    "dois": [
+      "10.1136/bmjopen-2023-076142"
+    ],
+    "location": "Abstract, Results, Tables 2 and 3, NCT04402957 results",
+    "summary": "Two tables assign the same ventilation-free means to opposite arms. The registry agrees with Table 3. The last adjusted analysis includes 28 of 61 people.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-015.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/lsalt.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

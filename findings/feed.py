@@ -112,6 +112,13 @@ ITEMS = [
         "Review Table 1 and Figure 3, COVID-PRONE Methods, Results and Table 2, second review Table 1 and Figure 3",
         "The review lists a 72-hour total as daily exposure and plots 35 events as intubations where the trial reports 11 ventilations. Omitting the trial changes the pooled odds ratio from 0.77 to 0.75.",
     ),
+    (
+        "ST-015",
+        "lsalt",
+        "10.1136/bmjopen-2023-076142",
+        "Abstract, Results, Tables 2 and 3, NCT04402957 results",
+        "Two tables assign the same ventilation-free means to opposite arms. The registry agrees with Table 3. The last adjusted analysis includes 28 of 61 people.",
+    ),
 ]
 
 
