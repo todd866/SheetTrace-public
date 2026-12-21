@@ -1621,6 +1621,48 @@
       "target": [
         "https://doi.org/10.1097/PR9.0000000000001336"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-111.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Both PCR groups account for 55 vaccinated participants out of 94. The overall column reports 80 of 94. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-111.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1136/bmjopen-2022-065568"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-112.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Hospitalised and non-hospitalised counts sum to 106 cases of pneumonia or pneumonitis. The overall column gives 125. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-112.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/S1470-2045(20)30314-4"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-113.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Subgroup counts total 640, consistent with the overall percentage. The printed total is 340. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-113.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1093/ehjopen/oeaf130"
+      ]
     }
   ]
 }

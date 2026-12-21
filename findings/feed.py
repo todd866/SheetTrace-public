@@ -784,6 +784,27 @@ ITEMS = [
         "Table 2 and Results",
         "The reported 22.93% implies 567 visits with 130 events. The surrounding rows allow at most 538. Direct division reverses the crude comparison.",
     ),
+    (
+        "ST-111",
+        "group_totals",
+        "10.1136/bmjopen-2022-065568",
+        "Table 1, two or more vaccination doses",
+        "Both PCR groups account for 55 vaccinated participants out of 94. The overall column reports 80 of 94.",
+    ),
+    (
+        "ST-112",
+        "group_totals",
+        "10.1016/S1470-2045(20)30314-4",
+        "Table 2, complications",
+        "Hospitalised and non-hospitalised counts sum to 106 cases of pneumonia or pneumonitis. The overall column gives 125.",
+    ),
+    (
+        "ST-113",
+        "group_totals",
+        "10.1093/ehjopen/oeaf130",
+        "Table 1, acute myocardial infarction",
+        "Subgroup counts total 640, consistent with the overall percentage. The printed total is 340.",
+    ),
 ]
 
 

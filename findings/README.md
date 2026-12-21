@@ -114,6 +114,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-108](ST-108.md) | Patient composition | Which patient counts do the death rates support? |
 | [ST-109](ST-109.md) | Stroke care | Does 58/377 mean 58 deaths among 377 patients? |
 | [ST-110](ST-110.md) | Telemedicine and pain | Which group had more mild-pain visits? |
+| [ST-111](ST-111.md) | Vaccination coverage | Was coverage 85% or 59%? |
+| [ST-112](ST-112.md) | Thoracic cancer registry | Which prevalence should be extracted? |
+| [ST-113](ST-113.md) | Myocarditis cohort | Which count agrees with the reported 15.7%? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

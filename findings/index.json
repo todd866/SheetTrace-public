@@ -1618,5 +1618,47 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-111",
+    "title": "Was vaccination coverage 85% or 59%?",
+    "dois": [
+      "10.1136/bmjopen-2022-065568"
+    ],
+    "location": "Table 1, two or more vaccination doses",
+    "summary": "Both PCR groups account for 55 vaccinated participants out of 94. The overall column reports 80 of 94.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-111.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/group_totals.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-112",
+    "title": "How many registry patients had pneumonia or pneumonitis?",
+    "dois": [
+      "10.1016/S1470-2045(20)30314-4"
+    ],
+    "location": "Table 2, complications",
+    "summary": "Hospitalised and non-hospitalised counts sum to 106 cases of pneumonia or pneumonitis. The overall column gives 125.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-112.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/group_totals.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-113",
+    "title": "A subgroup contains 279 more infarctions than the whole cohort",
+    "dois": [
+      "10.1093/ehjopen/oeaf130"
+    ],
+    "location": "Table 1, acute myocardial infarction",
+    "summary": "Subgroup counts total 640, consistent with the overall percentage. The printed total is 340.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-113.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/group_totals.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
