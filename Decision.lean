@@ -61,3 +61,18 @@ theorem deathOrder (z : Nat) (hz : z ≤ 4) :
     2*120 < (9-z)*107 ∧ 2*107 < (9-z)*109 := by omega
 
 end SheetTrace.Rapid
+
+namespace SheetTrace.Prone
+
+-- Conditional on intubation being a subset of the trial's ventilation endpoint.
+theorem excess (a b : Nat) (ha : a ≤ 6) (hb : b ≤ 5) :
+    12 ≤ 18 - a ∧ 12 ≤ 17 - b ∧ 24 ≤ 35 - (a+b) := by omega
+
+-- Even the direction of the trial's crude intubation contrast is unidentified
+-- from these two upper bounds alone. Both witnesses use positive counts.
+theorem bothDirections :
+    ∃ a b c d : Nat, a ≤ 6 ∧ b ≤ 5 ∧ c ≤ 6 ∧ d ≤ 5 ∧
+      a*122 < b*126 ∧ c*122 > d*126 := by
+  exact ⟨1, 5, 6, 1, by decide⟩
+
+end SheetTrace.Prone

@@ -195,6 +195,22 @@
         "https://doi.org/10.1007/s10238-022-00876-3",
         "https://doi.org/10.1136/bmj.n2400"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-014.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The review lists a 72-hour total as daily exposure and plots 35 events as intubations where the trial reports 11 ventilations. Omitting the trial changes the pooled odds ratio from 0.77 to 0.75. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-014.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12890-023-02442-3",
+        "https://doi.org/10.1136/bmj-2021-068585",
+        "https://doi.org/10.1007/s11739-023-03434-1"
+      ]
     }
   ]
 }

@@ -105,6 +105,13 @@ ITEMS = [
         "Review pp. 2–4, RAPID Table 1, Figure 2 and Figure S6",
         "The review mixes trial averages and individual measurements. RAPID contributes 227 or 238 participants below the cutoff to the high group of 1,348. The trial table and figures reverse the subgroup sizes.",
     ),
+    (
+        "ST-014",
+        "prone",
+        "10.1186/s12890-023-02442-3 10.1136/bmj-2021-068585 10.1007/s11739-023-03434-1",
+        "Review Table 1 and Figure 3, COVID-PRONE Methods, Results and Table 2, second review Table 1 and Figure 3",
+        "The review lists a 72-hour total as daily exposure and plots 35 events as intubations where the trial reports 11 ventilations. Omitting the trial changes the pooled odds ratio from 0.77 to 0.75.",
+    ),
 ]
 
 
