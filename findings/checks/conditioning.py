@@ -45,6 +45,8 @@ def audit(get=fetch):
                 raise ValueError(k)
         roots.append(ET.fromstring(data))
     review, source = roots
+    if source.findtext(".//article-meta/article-id[@pub-id-type='doi']") != "10.1183/13993003.00547-2020":
+        raise ValueError("source DOI")
     g = rows(source,3)
     icu = next(r for r in g if r[0]=="Admission to ICU")
     result = {}
