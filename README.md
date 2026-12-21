@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+In [three reviews](findings/ST-030.md), a study’s odds ratio falls below its confidence interval. The review repeats all three numbers. One describes lower risk despite an interval compatible with higher or lower odds.
+
 In [four reviews of awake prone positioning](findings/ST-029.md), 430 participants from Mexico count twice. One review also treats a journal summary as a separate trial. Removing both overlaps brings its intubation analysis from **3,263 to 2,433** nominal participants. The direction of the result holds.
 
 A [review of awake prone positioning](findings/ST-028.md) gives **57.8% of the weight** in its ventilation analysis to a row that treats percentages as patient counts. Omitting the row moves the odds ratio from **0.42 to 0.91**. The answer also depends on whether we use the statistical model in the Methods or the one in the figure.

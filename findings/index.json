@@ -432,5 +432,24 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-030",
+    "title": "Three reviews repeat an estimate below its confidence interval",
+    "dois": [
+      "10.3390/ijerph17176268",
+      "10.1016/j.drugalcdep.2021.109150",
+      "10.2147/ijgm.s381070",
+      "10.1371/journal.pone.0299743",
+      "10.3389/fpubh.2022.841906",
+      "10.1097/md.0000000000034405"
+    ],
+    "location": "Three original Table 3 entries and the corresponding review Tables 1, 1 and 4",
+    "summary": "Three reviews repeat an odds ratio and both confidence limits from the study cited in the same row. Each estimate falls below its lower limit.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-030.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/transfer.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -33,6 +33,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-027](ST-027.md) | A mortality plot mixes two populations and counts one trial twice | Which patients supplied the denominator? |
 | [ST-028](ST-028.md) | A ventilation plot uses percentages as event counts | How much weight depends on the unit of measurement? |
 | [ST-029](ST-029.md) | Four reviews separately weight 430 participants already in the parent trial | How many independent participants support the estimate? |
+| [ST-030](ST-030.md) | Three reviews repeat estimates below their confidence intervals | Which numbers survived the review process unchanged? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

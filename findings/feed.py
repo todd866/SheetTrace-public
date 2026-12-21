@@ -217,6 +217,13 @@ ITEMS = [
         "Lee Figures 2 and 5, Peng Figures 4 and 5, Cao Figures 3 and 4, Alsarayreh Figures 3 and 5",
         "Four reviews weight a Mexican component trial separately from its international parent. One also weights a journal summary alongside the original. All eight intervals retain their relation to 1.",
     ),
+    (
+        "ST-030",
+        "transfer",
+        "10.3390/ijerph17176268 10.1016/j.drugalcdep.2021.109150 10.2147/ijgm.s381070 10.1371/journal.pone.0299743 10.3389/fpubh.2022.841906 10.1097/md.0000000000034405",
+        "Three original Table 3 entries and the corresponding review Tables 1, 1 and 4",
+        "Three reviews repeat an odds ratio and both confidence limits from the study cited in the same row. Each estimate falls below its lower limit.",
+    ),
 ]
 
 

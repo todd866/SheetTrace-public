@@ -435,6 +435,25 @@
         "https://doi.org/10.1186/s12879-023-08393-8",
         "https://doi.org/10.1186/s12871-026-03963-0"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-030.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three reviews repeat an odds ratio and both confidence limits from the study cited in the same row. Each estimate falls below its lower limit. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-030.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/ijerph17176268",
+        "https://doi.org/10.1016/j.drugalcdep.2021.109150",
+        "https://doi.org/10.2147/ijgm.s381070",
+        "https://doi.org/10.1371/journal.pone.0299743",
+        "https://doi.org/10.3389/fpubh.2022.841906",
+        "https://doi.org/10.1097/md.0000000000034405"
+      ]
     }
   ]
 }
