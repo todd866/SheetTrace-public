@@ -4,6 +4,8 @@
 
 [Four microscopy fields, two cell types](findings/ST-142.md) Two papers show the same grid as evidence about different cells. A correction to one paper covers a different figure.
 
+[Follow-up across 61 additional coauthor pairs](evaluation/FIGURE_FOLLOWUP.md) found no further qualifying overlap. The comparison included 122 pairs from other collaborating teams.
+
 [What did the kidney disease meta-analysis measure?](findings/ST-140.md) Two studies supply 78.5% of the weight. Their counts match admission urea and creatinine categories. The pooled odds ratio reproduces exactly to the reported precision. The chronic disease classification needs verification.
 
 [Why do Alpha and Delta controls show the same tissue?](findings/ST-141.md) In two figures the same field appears under different headings. Both matches trace to an earlier paper.
