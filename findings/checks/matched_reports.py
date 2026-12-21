@@ -32,6 +32,35 @@ def read(pmc, ext, digest):
     return data
 
 
+def uptake():
+    article = ET.fromstring(read("PMC13521041", "xml",
+        "28ca792e312570774148fec380d2450a85dfb9cec9f0128e6afb95986159ca35"))
+    review = ET.fromstring(read("PMC7993408", "xml",
+        "69211609ffa2206a92456908a997b3a2f8cc24b001f09e203bf70c058087ea2b"))
+    def text(node):
+        return " ".join("".join(node.itertext()).split())
+    if "10.1016/j.jcrc.2023.154291" not in text(article.find(".//ref[@id='R22']")):
+        raise ValueError("Check reference 22")
+    paragraph, = [p for p in article.findall("./body//p")
+                  if p.find(".//xref[@rid='R22']") is not None and
+                  "lower rates of secondary viral and fungal infections" in text(p)]
+    if paragraph.find(".//xref[@rid='R23']") is None:
+        raise ValueError("Check co-citation")
+    if "10.1016/j.jcv.2020.104577" not in text(review.find(".//ref[@id='ref146']")):
+        raise ValueError("Check review reference")
+    results = {}
+    for key in ("T1","T2"):
+        table = review.find(f".//table-wrap[@id='{key}']")
+        row, = [r for r in table.iter("tr") if r.find(".//xref[@rid='ref146']") is not None]
+        cells = [text(c) for c in row]
+        a,n = map(int,cells[2:4])
+        if round(100*a/n,2) != float(cells[4]):
+            raise ValueError("Check printed prevalence")
+        results[key] = dict(count=a,denominator=n,printed=float(cells[4]),
+                            alternative_percent=round(100*a/189,2))
+    return dict(co_cited=True,review=results)
+
+
 def audit():
     out = {}
     for pmc,(xml,pdf,table,indices) in SOURCES.items():
@@ -54,6 +83,7 @@ def audit():
                 record["eleven_missing"] = {n:envelope(a,b,n,11) for n in (189,251)}
             rows.append(record)
         out[pmc]=rows
+    out["later_sources"] = uptake()
     return out
 
 
