@@ -1492,5 +1492,103 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-102",
+    "title": "How many survey responses came from Italy?",
+    "dois": [
+      "10.3389/fpsyg.2021.805790"
+    ],
+    "location": "Table 1",
+    "summary": "The Italian column is headed 920 but its sex counts total 944. One combined residence count is 88 for groups of 730 and 150.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-102.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/survey_margins.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-103",
+    "title": "Which diagnosis accounts for five of the nine controls?",
+    "dois": [
+      "10.1016/j.ccell.2021.01.001"
+    ],
+    "location": "Table 1",
+    "summary": "The control column lists lymphoma as 4/9 (55.6%) and leukemia as 5/9 (44.4%). The two percentages fit the opposite fractions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-103.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/paired_rates.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-104",
+    "title": "Was the vaccination group predominantly male or female?",
+    "dois": [
+      "10.1002/cti2.1369"
+    ],
+    "location": "Table 5",
+    "summary": "The vaccination group lists male as 31% (33/48) and female as 69% (15/48). The two percentages fit the opposite fractions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-104.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/paired_rates.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-105",
+    "title": "Which group had more worsening events after matching?",
+    "dois": [
+      "10.1016/j.ijid.2022.02.034"
+    ],
+    "location": "Table 3",
+    "summary": "In the propensity-score section, worsening is listed as 3/67 (6.0%) with HCQ/CQ and 4/67 (4.5%) without. The two percentages fit the opposite fractions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-105.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/paired_rates.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-106",
+    "title": "Can the other columns distinguish the counts from the percentages?",
+    "dois": [
+      "10.3389/fimmu.2022.923017"
+    ],
+    "location": "Table 1",
+    "summary": "Both the IBFD PIS and MGSTI score sections list 6/11 (45.5%) followed by 5/11 (54.5%) in the worsening column. The two percentages fit the opposite fractions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-106.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/paired_rates.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-107",
+    "title": "How frequent was dyspnea or wheezing in the Alpha period?",
+    "dois": [
+      "10.1016/j.idnow.2022.09.012"
+    ],
+    "location": "Table 3",
+    "summary": "Period 2 lists yes as 1,091/1,332 (18.1%) and no as 241/1,332 (81.9%). The two percentages fit the opposite fractions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-107.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/paired_rates.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-108",
+    "title": "Which patient counts do the death rates support?",
+    "dois": [
+      "10.11606/s1518-8787.2022056004045"
+    ],
+    "location": "Table 1",
+    "summary": "The female row gives 21,875/49,197 (55.5%) and the male row gives 27,322/49,197 (44.5%). The two percentages fit the opposite fractions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-108.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/paired_rates.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

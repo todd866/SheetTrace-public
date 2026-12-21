@@ -105,6 +105,13 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-099](ST-099.md) | Mortality regression | How many exclusions could reconcile the estimates? |
 | [ST-100](ST-100.md) | COVID-19 intensive care | Which cohort do the 14 rows describe? |
 | [ST-101](ST-101.md) | COVID-19 ventilation | Which threshold counts agree with the median and the reported test? |
+| [ST-102](ST-102.md) | Survey denominators | How many survey responses came from Italy? |
+| [ST-103](ST-103.md) | Cancer controls | Which diagnosis accounts for five of the nine controls? |
+| [ST-104](ST-104.md) | Vaccination cohort | Was the vaccination group predominantly male or female? |
+| [ST-105](ST-105.md) | Matched COVID-19 groups | Which group had more worsening events after matching? |
+| [ST-106](ST-106.md) | Worsening group | Can the other columns distinguish the counts from the percentages? |
+| [ST-107](ST-107.md) | Dyspnea or wheezing | How frequent was dyspnea or wheezing in the Alpha period? |
+| [ST-108](ST-108.md) | Patient composition | Which patient counts do the death rates support? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

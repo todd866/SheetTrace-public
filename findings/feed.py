@@ -721,6 +721,55 @@ ITEMS = [
         "Table 3, interleukin-8 before invasive ventilation",
         "The median allows at most 11 of 23 measurements at or above 62. The table reports 14. No split at the given group sizes yields the printed p-value under three standard tests.",
     ),
+    (
+        "ST-102",
+        "survey_margins",
+        "10.3389/fpsyg.2021.805790",
+        "Table 1",
+        "The Italian column is headed 920 but its sex counts total 944. One combined residence count is 88 for groups of 730 and 150.",
+    ),
+    (
+        "ST-103",
+        "paired_rates",
+        "10.1016/j.ccell.2021.01.001",
+        "Table 1",
+        "The control column lists lymphoma as 4/9 (55.6%) and leukemia as 5/9 (44.4%). The two percentages fit the opposite fractions.",
+    ),
+    (
+        "ST-104",
+        "paired_rates",
+        "10.1002/cti2.1369",
+        "Table 5",
+        "The vaccination group lists male as 31% (33/48) and female as 69% (15/48). The two percentages fit the opposite fractions.",
+    ),
+    (
+        "ST-105",
+        "paired_rates",
+        "10.1016/j.ijid.2022.02.034",
+        "Table 3",
+        "In the propensity-score section, worsening is listed as 3/67 (6.0%) with HCQ/CQ and 4/67 (4.5%) without. The two percentages fit the opposite fractions.",
+    ),
+    (
+        "ST-106",
+        "paired_rates",
+        "10.3389/fimmu.2022.923017",
+        "Table 1",
+        "Both the IBFD PIS and MGSTI score sections list 6/11 (45.5%) followed by 5/11 (54.5%) in the worsening column. The two percentages fit the opposite fractions.",
+    ),
+    (
+        "ST-107",
+        "paired_rates",
+        "10.1016/j.idnow.2022.09.012",
+        "Table 3",
+        "Period 2 lists yes as 1,091/1,332 (18.1%) and no as 241/1,332 (81.9%). The two percentages fit the opposite fractions.",
+    ),
+    (
+        "ST-108",
+        "paired_rates",
+        "10.11606/s1518-8787.2022056004045",
+        "Table 1",
+        "The female row gives 21,875/49,197 (55.5%) and the male row gives 27,322/49,197 (44.5%). The two percentages fit the opposite fractions.",
+    ),
 ]
 
 
