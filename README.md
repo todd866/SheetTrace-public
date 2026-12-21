@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[An odds ratio of 7.90 or 0.91?](findings/ST-131.md) The answer depends on which cells an analyst extracts. Two adjacent rows give enough information to reconstruct the counts compatible with the reported estimates.
+
 [All four p-values fall below the possible minimum.](findings/ST-129.md) A matched COVID-19 study reports p < 0.001 four times. Across every pairing of the published counts, the smallest exact p-value is 0.015625. [A second study](findings/ST-130.md) shows how missing follow-up can change the answer.
 
 [How could 17 people change from positive to negative if only 13 started positive?](findings/ST-128.md) A COVID-19 trial reports 17 negatives at follow-up. None of the 17 possible paired tables produces the abstract’s p-value. The registry lists first submission 132 days after completion.

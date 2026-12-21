@@ -924,6 +924,13 @@ ITEMS = [
         "Table 2, prevalence at diagnosis and follow-up",
         "Five printed comparisons conflict with the paired margins under both stated and percentage-implied cohort sizes. Different subsets can reconcile some rows.",
     ),
+    (
+        "ST-131",
+        "complement_odds",
+        "10.1093/ofid/ofad532",
+        "Table 2 therapy rows and Table 1 totals",
+        "Two second-column cells complete the first group. Unique alternative counts reproduce both crude odds ratios and Pearson p-values given fixed group sizes.",
+    ),
 ]
 
 

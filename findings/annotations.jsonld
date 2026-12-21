@@ -1902,6 +1902,20 @@
       "target": [
         "https://doi.org/10.1016/j.jcv.2020.104577"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-131.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two second-column cells complete the first group. Unique alternative counts reproduce both crude odds ratios and Pearson p-values given fixed group sizes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-131.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1093/ofid/ofad532"
+      ]
     }
   ]
 }
