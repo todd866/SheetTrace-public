@@ -91,6 +91,13 @@ ITEMS = [
         "Plan pp. 11 and 16–17, NCT04542213 and paper p. 3",
         "The filed plan sizes the trial on glucose and the paper on clinical events. Outcome priorities differ between the current registry and paper. The timing of any amendment is unresolved.",
     ),
+    (
+        "ST-012",
+        "icu",
+        "10.7759/cureus.57551 10.7759/cureus.77602",
+        "2024 Table 8 and 2025 Table 5",
+        "Six ROC rows coincide across reports with different cohort sizes. Five predictive-value and accuracy triples each imply 150 deaths and 103 discharges under ordinary rounding. The analysis populations remain unresolved.",
+    ),
 ]
 
 

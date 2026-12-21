@@ -3,6 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 cargo test --offline
 cargo build --offline
+lean Diagnostic.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

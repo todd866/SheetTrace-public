@@ -29,6 +29,7 @@ SheetTrace checks published tables, figures and spreadsheets. Each finding links
 | Does another table help locate an error? | [Heart failure counts in a randomised trial](findings/ST-007.md) |
 | Can the reported statistics be reproduced? | [Identical counts with different p-values](findings/ST-006.md) · [Five p-values above one](findings/ST-004.md) |
 | Can we trace a likely table error? | [Mortality counts and a one-row shift](findings/ST-009.md) · [Estimates outside their intervals](findings/ST-010.md) |
+| Can percentages recover a cohort size? | [Five mortality tests in two ICU studies](findings/ST-012.md) · [Lean proof](Diagnostic.lean) |
 | Which outcome determined the trial size? | [Glucose, ventilation and mortality in a COVID-19 trial](findings/ST-011.md) |
 | What can a literal text search miss? | [Mixed alphabets in five PDFs](findings/ST-005.md) |
 

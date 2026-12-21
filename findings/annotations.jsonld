@@ -165,6 +165,21 @@
       "target": [
         "https://doi.org/10.1038/s41598-021-04511-1"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-012.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Six ROC rows coincide across reports with different cohort sizes. Five predictive-value and accuracy triples each imply 150 deaths and 103 discharges under ordinary rounding. The analysis populations remain unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-012.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7759/cureus.57551",
+        "https://doi.org/10.7759/cureus.77602"
+      ]
     }
   ]
 }
