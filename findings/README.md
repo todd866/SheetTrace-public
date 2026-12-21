@@ -132,6 +132,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-126](ST-126.md) | A single percentage reproduces 43 exact counts | Were the counts measured individually or reconstructed from a summary? |
 | [ST-127](ST-127.md) | Correct totals conceal 100 incompatible rows | Can the original pairing be recovered? |
 | [ST-128](ST-128.md) | 17 conversions from only 13 baseline positives | Which comparison produced the reported p-value? |
+| [ST-129](ST-129.md) | All four p-values below the attainable minimum | Which pairs entered each test? |
+| [ST-130](ST-130.md) | A single change with p below 0.0001 | Were the same patients counted at both visits? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

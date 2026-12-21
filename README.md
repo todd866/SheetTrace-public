@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[All four p-values fall below the possible minimum.](findings/ST-129.md) A matched COVID-19 study reports p < 0.001 four times. Across every pairing of the published counts, the smallest exact p-value is 0.015625. [A second study](findings/ST-130.md) shows how missing follow-up can change the answer.
+
 [How could 17 people change from positive to negative if only 13 started positive?](findings/ST-128.md) A COVID-19 trial reports 17 negatives at follow-up. None of the 17 possible paired tables produces the abstract’s p-value. The registry lists first submission 132 days after completion.
 
 [Three correct totals, 100 incompatible rows.](findings/ST-127.md) A plant genetics comparison shows how a table can pass every column total check and still leave more than 10¹³⁶ possible ways to pair the counts.

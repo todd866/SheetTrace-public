@@ -1872,5 +1872,33 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-129",
+    "title": "Four matched comparisons, four p-values below the possible minimum",
+    "dois": [
+      "10.1016/j.jcrc.2023.154291"
+    ],
+    "location": "Table 3, secondary infections in 56 matched pairs",
+    "summary": "All four rows report p < 0.001. The smallest possible two-sided exact McNemar p-value across all four is 0.015625, assuming complete pairs.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-129.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/matched_reports.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-130",
+    "title": "One change gives p < 0.0001, while a drop of 66 gives p = 0.58",
+    "dois": [
+      "10.1016/j.jcv.2020.104577"
+    ],
+    "location": "Table 2, prevalence at diagnosis and follow-up",
+    "summary": "Five printed comparisons conflict with the paired margins under both stated and percentage-implied cohort sizes. Different subsets can reconcile some rows.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-130.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/matched_reports.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

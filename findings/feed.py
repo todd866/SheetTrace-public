@@ -910,6 +910,20 @@ ITEMS = [
         "Abstract, Tables 1 and 2, Methods and ClinicalTrials.gov NCT07068282",
         "Only 13 baseline positives are reported. The claimed 17 conversions and p = 0.0016 cannot be recovered from any complete-case paired table. ClinicalTrials.gov submission followed completion.",
     ),
+    (
+        "ST-129",
+        "matched_reports",
+        "10.1016/j.jcrc.2023.154291",
+        "Table 3, secondary infections in 56 matched pairs",
+        "All four rows report p < 0.001. The smallest possible two-sided exact McNemar p-value across all four is 0.015625, assuming complete pairs.",
+    ),
+    (
+        "ST-130",
+        "matched_reports",
+        "10.1016/j.jcv.2020.104577",
+        "Table 2, prevalence at diagnosis and follow-up",
+        "Five printed comparisons conflict with the paired margins under both stated and percentage-implied cohort sizes. Different subsets can reconcile some rows.",
+    ),
 ]
 
 

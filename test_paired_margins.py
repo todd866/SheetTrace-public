@@ -24,3 +24,26 @@ class Paired(unittest.TestCase):
         self.assertEqual(next(possibilities(0,0,0,0))["exact"],1)
         with self.assertRaises(ValueError):
             list(possibilities(3,1,0,3))
+
+
+class Envelope(unittest.TestCase):
+    def test_independent(self):
+        from evaluation.paired_margins import envelope
+        from scipy.stats import binomtest
+        for a,b in ((8,3),(7,13),(2,6),(1,8),(0,0),(4,4),(51,52)):
+            got = envelope(a,b,56)
+            tests = []
+            for overlap in range(max(0,a+b-56),min(a,b)+1):
+                n = a+b-2*overlap
+                tests.append(binomtest(a-overlap,n).pvalue if n else 1.)
+            self.assertAlmostEqual(got["exact"][0],min(tests))
+            self.assertAlmostEqual(got["exact"][1],max(tests))
+
+    def test_missing(self):
+        from evaluation.paired_margins import envelope
+        for a,b in product(range(6),range(4)):
+            all_tables={(pp,pn,np,nn) for pp,pn,np,nn in product(range(4),repeat=4)
+                        if pp+pn+np+nn==3 and pp+np==b and a-2<=pp+pn<=a}
+            self.assertEqual(envelope(a,b,5,2)["tables"],len(all_tables))
+        with self.assertRaises(ValueError):
+            envelope(3,4,5,2)

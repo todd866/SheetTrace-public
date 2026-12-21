@@ -1874,6 +1874,34 @@
       "target": [
         "https://doi.org/10.3389/froh.2026.1943222"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-129.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All four rows report p < 0.001. The smallest possible two-sided exact McNemar p-value across all four is 0.015625, assuming complete pairs. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-129.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.jcrc.2023.154291"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-130.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Five printed comparisons conflict with the paired margins under both stated and percentage-implied cohort sizes. Different subsets can reconcile some rows. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-130.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.jcv.2020.104577"
+      ]
     }
   ]
 }
