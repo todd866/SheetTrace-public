@@ -1914,5 +1914,33 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-132",
+    "title": "Which group went to intensive care?",
+    "dois": [
+      "10.1002/emp2.13061"
+    ],
+    "location": "Table 3, ICU admission by 48 hours and floor-only reference",
+    "summary": "The counts give 0.87. Exchanging 767 and 333 in one column reproduces 4.61 and both confidence limits.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-132.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/one_group.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-133",
+    "title": "A comparison reverses direction and an interval changes rows",
+    "dois": [
+      "10.1186/s12866-026-05175-5"
+    ],
+    "location": "Tables 3 and 5 and results text",
+    "summary": "The leukocytosis counts give 0.20 against 3.95. The text gives ICU admission the interval displayed for ventilation.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-133.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/one_group.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

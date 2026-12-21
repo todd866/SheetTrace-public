@@ -931,6 +931,20 @@ ITEMS = [
         "Table 2 therapy rows and Table 1 totals",
         "Two second-column cells complete the first group. Unique alternative counts reproduce both crude odds ratios and Pearson p-values given fixed group sizes.",
     ),
+    (
+        "ST-132",
+        "one_group",
+        "10.1002/emp2.13061",
+        "Table 3, ICU admission by 48 hours and floor-only reference",
+        "The counts give 0.87. Exchanging 767 and 333 in one column reproduces 4.61 and both confidence limits.",
+    ),
+    (
+        "ST-133",
+        "one_group",
+        "10.1186/s12866-026-05175-5",
+        "Tables 3 and 5 and results text",
+        "The leukocytosis counts give 0.20 against 3.95. The text gives ICU admission the interval displayed for ventilation.",
+    ),
 ]
 
 

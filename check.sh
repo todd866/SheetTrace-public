@@ -24,6 +24,7 @@ lean NestedCounts.lean
 lean PairedMargins.lean
 lean MatchedTail.lean
 lean ComplementOdds.lean
+lean OneGroup.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

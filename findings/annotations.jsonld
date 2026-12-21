@@ -1916,6 +1916,34 @@
       "target": [
         "https://doi.org/10.1093/ofid/ofad532"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-132.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The counts give 0.87. Exchanging 767 and 333 in one column reproduces 4.61 and both confidence limits. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-132.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1002/emp2.13061"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-133.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The leukocytosis counts give 0.20 against 3.95. The text gives ICU admission the interval displayed for ventilation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-133.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12866-026-05175-5"
+      ]
     }
   ]
 }
