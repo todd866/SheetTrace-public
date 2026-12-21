@@ -930,5 +930,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-063",
+    "title": "How many observations support the cardiovascular estimate?",
+    "dois": [
+      "10.1371/journal.pone.0275131"
+    ],
+    "location": "S1 data and Tables 2 and 5",
+    "summary": "A 37-row block repeats across 87 fields. Cardiovascular counts agree with Table 2 and conflict with Table 5.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-063.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/icu_profiles.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

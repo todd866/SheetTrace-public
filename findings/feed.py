@@ -448,6 +448,13 @@ ITEMS = [
         "Both S1 files, both demographic tables and clinician Figure 3",
         "Both files match byte for byte and reproduce caregiver counts. The clinician figure needs item denominators smaller than 30 under ordinary rounding.",
     ),
+    (
+        "ST-063",
+        "icu_profiles",
+        "10.1371/journal.pone.0275131",
+        "S1 data and Tables 2 and 5",
+        "A 37-row block repeats across 87 fields. Cardiovascular counts agree with Table 2 and conflict with Table 5.",
+    ),
 ]
 
 

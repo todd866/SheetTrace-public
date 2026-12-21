@@ -66,6 +66,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-060](ST-060.md) | Self-care in a health survey | How many independent observations support the regression? |
 | [ST-061](ST-061.md) | Eight unusually wide intervals | Which variances entered the meta-analysis? |
 | [ST-062](ST-062.md) | Caregivers and clinicians | Which file supports the clinician results? |
+| [ST-063](ST-063.md) | COVID-19 ICU mortality and cardiovascular disease | How many independent admissions support the estimate? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

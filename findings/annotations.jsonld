@@ -933,6 +933,20 @@
         "https://doi.org/10.1371/journal.pone.0253441",
         "https://doi.org/10.1371/journal.pone.0262498"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-063.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A 37-row block repeats across 87 fields. Cardiovascular counts agree with Table 2 and conflict with Table 5. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-063.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0275131"
+      ]
     }
   ]
 }
