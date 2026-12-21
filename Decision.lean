@@ -148,3 +148,75 @@ theorem minimumCannotDateNadir :
   simp [x] at y
 
 end SheetTrace.Ventilation
+
+namespace SheetTrace.Discharge
+
+-- At a fixed 1% baseline event risk, with event weights equal, multiplying
+-- 0.39 * 0.01 > 1.04 * after / 1827 by 10000 * 1827 gives this comparison.
+def favourable (after : Nat) := decide (39 * 1827 > 10400 * after)
+
+-- Keep even the trial-day event counts identical. Vary only the discharge day.
+def postCount (d : Nat) :=
+  (if d < 3 then 3 else 0) + (if d < 8 then 6 else 0) + (if d < 20 then 3 else 0)
+
+theorem datedCountsDoNotDetermineSign :
+    ¬ ∃ classify : Nat × Nat × Nat → Bool, ∀ d : Nat, 5 ≤ d → d ≤ 10 →
+      classify (3, 6, 3) = favourable (postCount d) := by
+  rintro ⟨classify, ok⟩
+  have a := ok 10 (by decide) (by decide)
+  have b := ok 5 (by decide) (by decide)
+  change classify (3, 6, 3) = true at a
+  change classify (3, 6, 3) = false at b
+  simp [a] at b
+
+theorem earlyBound (earlyHigh earlyLow : Nat)
+    (total : earlyHigh + earlyLow = 11) (low : earlyLow ≤ 3) :
+    8 ≤ earlyHigh ∧ earlyHigh ≤ 11 := by omega
+
+end SheetTrace.Discharge
+
+namespace SheetTrace.Tests
+
+-- A fixed deterministic rejection rule is itself a one-bit statistic.
+theorem oneBit {X : Type} (reject : X → Bool) :
+    ∃ encode : X → Bool, ∃ read : Bool → Bool, ∀ x, read (encode x) = reject x :=
+  ⟨reject, id, fun _ => rfl⟩
+
+-- A common record suffices exactly when all the tests agree on every pair it merges.
+theorem family {X Q M : Type} (record : X → M) (test : Q → X → Bool) :
+    (∀ q, ∃ read : M → Bool, ∀ x, read (record x) = test q x) ↔
+    (∀ x y, record x = record y → ∀ q, test q x = test q y) := by
+  constructor
+  · intro all x y h q
+    exact (SheetTrace.decisionFactors record (test q) false).mp (all q) x y h
+  · intro same q
+    exact (SheetTrace.decisionFactors record (test q) false).mpr
+      (fun x y h => same x y h q)
+
+-- If any coordinate may be queried later, exact answers recover the entire vector.
+theorem recoverBits {I M : Type} (record : (I → Bool) → M)
+    (ok : ∀ i : I, ∃ read : M → Bool, ∀ x, read (record x) = x i) :
+    ∃ recover : M → I → Bool, ∀ x, recover (record x) = x := by
+  classical
+  refine ⟨fun m i => Classical.choose (ok i) m, ?_⟩
+  intro x
+  funext i
+  exact Classical.choose_spec (ok i) x
+
+-- More downstream computation cannot distinguish inputs with identical records.
+theorem collision {X M Y : Type} (record : X → M) (ai : M → Y)
+    (x y : X) (same : record x = record y) : ai (record x) = ai (record y) :=
+  congrArg ai same
+
+end SheetTrace.Tests
+
+namespace SheetTrace.Tests
+
+-- Finite populations represented as lists with repetitions. Permutation of
+-- measured values preserves the number of rejections of every fixed test.
+theorem equalMeasuredLaw {X M : Type} (m : X → M) (reject : M → Bool)
+    (a b : List X) (same : (a.map m).Perm (b.map m)) :
+    ((a.map m).filter reject).length = ((b.map m).filter reject).length :=
+  (same.filter reject).length_eq
+
+end SheetTrace.Tests

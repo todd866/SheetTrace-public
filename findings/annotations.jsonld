@@ -269,6 +269,39 @@
         "https://doi.org/10.1371/journal.pone.0344866",
         "https://doi.org/10.1371/journal.pone.0293476"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-019.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The archived JPEG files for Figure EV1 and Figure 3 are identical. The PDF and journal HTML show distinct experiments. This is a retrieval discrepancy. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-019.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1038/s44319-024-00216-4"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-020.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The historical risk threshold uses a discharge-relative bleeding risk. The cited trial counted from the first dose. The two windows can give different decisions under the same assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-020.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.chest.2020.05.559",
+        "https://doi.org/10.1055/s-0040-1705137",
+        "https://doi.org/10.1177/1076029619886022",
+        "https://doi.org/10.1007/s11239-011-0549-x",
+        "https://doi.org/10.1371/journal.pmed.1002797",
+        "https://doi.org/10.1182/bloodadvances.2021005945"
+      ]
     }
   ]
 }

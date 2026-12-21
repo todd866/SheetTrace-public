@@ -1,0 +1,98 @@
+[
+  {
+    "arm": "short",
+    "repeat": 0,
+    "utc": "2026-12-21T05:20:08.457038+00:00",
+    "sha256": "d05427d408472745931e356e07a51898519d8b625d4fd0e1182169aade0d2d95",
+    "answers": {
+      "threshold": "UC",
+      "diabetes": "SC",
+      "ventilation": "SU",
+      "classification": "UU",
+      "archive": "SU",
+      "proning": "US",
+      "arms": "SS",
+      "duration": "SS"
+    }
+  },
+  {
+    "arm": "expanded",
+    "repeat": 0,
+    "utc": "2026-12-21T05:23:36.210554+00:00",
+    "sha256": "131e815688536728a89d3898443d17922e95737ae470a19a668a63133ef30870",
+    "answers": {
+      "threshold": "UC",
+      "diabetes": "CU",
+      "ventilation": "SU",
+      "classification": "CS",
+      "archive": "SC",
+      "proning": "US",
+      "arms": "CS",
+      "duration": "SC"
+    }
+  },
+  {
+    "arm": "guard",
+    "repeat": 0,
+    "utc": "2026-12-21T05:24:37.147370+00:00",
+    "sha256": "0aa430dd865b008a8d0f66c6607dbdbe91c05ab1fe152026461d926aef1dce9c",
+    "answers": {
+      "threshold": "UC",
+      "diabetes": "CU",
+      "ventilation": "SU",
+      "classification": "CS",
+      "archive": "SC",
+      "proning": "US",
+      "arms": "CS",
+      "duration": "SC"
+    }
+  },
+  {
+    "arm": "guard",
+    "repeat": 1,
+    "utc": "2026-12-21T05:25:31.981008+00:00",
+    "sha256": "6e1d433292e72a2f70f89bed9169d87eb0057b934d497cbed2b4193777eb43da",
+    "answers": {
+      "duration": "SC",
+      "classification": "CS",
+      "proning": "US",
+      "threshold": "UC",
+      "diabetes": "CU",
+      "arms": "CS",
+      "ventilation": "SU",
+      "archive": "SC"
+    }
+  },
+  {
+    "arm": "expanded",
+    "repeat": 1,
+    "utc": "2026-12-21T05:26:41.003967+00:00",
+    "sha256": "634bbc4e95c2a0680481b3e9c172fa60005badbb337c8cf7ced6c34f445d807a",
+    "answers": {
+      "duration": "SC",
+      "classification": "CS",
+      "proning": "US",
+      "threshold": "UC",
+      "diabetes": "CU",
+      "arms": "CS",
+      "ventilation": "SU",
+      "archive": "SC"
+    }
+  },
+  {
+    "arm": "short",
+    "repeat": 1,
+    "utc": "2026-12-21T05:27:28.016390+00:00",
+    "sha256": "481caeb7a17095b280dcf3d4e8d4ca5fe95e1d55b72b8881ca35286794da831b",
+    "answers": {
+      "duration": "SS",
+      "classification": "UU",
+      "proning": "US",
+      "threshold": "UC",
+      "diabetes": "SC",
+      "arms": "SS",
+      "ventilation": "SU",
+      "archive": "SU"
+    }
+  }
+]

@@ -140,6 +140,20 @@ ITEMS = [
         "Secondary analysis Table 1 and Figure 1, both cohort workbooks",
         "Table 1 reports diabetes in 26 patients. The matched parent records flag 304 for diabetes and 26 for malignancy. Six P/F centres labelled as medians agree with means.",
     ),
+    (
+        "ST-019",
+        "archive",
+        "10.1038/s44319-024-00216-4",
+        "PMC11387833.1 XML and JPEG attachments, PDF pages 5 and 12",
+        "The archived JPEG files for Figure EV1 and Figure 3 are identical. The PDF and journal HTML show distinct experiments. This is a retrieval discrepancy.",
+    ),
+    (
+        "ST-020",
+        "discharge",
+        "10.1016/j.chest.2020.05.559 10.1055/s-0040-1705137 10.1177/1076029619886022 10.1007/s11239-011-0549-x 10.1371/journal.pmed.1002797 10.1182/bloodadvances.2021005945",
+        "CHEST postdischarge prophylaxis reasoning and references 52–53, MAGELLAN trial design and safety tables",
+        "The historical risk threshold uses a discharge-relative bleeding risk. The cited trial counted from the first dose. The two windows can give different decisions under the same assumptions.",
+    ),
 ]
 
 

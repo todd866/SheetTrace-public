@@ -2,6 +2,10 @@
 
 **What clinical decision can the evidence support?**
 
+A [guideline calculation](findings/ST-020.md) needs to know how often patients bleed in the 35 days after leaving hospital. The trial started counting in hospital. Keep every bleed on the same date and change only the discharge dates. The estimated balance of benefit and harm can switch signs.
+
+How much can an AI recover from the published evidence? [The evaluation](evaluation/README.md) compares answers to the same questions before and after checking the underlying sources. A [pair of identical archive images](findings/ST-019.md) shows why source choice matters.
+
 In a [Bogotá COVID-19 study](findings/ST-018.md), 65.3% of patients who received invasive ventilation died, compared with 22.6% of those who never received it. Both counts check out. What would happen if a clinician intubated a patient now or continued non-invasive support?
 
 The spreadsheet records oxygenation on admission, at diagnosis and at its lowest point. Two patients can have identical values for all three, yet one reached that low before intubation and the other afterwards. [The Lean proof](Decision.lean) shows exactly which distinction disappears.
