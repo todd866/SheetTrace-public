@@ -1604,5 +1604,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-110",
+    "title": "Which group had more mild-pain visits?",
+    "dois": [
+      "10.1097/PR9.0000000000001336"
+    ],
+    "location": "Table 2 and Results",
+    "summary": "The reported 22.93% implies 567 visits with 130 events. The surrounding rows allow at most 538. Direct division reverses the crude comparison.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-110.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/pain_visits.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -777,6 +777,13 @@ ITEMS = [
         "Table 1, mortality and disability",
         "Five rows recover the published percentages when the last column uses non-events as the second number. Three exact p-values also agree.",
     ),
+    (
+        "ST-110",
+        "pain_visits",
+        "10.1097/PR9.0000000000001336",
+        "Table 2 and Results",
+        "The reported 22.93% implies 567 visits with 130 events. The surrounding rows allow at most 538. Direct division reverses the crude comparison.",
+    ),
 ]
 
 

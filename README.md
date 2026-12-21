@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Which group had more mild-pain visits?](findings/ST-110.md) The article reports **22.93% versus 28.00%**. Its fractions give **29.75% versus 28.00%**. The surrounding counts rule out a simple denominator fix.
+
 [Fourteen rows in two COVID-19 studies](findings/ST-100.md) match down to the p-values. The group sizes changed. The later table reports fatigue in **72 of 71 cases**.
 
 [Six counts and six percentages](findings/ST-096.md) appear in two studies under different headings. They fit the second and third vaccination groups exactly. In the dengue study the counts exceed the groups by **63 and 160 people**.
