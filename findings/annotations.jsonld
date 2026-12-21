@@ -302,6 +302,20 @@
         "https://doi.org/10.1371/journal.pmed.1002797",
         "https://doi.org/10.1182/bloodadvances.2021005945"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-021.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "With a decimal correction hypothesis, an independent-observation calculation reproduces the cough statistic. Identical daily distributions permit different participant-level intervals. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-021.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.31488/EJRM.121"
+      ]
     }
   ]
 }

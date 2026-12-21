@@ -26,6 +26,10 @@ A larger model given only the same summary cannot distinguish the two histories 
 
 Related research has examined [clinical decision-making with incomplete information](https://www.nature.com/articles/s41591-024-03097-1) and [why verifiable citations can accompany unsafe conclusions](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738261/). Here the question starts upstream. What distinctions survived the measurement, the paper, the synthesis and the record actually retrieved?
 
+## From the registry to the diary
+
+[Forty trials with repeated group means](TRAJECTORIES.md) let us check what one visit can miss. In [a 14-day diary](../findings/ST-021.md), we could reproduce the published p-value under independent errors. Changing only how daily ratings connect across time changes the uncertainty of a participant-level comparison.
+
 ## What changed when Gemini saw the original evidence?
 
 We froze the questions and keys before testing Gemini 4 Neon High on 21 December 2026 UTC. The two orders produced identical labels for every condition. Each row below describes one pass of the same 16 claims. The first short batch timed out without labels and was repeated with a longer allowance.

@@ -1,0 +1,317 @@
+{
+  "NCT04280705": {
+    "order": "same",
+    "any_flip": false,
+    "n": 6,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 2
+  },
+  "NCT04308668": {
+    "order": "same",
+    "any_flip": false,
+    "n": 2,
+    "kind": "SECONDARY",
+    "result_number": 8
+  },
+  "NCT04334460": {
+    "order": "same",
+    "any_flip": false,
+    "n": 4,
+    "kind": "OTHER_PRE_SPECIFIED",
+    "margin_flip": false,
+    "result_number": 10
+  },
+  "NCT04335136": {
+    "order": "same",
+    "any_flip": false,
+    "n": 5,
+    "kind": "SECONDARY",
+    "result_number": 12
+  },
+  "NCT04344184": {
+    "order": "same",
+    "any_flip": false,
+    "n": 2,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 7
+  },
+  "NCT04359797": {
+    "order": "same",
+    "any_flip": false,
+    "n": 5,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 2
+  },
+  "NCT04362137": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 6,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 12
+  },
+  "NCT04362189": {
+    "order": "same",
+    "any_flip": false,
+    "n": 3,
+    "kind": "SECONDARY",
+    "result_number": 10
+  },
+  "NCT04379271": {
+    "order": "same",
+    "any_flip": false,
+    "n": 4,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 47
+  },
+  "NCT04382391": {
+    "order": "same",
+    "any_flip": false,
+    "n": 5,
+    "kind": "SECONDARY",
+    "result_number": 10
+  },
+  "NCT04401579": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 6,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 2
+  },
+  "NCT04407507": {
+    "order": "same",
+    "any_flip": false,
+    "n": 3,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 2
+  },
+  "NCT04475588": {
+    "order": "same",
+    "any_flip": true,
+    "n": 4,
+    "kind": "PRIMARY",
+    "margin_flip": false,
+    "result_number": 11
+  },
+  "NCT04486313": {
+    "order": "same",
+    "any_flip": false,
+    "n": 2,
+    "kind": "OTHER_PRE_SPECIFIED",
+    "excludes_0": false,
+    "excludes_0.8": false,
+    "result_number": 4
+  },
+  "NCT04487886": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 2,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 11
+  },
+  "NCT04488575": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 4,
+    "kind": "SECONDARY",
+    "result_number": 2
+  },
+  "NCT04511819": {
+    "order": "same",
+    "any_flip": false,
+    "n": 2,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 2
+  },
+  "NCT04540406": {
+    "order": "same",
+    "any_flip": true,
+    "n": 3,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 9
+  },
+  "NCT04581863": {
+    "order": "tie",
+    "any_flip": false,
+    "n": 2,
+    "kind": "OTHER_PRE_SPECIFIED",
+    "margin_flip": false,
+    "result_number": 3
+  },
+  "NCT04583956": {
+    "order": "same",
+    "any_flip": true,
+    "n": 6,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 6
+  },
+  "NCT04583969": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 6,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 6
+  },
+  "NCT04640168": {
+    "order": "same",
+    "any_flip": false,
+    "n": 6,
+    "kind": "SECONDARY",
+    "result_number": 2
+  },
+  "NCT04668209": {
+    "order": "tie",
+    "any_flip": false,
+    "n": 5,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 21
+  },
+  "NCT04707664": {
+    "order": "same",
+    "any_flip": false,
+    "n": 3,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 4
+  },
+  "NCT04709835": {
+    "order": "same",
+    "any_flip": true,
+    "n": 3,
+    "kind": "PRIMARY",
+    "excludes_0": false,
+    "excludes_0.8": false,
+    "result_number": 1
+  },
+  "NCT04732949": {
+    "order": "tie",
+    "any_flip": true,
+    "n": 4,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 10
+  },
+  "NCT04818216": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 2,
+    "kind": "SECONDARY",
+    "result_number": 6
+  },
+  "NCT04824365": {
+    "order": "same",
+    "any_flip": false,
+    "n": 7,
+    "kind": "PRIMARY",
+    "excludes_0": false,
+    "excludes_0.8": true,
+    "result_number": 1
+  },
+  "NCT04859517": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 2,
+    "kind": "SECONDARY",
+    "result_number": 10
+  },
+  "NCT04868890": {
+    "order": "same",
+    "any_flip": false,
+    "n": 2,
+    "kind": "PRIMARY",
+    "margin_flip": false,
+    "result_number": 1
+  },
+  "NCT04870606": {
+    "order": "same",
+    "any_flip": false,
+    "n": 4,
+    "kind": "SECONDARY",
+    "excludes_0": false,
+    "excludes_0.8": false,
+    "result_number": 4
+  },
+  "NCT04890509": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 14,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 15
+  },
+  "NCT04932941": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 15,
+    "kind": "SECONDARY",
+    "margin_flip": true,
+    "result_number": 10
+  },
+  "NCT04960202": {
+    "order": "same",
+    "any_flip": false,
+    "n": 4,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 30
+  },
+  "NCT04988035": {
+    "order": "opposite",
+    "any_flip": true,
+    "n": 6,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 6
+  },
+  "NCT05104749": {
+    "order": "same",
+    "any_flip": false,
+    "n": 3,
+    "kind": "PRIMARY",
+    "margin_flip": false,
+    "result_number": 1
+  },
+  "NCT05254990": {
+    "order": "same",
+    "any_flip": true,
+    "n": 5,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 18
+  },
+  "NCT05489770": {
+    "order": "tie",
+    "any_flip": false,
+    "n": 4,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 3
+  },
+  "NCT05576662": {
+    "order": "same",
+    "any_flip": true,
+    "n": 3,
+    "kind": "SECONDARY",
+    "margin_flip": false,
+    "result_number": 17
+  },
+  "NCT05877508": {
+    "order": "same",
+    "any_flip": false,
+    "n": 2,
+    "kind": "SECONDARY",
+    "result_number": 2
+  }
+}

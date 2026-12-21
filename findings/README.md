@@ -24,6 +24,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-018](ST-018.md) | The diabetes counts match the malignancy field in the earlier cohort | Which variables entered the ventilation model? |
 | [ST-019](ST-019.md) | Two identical archive images correspond to distinct plots in the PDF | Which version did the evidence system ingest? |
 | [ST-020](ST-020.md) | A postdischarge risk calculation draws on bleeding counted from the first dose | How many bleeds occurred after discharge? |
+| [ST-021](ST-021.md) | Fourteen daily cough summaries reproduce a two-way ANOVA under independent errors | How were observations from the same person linked? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

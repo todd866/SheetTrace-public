@@ -220,3 +220,18 @@ theorem equalMeasuredLaw {X M : Type} (m : X → M) (reject : M → Bool)
   (same.filter reject).length_eq
 
 end SheetTrace.Tests
+
+namespace SheetTrace.Diary
+
+-- After clearing denominators in Welch's formula with 10 and 11 people.
+-- a and b are the two variance contributions scaled to a common integer unit.
+theorem welchBound (a b : Int) :
+    90 * ((a+b)*(a+b)) ≤ 19 * (10*(a*a)+9*(b*b)) := by
+  have h : 0 ≤ (10*a-9*b)*(10*a-9*b) := by
+    by_cases pos : 0 ≤ 10*a-9*b
+    · exact Int.mul_nonneg pos pos
+    · have neg : 0 ≤ -(10*a-9*b) := by omega
+      have hh := Int.mul_nonneg neg neg
+      grind
+  grind
+end SheetTrace.Diary

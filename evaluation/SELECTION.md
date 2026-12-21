@@ -44,3 +44,17 @@ There is an important alternative explanation. A registry can split one prespeci
 ### Checking a paper against its registration
 
 [PEP-CoV](https://clinicaltrials.gov/study/NCT04530435) is among the 20 positive contrasts. Its registry names day 30 as primary and days 90 and 180 as secondary for the same symptom score. The [trial report](https://www.bmj.com/content/375/bmj-2021-066952) defines the primary contrast as change to day 30. Yet the authors used repeated-measures models and Figures 2 and 3 show the first month's trajectories for the total score and individual symptoms. Coding this as a single-time primary entry is accurate about the registry schedule. Inferring that the analysis discarded the trajectory would be wrong. This example does not resolve the later follow-up.
+
+### Checking for trajectories in the wider reports
+
+We searched Europe PMC MED for the 25 registry identifiers in titles or abstracts and added indexed non-background references from their registry records. This returned 26 records spanning 12 trials, including protocols and reviews. We separately checked [one missing registry reference](https://pubmed.ncbi.nlm.nih.gov/36238717/), a preclinical vaccine paper. A missing search hit gives no basis for declaring a trial unpublished.
+
+Three of the 25 had results in the registry snapshot. All three had reports with multiple visits. The abstracts differ in how much of that history they preserve.
+
+| Registry | Abstract | Further evidence in the paper |
+|---|---|---|
+| [NCT05137236](https://clinicaltrials.gov/study/NCT05137236?tab=results) | Day 29 antibody responses are prominent. | [Figure 2](https://doi.org/10.1093/infdis/jiaf022) shows neutralising titres at days 1, 29, 91, 181 and 366 in part A. |
+| [NCT05960097](https://clinicaltrials.gov/study/NCT05960097?tab=results) | The abstract explicitly describes later declines. | [Figure 4](https://doi.org/10.1080/21645515.2026.2715900) shows baseline, day 29, day 91 and day 181. |
+| [NCT05877508](https://clinicaltrials.gov/study/NCT05877508?tab=results) | The abstract identifies day 90 as primary and reports no significant physical health difference. | [Table 2](https://doi.org/10.1038/s41467-026-77925-y) gives physical and mental scores at days 30, 90 and 180. All 12 displayed arm means agree with the registry. The authors discuss limited power and use repeated measures. |
+
+These examples constrain the interpretation of the registry comparison. Giving one time point primary status can coexist with publishing a trajectory. Even a complete series of group averages can still hide individual histories, as the [separate diary example](../findings/ST-021.md) illustrates.

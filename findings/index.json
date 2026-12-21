@@ -298,5 +298,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-021",
+    "title": "Fourteen days of cough scores from 21 people",
+    "dois": [
+      "10.31488/EJRM.121"
+    ],
+    "location": "Active COVID-19 cohort, Table 1 and Figure 2C, NCT04824365 outcome 7 and protocol section 18.2",
+    "summary": "With a decimal correction hypothesis, an independent-observation calculation reproduces the cough statistic. Identical daily distributions permit different participant-level intervals.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-021.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/diary.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

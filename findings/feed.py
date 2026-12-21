@@ -154,6 +154,13 @@ ITEMS = [
         "CHEST postdischarge prophylaxis reasoning and references 52–53, MAGELLAN trial design and safety tables",
         "The historical risk threshold uses a discharge-relative bleeding risk. The cited trial counted from the first dose. The two windows can give different decisions under the same assumptions.",
     ),
+    (
+        "ST-021",
+        "diary",
+        "10.31488/EJRM.121",
+        "Active COVID-19 cohort, Table 1 and Figure 2C, NCT04824365 outcome 7 and protocol section 18.2",
+        "With a decimal correction hypothesis, an independent-observation calculation reproduces the cough statistic. Identical daily distributions permit different participant-level intervals.",
+    ),
 ]
 
 
