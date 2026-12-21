@@ -15,18 +15,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-009](ST-009.md) | Mortality counts and p-values disagree with their rows | Was the p-value column shifted? |
 | [ST-010](ST-010.md) | Four estimates lie outside the reported intervals | Which interval methods were used? |
 
-## Reproduce a check
-
-Use Python 3.11 or later with curl and Poppler's pdftotext installed. From the repository root run
-
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install defusedxml openpyxl scipy numpy
-python findings/checks/dhaka.py
-```
-
-Each check fetches published sources on demand and prints aggregate results. Compare the file hashes before interpreting a change. PDF extraction can vary by Poppler version. The article and supplementary materials retain their own terms. Do not upload source spreadsheets or participant records here.
+[Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
 ## Corrections and reuse
 

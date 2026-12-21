@@ -35,19 +35,6 @@ SheetTrace checks published tables, figures and spreadsheets. Each finding links
 
 The examples were selected through exploratory screening. They cannot establish misconduct or estimate its prevalence. AI assisted the screening and analysis. The findings remain open to independent review.
 
-## Reproduce the CPR check
-
-From the repository root, with Python 3.11 or later and curl installed, run
-
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install numpy scipy openpyxl
-python findings/checks/cpr.py
-```
-
-The script retrieves two copies of the public supplement, verifies their hashes and prints aggregate results. Look for `serials = 62`, `distinct = 47` and `duplicate_suffix = 15` in the JSON output. No participant rows are printed.
-
 ## Use the tools and contribute
 
 - [Browse all findings](findings/README.md) or [report a correction](https://github.com/todd866/SheetTrace-public/issues/new) with the record ID and source location.
