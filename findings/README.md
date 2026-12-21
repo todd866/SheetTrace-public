@@ -12,6 +12,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-006](ST-006.md) | Two baseline totals and four pairs of p-values need reconciliation | Did the tests use the printed denominators? |
 | [ST-007](ST-007.md) | Heart failure counts differ between two tables | Was a neighbouring cell copied? |
 | [ST-008](ST-008.md) | Day-three discharge counts sum to two against seven printed | Which discharge count should change? |
+| [ST-009](ST-009.md) | Mortality counts and p-values disagree with their rows | Was the p-value column shifted? |
+| [ST-010](ST-010.md) | Four estimates lie outside the reported intervals | Which interval methods were used? |
 
 ## Reproduce a check
 

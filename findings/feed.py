@@ -70,6 +70,20 @@ ITEMS = [
         "Table 1, study day of discharge",
         "Day three lists seven overall and one in each arm. The original tabulation would clarify the five-person difference.",
     ),
+    (
+        "ST-009",
+        "intervals",
+        "10.1093/jacamr/dlaf262",
+        "Table 1, pages 4–5",
+        "Group death counts sum to 334 against 274 overall. Three mortality p-values match the preceding line under a Pearson check. A layout error is plausible.",
+    ),
+    (
+        "ST-010",
+        "intervals",
+        "10.3390/jof9080838 10.3390/v15051199 10.1513/annalsats.202106-705oc 10.1007/s12072-021-10181-y",
+        "Tables 1, 4, 4 and 7 respectively",
+        "Four selected point estimates fall outside the paired 95% intervals after allowing for rounding. The original interval methods and intended entries are unresolved.",
+    ),
 ]
 
 

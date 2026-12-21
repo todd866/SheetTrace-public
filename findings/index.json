@@ -116,5 +116,36 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-009",
+    "title": "Reconciling mortality counts and p-values",
+    "dois": [
+      "10.1093/jacamr/dlaf262"
+    ],
+    "location": "Table 1, pages 4–5",
+    "summary": "Group death counts sum to 334 against 274 overall. Three mortality p-values match the preceding line under a Pearson check. A layout error is plausible.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-009.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/intervals.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-010",
+    "title": "Four estimates outside their printed intervals",
+    "dois": [
+      "10.3390/jof9080838",
+      "10.3390/v15051199",
+      "10.1513/annalsats.202106-705oc",
+      "10.1007/s12072-021-10181-y"
+    ],
+    "location": "Tables 1, 4, 4 and 7 respectively",
+    "summary": "Four selected point estimates fall outside the paired 95% intervals after allowing for rounding. The original interval methods and intended entries are unresolved.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-010.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/intervals.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

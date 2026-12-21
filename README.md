@@ -28,6 +28,7 @@ SheetTrace checks published tables, figures and spreadsheets. Each finding links
 | Do the treatment groups add up to the reported total? | [Two or four adverse events?](findings/ST-002.md) · [Day-three discharges](findings/ST-008.md) |
 | Does another table help locate an error? | [Heart failure counts in a randomised trial](findings/ST-007.md) |
 | Can the reported statistics be reproduced? | [Identical counts with different p-values](findings/ST-006.md) · [Five p-values above one](findings/ST-004.md) |
+| Can we trace a likely table error? | [Mortality counts and a one-row shift](findings/ST-009.md) · [Estimates outside their intervals](findings/ST-010.md) |
 | What can a literal text search miss? | [Mixed alphabets in five PDFs](findings/ST-005.md) |
 
 **Negative results matter.** In an [earlier audit of eight workbooks](FINDINGS.md), we checked 454,358 six-cell windows. Many sequences recurred on other sheets within a workbook. None matched across files under that rule.

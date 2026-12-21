@@ -120,6 +120,37 @@
       "target": [
         "https://doi.org/10.1186/s12879-023-08856-y"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-009.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Group death counts sum to 334 against 274 overall. Three mortality p-values match the preceding line under a Pearson check. A layout error is plausible. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-009.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1093/jacamr/dlaf262"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-010.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Four selected point estimates fall outside the paired 95% intervals after allowing for rounding. The original interval methods and intended entries are unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-010.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/jof9080838",
+        "https://doi.org/10.3390/v15051199",
+        "https://doi.org/10.1513/annalsats.202106-705oc",
+        "https://doi.org/10.1007/s12072-021-10181-y"
+      ]
     }
   ]
 }
