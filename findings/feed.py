@@ -896,6 +896,13 @@ ITEMS = [
         "Supplementary Table 1 in each article, all 43 rows versus the first 33 of 87",
         "One retention fraction reproduces all 43 clean counts to the nearest integer. A different fraction fits the first 33 rows of ST-125. Exploratory comparison.",
     ),
+    (
+        "ST-127",
+        "sorted_counts",
+        "10.3389/fgene.2021.741858",
+        "Data Sheet 1, first worksheet, rows 3–212 and total row 214",
+        "All three totals reconcile, but 100 clean counts exceed raw counts. A permutation can restore nesting in many ways. Plant genetics comparator.",
+    ),
 ]
 
 

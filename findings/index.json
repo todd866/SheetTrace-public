@@ -1844,5 +1844,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-127",
+    "title": "Three correct totals and 100 incompatible rows",
+    "dois": [
+      "10.3389/fgene.2021.741858"
+    ],
+    "location": "Data Sheet 1, first worksheet, rows 3–212 and total row 214",
+    "summary": "All three totals reconcile, but 100 clean counts exceed raw counts. A permutation can restore nesting in many ways. Plant genetics comparator.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-127.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/sorted_counts.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

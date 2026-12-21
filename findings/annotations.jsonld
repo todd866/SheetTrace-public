@@ -1846,6 +1846,20 @@
         "https://doi.org/10.3389/fgene.2021.753839",
         "https://doi.org/10.3389/fimmu.2021.789317"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-127.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All three totals reconcile, but 100 clean counts exceed raw counts. A permutation can restore nesting in many ways. Plant genetics comparator. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-127.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fgene.2021.741858"
+      ]
     }
   ]
 }

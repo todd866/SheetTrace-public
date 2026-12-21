@@ -26,3 +26,20 @@ def capacity(parents, children, threshold):
         child_high=above(c, threshold),
         minimum_excess=lower,
     )
+
+
+def assignments(parents, children):
+    """Count valid bijections of labelled rows under child <= parent."""
+    parents, children = sorted(parents), sorted(children, reverse=True)
+    if len(parents) != len(children) or any(
+        not Decimal(x).is_finite() or x < 0 for x in parents + children
+    ):
+        raise ValueError("Require complete equal-length nonnegative counts")
+    total = 1
+    for used, child in enumerate(children):
+        # All earlier assignments meet this weaker threshold.
+        choices = len(parents) - bisect_left(parents, child) - used
+        if choices <= 0:
+            return 0
+        total *= choices
+    return total
