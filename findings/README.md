@@ -30,6 +30,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-024](ST-024.md) | 96 severe or critical entries share 24 metabolite profiles | Were repeated profiles separated across validation folds? |
 | [ST-025](ST-025.md) | Two analyses share 1,231 rows and disagree on 247 diabetes indicators | Which measurements define a comparable patient? |
 | [ST-026](ST-026.md) | 412 rows recur across 43 columns while ECG values change | Which measurements belong to independent participants? |
+| [ST-027](ST-027.md) | A mortality plot mixes two populations and counts one trial twice | Which patients supplied the denominator? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

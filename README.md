@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A [COVID-19 anticoagulation review](findings/ST-027.md) pairs deaths after respiratory deterioration with admission denominators, uses 2 deaths where a trial reports 18 and gives one trial two weights. Revising those three inputs moves the pooled mortality odds ratio from **1.34 to 1.02**. Both confidence intervals include 1.
+
 In an [826-patient troponin study](findings/ST-026.md), a block of 412 rows repeats across 43 columns. All 21 checkable p-values in the first table agree with tests on the full counts. Six comparisons cross the 0.05 threshold when we keep one row per pair. The workbook also reverses the reported direction of the difference in respiratory failure.
 
 A [COVID-19 metabolomics study](findings/ST-024.md) lists 96 people with severe or critical illness. Their 50 measurements form just 24 distinct profiles. Our random forest classified **92.4%** of held-out rows correctly. When we kept identical profiles together so the model had to classify unfamiliar profiles, accuracy fell to **50.5%**.

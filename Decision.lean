@@ -333,3 +333,26 @@ theorem direction (male : Nat) (h : 37 ≤ male ∧ male ≤ 38) :
     male * 220 < 58 * 194 := by omega
 
 end SheetTrace.Troponin
+
+namespace SheetTrace.Falsification
+
+-- A fixed rejection region always admits a one-bit readout.
+theorem oneBit {X : Type} (reject : X → Prop) :
+    ∃ bit : X → Bool, ∀ x, bit x = true ↔ reject x := by
+  classical
+  exact ⟨fun x => decide (reject x), fun x => by simp⟩
+
+-- If future tests can query every coordinate, a common summary preserving
+-- all their verdicts must distinguish every input, even for infinite I.
+theorem allCoordinates {I M : Type} (summary : (I → Bool) → M)
+    (readout : I → M → Bool)
+    (exactRead : ∀ i x, readout i (summary x) = x i) :
+    Function.Injective summary := by
+  intro x y h
+  funext i
+  rw [← exactRead i x, ← exactRead i y, h]
+
+-- The displayed Perepu comparison and the source point in opposite directions.
+theorem perepu : 13 * 86 > 2 * 87 ∧ 13 * 86 < 18 * 87 := by decide
+
+end SheetTrace.Falsification

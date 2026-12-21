@@ -196,6 +196,13 @@ ITEMS = [
         "Supplement A2:AQ413 and A414:AQ825, abstract, Tables 1 and 3",
         "Two 412-row blocks agree in 43 fields. Six comparisons cross p = 0.05 when retaining one row per pair. Respiratory failure counts in the workbook reverse the published direction.",
     ),
+    (
+        "ST-027",
+        "inspiration",
+        "10.3389/fcvm.2024.1381408",
+        "Figure 3C and Table 2, intermediate versus standard dosing",
+        "Mortality counts cross populations in one row and disagree with a trial in another. Two reports share one trial. The pooled odds ratio moves from 1.34 to 1.02 in a sensitivity analysis.",
+    ),
 ]
 
 
