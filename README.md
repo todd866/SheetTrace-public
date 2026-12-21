@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A [review of awake prone positioning](findings/ST-028.md) gives **57.8% of the weight** in its ventilation analysis to a row that treats percentages as patient counts. Omitting the row moves the odds ratio from **0.42 to 0.91**. The answer also depends on whether we use the statistical model in the Methods or the one in the figure.
+
 A [COVID-19 anticoagulation review](findings/ST-027.md) pairs deaths after respiratory deterioration with admission denominators, uses 2 deaths where a trial reports 18 and gives one trial two weights. Revising those three inputs moves the pooled mortality odds ratio from **1.34 to 1.02**. Both confidence intervals include 1.
 
 In an [826-patient troponin study](findings/ST-026.md), a block of 412 rows repeats across 43 columns. All 21 checkable p-values in the first table agree with tests on the full counts. Six comparisons cross the 0.05 threshold when we keep one row per pair. The workbook also reverses the reported direction of the difference in respiratory failure.

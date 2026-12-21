@@ -356,3 +356,23 @@ theorem allCoordinates {I M : Type} (summary : (I → Bool) → M)
 theorem perepu : 13 * 86 > 2 * 87 ∧ 13 * 86 < 18 * 87 := by decide
 
 end SheetTrace.Falsification
+
+namespace SheetTrace.Ventilation
+
+-- Nearest whole percentage, ties upward. These are constraints on possible
+-- counts, conditional on the denominators, not a recovery of the source data.
+def roundsTo (events total percent : Nat) : Prop :=
+  (2 * percent - 1) * total ≤ 200 * events ∧ 200 * events < (2 * percent + 1) * total
+
+theorem printedGroups (x y : Nat) :
+    (roundsTo x 192 27 ∧ roundsTo y 81 56) ↔
+    ((x = 51 ∨ x = 52) ∧ y = 45) := by
+  unfold roundsTo
+  omega
+
+theorem matchedGroups (x y : Nat) :
+    (roundsTo x 81 27 ∧ roundsTo y 81 56) ↔ (x = 22 ∧ y = 45) := by
+  unfold roundsTo
+  omega
+
+end SheetTrace.Ventilation

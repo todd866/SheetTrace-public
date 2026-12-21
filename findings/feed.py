@@ -203,6 +203,13 @@ ITEMS = [
         "Figure 3C and Table 2, intermediate versus standard dosing",
         "Mortality counts cross populations in one row and disagree with a trial in another. Two reports share one trial. The pooled odds ratio moves from 1.34 to 1.02 in a sensitivity analysis.",
     ),
+    (
+        "ST-028",
+        "prone_units",
+        "10.1186/s12871-026-03963-0",
+        "Figures 10 and 3, statistical methods and source Table 4",
+        "A row with 57.8% of ventilation weight uses percentages as event counts. Its omission moves the fixed odds ratio from 0.42 to 0.91. The Methods specify random effects.",
+    ),
 ]
 
 

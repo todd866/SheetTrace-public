@@ -31,6 +31,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-025](ST-025.md) | Two analyses share 1,231 rows and disagree on 247 diabetes indicators | Which measurements define a comparable patient? |
 | [ST-026](ST-026.md) | 412 rows recur across 43 columns while ECG values change | Which measurements belong to independent participants? |
 | [ST-027](ST-027.md) | A mortality plot mixes two populations and counts one trial twice | Which patients supplied the denominator? |
+| [ST-028](ST-028.md) | A ventilation plot uses percentages as event counts | How much weight depends on the unit of measurement? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

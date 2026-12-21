@@ -404,6 +404,20 @@
       "target": [
         "https://doi.org/10.3389/fcvm.2024.1381408"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A row with 57.8% of ventilation weight uses percentages as event counts. Its omission moves the fixed odds ratio from 0.42 to 0.91. The Methods specify random effects. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12871-026-03963-0"
+      ]
     }
   ]
 }

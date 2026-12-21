@@ -401,5 +401,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-028",
+    "title": "When a percentage becomes a patient count",
+    "dois": [
+      "10.1186/s12871-026-03963-0"
+    ],
+    "location": "Figures 10 and 3, statistical methods and source Table 4",
+    "summary": "A row with 57.8% of ventilation weight uses percentages as event counts. Its omission moves the fixed odds ratio from 0.42 to 0.91. The Methods specify random effects.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/prone_units.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
