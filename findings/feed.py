@@ -287,6 +287,20 @@ ITEMS = [
         "Methods, outcome measurements and Table 3",
         "Three coping means exceed stated limits. The reported total SD exceeds the sum of the component SDs. Three of 40 t statistics conflict with ordinary two-group calculations.",
     ),
+    (
+        "ST-040",
+        "icu_matches",
+        "10.1136/bmjopen-2024-091903",
+        "Figure 2, need for ICU",
+        "Each control denominator equals the source total plus the ICU events. Using source totals moves the risk ratio from 0.88 to 0.75.",
+    ),
+    (
+        "ST-041",
+        "barcelona",
+        "10.3390/nu14102134 10.2139/ssrn.3771318 10.1210/clinem/dgab405",
+        "Figures 3a and 4, references 25 and 33",
+        "Two reports from the same Barcelona cohort appear in different design groups. Removing the preprint widens the ICU interval in the randomised subgroup.",
+    ),
 ]
 
 

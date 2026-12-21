@@ -43,6 +43,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-037](ST-037.md) | Three cohorts supply 87.8% of the lower-dose vitamin D estimate’s weight | How much dose evidence survives a trial-only analysis? |
 | [ST-038](ST-038.md) | Six mortality rows appear in an ICU admission analysis | How does using the ICU counts change the dose comparison? |
 | [ST-039](ST-039.md) | Three group means exceed stated questionnaire limits | Which scoring and analysis rules were used? |
+| [ST-040](ST-040.md) | Four control groups grow by exactly their ICU event counts | What changes with the source denominators? |
+| [ST-041](ST-041.md) | A cohort appears as both a trial and an observational study | How much precision comes from the preprint? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

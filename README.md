@@ -2,6 +2,10 @@
 
 **What clinical decision can the evidence support?**
 
+[One Barcelona cohort](findings/ST-041.md) enters a review twice, once as a randomised trial and once as an observational study. Removing the preprint widens the randomised subgroup’s ICU risk ratio interval from **0.14–0.89 to 0.09–1.58**.
+
+In [four ICU comparisons](findings/ST-040.md), the control totals grow by exactly the number of admissions. The review counts 206 controls where the original studies report 177.
+
 A [study of front-line staff](findings/ST-039.md) reports a mean of **36.37 on a scale capped at 36**. The standard deviation of a separate score exceeds what its two components can produce.
 
 A [vitamin D review](findings/ST-038.md) reports **83 ICU admissions** among 586 controls in its lower-dose comparison. The review’s main ICU figure counts 124. The 83 are an exact match for the deaths, study by study, across all six rows.

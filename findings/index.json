@@ -588,5 +588,35 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-040",
+    "title": "Four ICU control groups gain exactly one person per admission",
+    "dois": [
+      "10.1136/bmjopen-2024-091903"
+    ],
+    "location": "Figure 2, need for ICU",
+    "summary": "Each control denominator equals the source total plus the ICU events. Using source totals moves the risk ratio from 0.88 to 0.75.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-040.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/icu_matches.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-041",
+    "title": "One Barcelona cohort on both sides of a study-design comparison",
+    "dois": [
+      "10.3390/nu14102134",
+      "10.2139/ssrn.3771318",
+      "10.1210/clinem/dgab405"
+    ],
+    "location": "Figures 3a and 4, references 25 and 33",
+    "summary": "Two reports from the same Barcelona cohort appear in different design groups. Removing the preprint widens the ICU interval in the randomised subgroup.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-041.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/barcelona.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

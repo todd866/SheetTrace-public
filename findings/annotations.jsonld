@@ -591,6 +591,36 @@
       "target": [
         "https://doi.org/10.1186/s40359-022-00920-7"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-040.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Each control denominator equals the source total plus the ICU events. Using source totals moves the risk ratio from 0.88 to 0.75. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-040.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1136/bmjopen-2024-091903"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-041.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two reports from the same Barcelona cohort appear in different design groups. Removing the preprint widens the ICU interval in the randomised subgroup. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-041.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/nu14102134",
+        "https://doi.org/10.2139/ssrn.3771318",
+        "https://doi.org/10.1210/clinem/dgab405"
+      ]
     }
   ]
 }

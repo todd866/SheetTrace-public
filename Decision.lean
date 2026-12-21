@@ -530,3 +530,18 @@ theorem sumSquares (rows : List (Rat × Rat)) :
     simp only [ss,List.map_cons,List.sum_cons] at *
     grind
 end SheetTrace.Scale
+
+namespace SheetTrace.Barcelona
+
+-- If controls can only be excluded, an increased control count is impossible.
+-- Allow a flow into the later control category and bound it from below.
+theorem minimumInflow (retained excluded incoming : Nat)
+    (old : retained + excluded = 379) (new : retained + incoming = 391) :
+    12 ≤ incoming := by omega
+
+-- For an arm with b events among m controls, replacing m by m+b
+-- multiplies the crude risk ratio by 1+b/m. Cross-multiplied form.
+theorem ratioChange (a n b m : Nat) :
+    (a*(m+b))*(n*b*m) = (a*m)*(n*b)*(m+b) := by grind
+
+end SheetTrace.Barcelona
