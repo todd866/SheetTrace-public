@@ -581,6 +581,20 @@ ITEMS = [
         "Methods page 5, Table 2 page 9 and Supplementary Figure S2",
         "Three participants are mentioned for missing data. With observed binary outcomes fixed, the primary means require at least five participants overall and seven across disjoint protocol groups under common coding.",
     ),
+    (
+        "ST-082",
+        "cox_events",
+        "10.1136/bmjopen-2021-049949",
+        "Abstract, Methods and Results page 3, Table 1 page 4 and Table 3 page 6",
+        "With 107 deaths, eight confidence intervals are too narrow for ordinary binary Cox inverse-information Wald intervals. Five more exceed the bound if group death counts carry across tables.",
+    ),
+    (
+        "ST-083",
+        "followup_events",
+        "10.3390/covid5060076",
+        "Methods pages 3–4, Table 1, Figure 4, Supplementary Table S1 and Figure S2",
+        "The cohort has 557 deaths. The follow-up plot labels 1,549 events. Its male versus female interval requires at least 996 events under standard binary Cox information assumptions.",
+    ),
 ]
 
 

@@ -1212,5 +1212,33 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-082",
+    "title": "How much precision can 107 deaths support?",
+    "dois": [
+      "10.1136/bmjopen-2021-049949"
+    ],
+    "location": "Abstract, Methods and Results page 3, Table 1 page 4 and Table 3 page 6",
+    "summary": "With 107 deaths, eight confidence intervals are too narrow for ordinary binary Cox inverse-information Wald intervals. Five more exceed the bound if group death counts carry across tables.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-082.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cox_events.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-083",
+    "title": "What are the 1,549 events in a study with 557 deaths?",
+    "dois": [
+      "10.3390/covid5060076"
+    ],
+    "location": "Methods pages 3–4, Table 1, Figure 4, Supplementary Table S1 and Figure S2",
+    "summary": "The cohort has 557 deaths. The follow-up plot labels 1,549 events. Its male versus female interval requires at least 996 events under standard binary Cox information assumptions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-083.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/followup_events.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

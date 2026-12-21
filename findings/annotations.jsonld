@@ -1215,6 +1215,34 @@
       "target": [
         "https://doi.org/10.1016/j.eclinm.2023.102383"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-082.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "With 107 deaths, eight confidence intervals are too narrow for ordinary binary Cox inverse-information Wald intervals. Five more exceed the bound if group death counts carry across tables. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-082.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1136/bmjopen-2021-049949"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-083.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The cohort has 557 deaths. The follow-up plot labels 1,549 events. Its male versus female interval requires at least 996 events under standard binary Cox information assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-083.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/covid5060076"
+      ]
     }
   ]
 }

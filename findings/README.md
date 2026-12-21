@@ -85,6 +85,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-079](ST-079.md) | The missing prototype sequence | Which figure shows the individual panels? |
 | [ST-080](ST-080.md) | Two checks from matched institutional histories | Which pregnancy history does the reported comparison support? |
 | [ST-081](ST-081.md) | COVA imputation counts | Which outcomes were missing by arm and protocol version? |
+| [ST-082](ST-082.md) | Precision with 107 deaths | Can the reported survival intervals be reconstructed from those events? |
+| [ST-083](ST-083.md) | 557 deaths and 1,549 events | What did the follow-up model count as an event? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
