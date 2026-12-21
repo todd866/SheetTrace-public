@@ -476,6 +476,27 @@ ITEMS = [
         "S1 file and Tables 1, 2 and 4",
         "Vaccination counts agree. Baselines and a test statistic conflict. Only four rows have opposite-arm support on eight exact fields.",
     ),
+    (
+        "ST-067",
+        "cardiac_plots",
+        "10.1017/S0950268820002587",
+        "Figures 11 and 12, results on page 8",
+        "Both plots reproduce the seven ICU risk ratios and weights. Mortality in the text has a different estimate.",
+    ),
+    (
+        "ST-068",
+        "collection_ranks",
+        "10.1371/journal.pone.0257016",
+        "Figures 2 and 4 and S1 Table",
+        "The chart repeats. The supplement reproduces the pooled comparison, with only 189 of 1,599 pairs within collection groups.",
+    ),
+    (
+        "ST-069",
+        "figure_pairs",
+        "10.1016/j.sjbs.2021.09.072",
+        "Figures 3 and 10, PDF pages 5 and 7",
+        "One displayed PDF object occurs under captions specifying different comparisons.",
+    ),
 ]
 
 

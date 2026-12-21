@@ -1,11 +1,23 @@
-"""ST-031. Verify displayed raster pairs in three versioned PDFs. No image output."""
+"""ST-031, ST-068 and ST-069. Verify displayed raster pairs in versioned PDFs. No image output."""
 
 from hashlib import sha256
 from urllib.request import urlopen
 import json
 
-# Page, PDF image object. All six selected objects are 8-bit RGB.
+# Page, PDF image object. All selected objects are 8-bit RGB.
 CASES = {
+    "PMC8415618": (
+        ((6, 70), (8, 97)),
+        (1200, 911),
+        "d85b7472bda1f1216517fdd84618fba19ad87cf04f5f07cbdbeee33667ba42df",
+        "18321c4858e37d917d891b0c97b3ede37978093bfe860795c54fbf1c69c04085",
+    ),
+    "PMC8482651": (
+        ((5, 254), (7, 254)),
+        (1654, 731),
+        "e972e2332f739a6fc13b60c3753a973010e51ae90d1f97b10dfb196101a3a722",
+        "98ae6a1d616d5be5db777f6b77562c66226706b2e9119f80adf2bfc1817fbfe1",
+    ),
     "PMC9110092": (
         ((7, 86), (8, 101)),
         (986, 314),

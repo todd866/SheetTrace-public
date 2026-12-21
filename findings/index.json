@@ -986,5 +986,47 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-067",
+    "title": "The mortality plot gives the ICU result",
+    "dois": [
+      "10.1017/S0950268820002587"
+    ],
+    "location": "Figures 11 and 12, results on page 8",
+    "summary": "Both plots reproduce the seven ICU risk ratios and weights. Mortality in the text has a different estimate.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-067.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cardiac_plots.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-068",
+    "title": "A repeated chart and a reproducible result",
+    "dois": [
+      "10.1371/journal.pone.0257016"
+    ],
+    "location": "Figures 2 and 4 and S1 Table",
+    "summary": "The chart repeats. The supplement reproduces the pooled comparison, with only 189 of 1,599 pairs within collection groups.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-068.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/collection_ranks.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-069",
+    "title": "One PDF image object under two different captions",
+    "dois": [
+      "10.1016/j.sjbs.2021.09.072"
+    ],
+    "location": "Figures 3 and 10, PDF pages 5 and 7",
+    "summary": "One displayed PDF object occurs under captions specifying different comparisons.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-069.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/figure_pairs.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

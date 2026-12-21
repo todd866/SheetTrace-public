@@ -833,3 +833,35 @@ theorem compatible (d : Rat) :
   · intro h
     exact ⟨425*d+43, by grind, by grind, by grind⟩
 end SheetTrace.Support
+
+namespace SheetTrace.Overlap
+-- A cell records counts from the two arms. Refining a cell can only
+-- reduce both empirical majority errors and exact common support.
+abbrev Cell := Nat × Nat
+
+def shared (c : Cell) := if c.1 = 0 ∨ c.2 = 0 then 0 else c.1 + c.2
+def mistakes (c : Cell) := min c.1 c.2
+
+theorem split (a b : Cell) :
+    let joined : Cell := (a.1+b.1, a.2+b.2)
+    shared a + shared b ≤ shared joined ∧
+    mistakes a + mistakes b ≤ mistakes joined := by
+  simp only [shared, mistakes]
+  split <;> split <;> split <;> omega
+
+theorem errorBudget (xs : List Cell) :
+    2 * (xs.map mistakes).sum ≤ (xs.map shared).sum := by
+  induction xs with
+  | nil => simp
+  | cons c xs ih =>
+    have h : 2 * mistakes c ≤ shared c := by
+      unfold shared mistakes
+      split <;> omega
+    simp only [List.map_cons, List.sum_cons]
+    omega
+
+theorem fourShared (xs : List Cell) (h : (xs.map shared).sum = 4) :
+    (xs.map mistakes).sum ≤ 2 := by
+  have := errorBudget xs
+  omega
+end SheetTrace.Overlap

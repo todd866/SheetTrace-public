@@ -989,6 +989,48 @@
       "target": [
         "https://doi.org/10.1371/journal.pone.0282627"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-067.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Both plots reproduce the seven ICU risk ratios and weights. Mortality in the text has a different estimate. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-067.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1017/S0950268820002587"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-068.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The chart repeats. The supplement reproduces the pooled comparison, with only 189 of 1,599 pairs within collection groups. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-068.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0257016"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-069.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "One displayed PDF object occurs under captions specifying different comparisons. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-069.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.sjbs.2021.09.072"
+      ]
     }
   ]
 }

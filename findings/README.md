@@ -70,6 +70,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-064](ST-064.md) | COVID-19 vaccine hesitancy in Jordan | Does the group difference depend on the frequency convention? |
 | [ST-065](ST-065.md) | Hospital anxiety survey | Why do the halves agree on 7157 of 7160 item comparisons? |
 | [ST-066](ST-066.md) | Jordanian tele-education program | Which observations support a comparison between groups? |
+| [ST-067](ST-067.md) | Cardiac injury and COVID-19 | Does the mortality plot reproduce the reported mortality estimate? |
+| [ST-068](ST-068.md) | ACE2 activity after COVID-19 | Can the missing two-group comparison be recovered? |
+| [ST-069](ST-069.md) | Repeated molecular illustration | Do the two figures display distinct renderings? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
