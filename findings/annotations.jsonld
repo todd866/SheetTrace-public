@@ -498,6 +498,39 @@
       "target": [
         "https://doi.org/10.3389/fimmu.2026.1789048"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-034.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A two-cabin lottery contributes 13.2% to 27.3% of three analyses. In a separate trial two denominators give the same rounded risk ratio and different absolute differences. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-034.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fmed.2021.696976",
+        "https://doi.org/10.3389/fmed.2021.728055",
+        "https://doi.org/10.1016/j.medntd.2022.100139",
+        "https://doi.org/10.1016/j.heliyon.2024.e35081",
+        "https://doi.org/10.1371/journal.pone.0318892"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-035.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two panels assign a capsule trial’s counts to a granule trial. Relabelling leaves the pooled estimates unchanged. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-035.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.imr.2020.100644",
+        "https://doi.org/10.1016/j.phymed.2020.153242"
+      ]
     }
   ]
 }

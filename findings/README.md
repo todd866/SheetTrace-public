@@ -37,6 +37,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-031](ST-031.md) | Three PDF image pairs repeat under different captions | Which clinical comparison does the image support? |
 | [ST-032](ST-032.md) | Training membership alone scores 100% on a mortality test | How many unseen death profiles were tested? |
 | [ST-033](ST-033.md) | Ten reported test runs and incompatible error bounds under binary scoring | How were classes and runs averaged? |
+| [ST-034](ST-034.md) | Two cabins, 408 patients and one treatment lottery | What can the randomisation establish? |
+| [ST-035](ST-035.md) | A capsule trial appears under a granule trial’s name | Which formulation does each row describe? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

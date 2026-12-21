@@ -2,6 +2,10 @@
 
 **What clinical decision can the evidence support?**
 
+[One trial enrolled 408 people](findings/ST-034.md). A single lottery decided which of two hospital cabins got the treatment. Three reviews gave the trial **13% to 27% of the weight**. Removing it moved all three estimates toward no effect.
+
+In [another review](findings/ST-035.md), two labels put the evidence for capsules under the name of a trial of granules. The pooled result survives the swap. A search for evidence about capsules gives a different answer.
+
 A [COVID mortality model](findings/ST-032.md) scored **100% on its test set**. So did a lookup table that used no training labels. All 20 test deaths matched training profiles. None of the 20 survivors did.
 
 A [later study citing that model](findings/ST-033.md) reports **7.59% error**. If each test retained roughly the cohort mix, ordinary binary scoring across ten runs would put error below 6.24% or above 8.01%, depending on the positive class. The averaging method matters.

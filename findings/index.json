@@ -495,5 +495,38 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-034",
+    "title": "One treatment lottery for 408 people",
+    "dois": [
+      "10.3389/fmed.2021.696976",
+      "10.3389/fmed.2021.728055",
+      "10.1016/j.medntd.2022.100139",
+      "10.1016/j.heliyon.2024.e35081",
+      "10.1371/journal.pone.0318892"
+    ],
+    "location": "Zhao Figure 1 and Table 3, An Table 5, review Figures 3C, 3a and 2b",
+    "summary": "A two-cabin lottery contributes 13.2% to 27.3% of three analyses. In a separate trial two denominators give the same rounded risk ratio and different absolute differences.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-034.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cabins.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-035",
+    "title": "Which formulation did the trial test?",
+    "dois": [
+      "10.1016/j.imr.2020.100644",
+      "10.1016/j.phymed.2020.153242"
+    ],
+    "location": "Review Table 1 and Figure 3, primary report Table 2",
+    "summary": "Two panels assign a capsule trial’s counts to a granule trial. Relabelling leaves the pooled estimates unchanged.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-035.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/trial_labels.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

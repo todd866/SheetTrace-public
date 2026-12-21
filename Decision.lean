@@ -436,3 +436,37 @@ theorem allChallenges {I Record : Type} (record : (I → Bool) → Record)
   rw [← correct x i, ← correct y i, h]
 
 end SheetTrace
+
+namespace SheetTrace.Cabins
+
+-- Observed treatment events in C and control events in B, followed by
+-- the two *unobserved* counts under the reverse assignment.
+structure Schedule where
+  treatC : Nat
+  controlB : Nat
+  treatB : Nat
+  controlC : Nat
+
+def observed (s : Schedule) := (s.treatC, s.controlB)
+def fewerUnderTreatment (s : Schedule) : Bool :=
+  decide (s.treatC + s.treatB < s.controlB + s.controlC)
+
+-- Each potential count is feasible in a cabin of size 204.
+-- The two schedules give the same realized table and opposite total effects.
+theorem signUnknown :
+    ¬ ∃ rule : Nat × Nat → Bool, ∀ s : Schedule,
+      observed s = (5,16) → s.treatB ≤ 204 → s.controlC ≤ 204 →
+      rule (observed s) = fewerUnderTreatment s := by
+  rintro ⟨rule,h⟩
+  have a := h ⟨5,16,16,10⟩ rfl (by decide) (by decide)
+  have b := h ⟨5,16,21,5⟩ rfl (by decide) (by decide)
+  change rule (5,16) = true at a
+  change rule (5,16) = false at b
+  simp [a] at b
+
+-- Equal denominators. Under a sharp null, exchanging labels can only
+-- reverse the sign of the numerator of the risk difference.
+theorem sameMagnitude (b c : Int) : (b-c)*(b-c) = (c-b)*(c-b) := by
+  grind
+
+end SheetTrace.Cabins

@@ -245,6 +245,20 @@ ITEMS = [
         "Table 2, RandomOverSampler LGBM row, Table S1 and reference 53",
         "Under per-run binary scoring with ten equally weighted runs and at most 16% deaths in each, neither positive class fits all four metrics. The averaging convention remains unresolved.",
     ),
+    (
+        "ST-034",
+        "cabins",
+        "10.3389/fmed.2021.696976 10.3389/fmed.2021.728055 10.1016/j.medntd.2022.100139 10.1016/j.heliyon.2024.e35081 10.1371/journal.pone.0318892",
+        "Zhao Figure 1 and Table 3, An Table 5, review Figures 3C, 3a and 2b",
+        "A two-cabin lottery contributes 13.2% to 27.3% of three analyses. In a separate trial two denominators give the same rounded risk ratio and different absolute differences.",
+    ),
+    (
+        "ST-035",
+        "trial_labels",
+        "10.1016/j.imr.2020.100644 10.1016/j.phymed.2020.153242",
+        "Review Table 1 and Figure 3, primary report Table 2",
+        "Two panels assign a capsule trial’s counts to a granule trial. Relabelling leaves the pooled estimates unchanged.",
+    ),
 ]
 
 
