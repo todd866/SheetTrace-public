@@ -140,6 +140,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-134](ST-134.md) | EPIC-IC baseline characteristics | A subgroup reports 20 solid tumours against 19 in the full population. |
 | [ST-135](ST-135.md) | Heart attack admissions after COVID-19 | Death and composite odds ratios cannot both follow from the stated counts. |
 | [ST-136](ST-136.md) | COVID-19 echocardiography | Coronary disease prevalence is 84% overall and 15% in each subgroup. |
+| [ST-137](ST-137.md) | Milan heart attack admissions | The reported 38 deaths become 81 across periods. |
+| [ST-138](ST-138.md) | RECOVER-SUS baseline symptoms | A repeated pair of counts reverses the ordering relative to the unique Pearson-compatible split. |
+| [ST-139](ST-139.md) | Cardiac and kidney injury | Two complications share the same subgroup counts. Neither p-value follows from the printed split. |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

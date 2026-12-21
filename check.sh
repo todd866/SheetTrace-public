@@ -26,6 +26,7 @@ lean MatchedTail.lean
 lean ComplementOdds.lean
 lean OneGroup.lean
 lean CardiacMargins.lean
+lean RepeatedSplit.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

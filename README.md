@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Were there 38 deaths or 81?](findings/ST-137.md) A Milan heart attack study gives the same counts for deaths and hospital transfers. In [a Brazilian cohort](findings/ST-138.md) repeated cells change how a symptom compares across groups. In [another study](findings/ST-139.md) the gap exceeds the size of one group.
+
 [Could the denominators explain it?](findings/ST-135.md) A study of 10,581 heart attack admissions reports two odds ratios that cannot both follow from the event counts, even if both group sizes change. [Another cardiac study](findings/ST-136.md) gives coronary disease prevalence as 84% overall and 15% in each subgroup.
 
 [Twenty people in a subgroup, nineteen in the whole trial.](findings/ST-134.md) Three baseline rows add up across treatment arms and fail across severity groups. An earlier report of the same trial helps locate the differences.

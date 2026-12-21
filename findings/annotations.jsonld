@@ -1986,6 +1986,48 @@
       "target": [
         "https://doi.org/10.1016/j.jacadv.2023.100440"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-137.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The two death counts repeat the transfer counts and sum to 81 against 38 overall. Only 10 and 28 recover p = 0.218 under uncorrected Pearson testing. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-137.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fcvm.2022.950952"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-138.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The post-discharge subset contains 680 admission cases against 317 in the larger group. The published correction concerns authorship. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-138.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.lana.2022.100244"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-139.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The two kidney injury counts add to 21 against 153. The smaller group cannot absorb the 132 missing cases. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-139.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7759/cureus.41527"
+      ]
     }
   ]
 }

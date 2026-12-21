@@ -966,6 +966,27 @@ ITEMS = [
         "Table 1, coronary artery disease and obesity",
         "The coronary disease row reports 378 overall against 68 across subgroups. None of 20 compatible denominator pairs gives the obesity p-value under ordinary chi-square analysis.",
     ),
+    (
+        "ST-137",
+        "repeated_split",
+        "10.3389/fcvm.2022.950952",
+        "Table 1, transfers and in-hospital deaths, and Results",
+        "The two death counts repeat the transfer counts and sum to 81 against 38 overall. Only 10 and 28 recover p = 0.218 under uncorrected Pearson testing.",
+    ),
+    (
+        "ST-138",
+        "repeated_split",
+        "10.1016/j.lana.2022.100244",
+        "Tables 1 and 3, shortness of breath at admission",
+        "The post-discharge subset contains 680 admission cases against 317 in the larger group. The published correction concerns authorship.",
+    ),
+    (
+        "ST-139",
+        "repeated_split",
+        "10.7759/cureus.41527",
+        "Table 5, acute kidney injury and cardiogenic shock",
+        "The two kidney injury counts add to 21 against 153. The smaller group cannot absorb the 132 missing cases.",
+    ),
 ]
 
 
