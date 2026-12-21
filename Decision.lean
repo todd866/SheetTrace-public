@@ -695,3 +695,38 @@ theorem centeredBinary (ps : List Rat) (info : Rat)
   have h := total ps
   grind
 end SheetTrace.EventInformation
+
+namespace SheetTrace.Projection
+
+-- The pooled total is available to the decoder. If it is also available
+-- to the arm before answering, one threshold question suffices.
+theorem afterTotal (x : Fin 15) (y : Fin 14) :
+    2*x.val ≤ (x.val+y.val)+9 ↔ lowerRisk (x,y) := by
+  simp only [lowerRisk]
+  omega
+
+theorem fixedWithTotal {A : Type} (send : Fin 15 → A)
+    (read : Nat → A → Prop)
+    (ok : ∀ x y, read (x.val+y.val) (send x) ↔ lowerRisk (x,y)) :
+    ∀ i j : Fin 6, i.val < j.val →
+      send ⟨9+i.val, by omega⟩ ≠ send ⟨9+j.val, by omega⟩ := by
+  intro i j h
+  let a : Fin 15 := ⟨9+i.val, by omega⟩
+  let b : Fin 15 := ⟨9+j.val, by omega⟩
+  let c : Fin 14 := ⟨j.val-1+(j.val-i.val), by omega⟩
+  let d : Fin 14 := ⟨j.val-1, by omega⟩
+  have same : a.val+c.val = b.val+d.val := by simp only [a,b,c,d]; omega
+  have yes := (ok a c).mpr (by simp only [lowerRisk,a,c]; omega)
+  have no : ¬ lowerRisk (b,d) := by simp only [lowerRisk,b,d]; omega
+  change send a ≠ send b
+  intro eq
+  rw [same,eq] at yes
+  exact no ((ok b d).mp yes)
+
+theorem fixedEnough (x : Fin 15) (y : Fin 14) :
+    (leftCode x).val = 0 ∨ 2*((leftCode x).val+9) ≤ x.val+y.val+9 ↔
+      lowerRisk (x,y) := by
+  simp only [leftCode, lowerRisk]
+  omega
+
+end SheetTrace.Projection

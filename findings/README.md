@@ -56,6 +56,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-050](ST-050.md) | 24 of 28 mortality estimates and intervals match across two hospitals. | Which patients contributed to the later estimates? |
 | [ST-051](ST-051.md) | Two analyses of one cohort enter a cardiovascular review. | How much influence does the overlap have? |
 | [ST-052](ST-052.md) | Four psychiatric admission estimates change labels between Geneva and Bologna. | Which observations and model produced the intervals? |
+| [ST-053](ST-053.md) | Precision in a worker cohort | Which analysis population and interval method produced these limits? |
+| [ST-054](ST-054.md) | Two reports of 119 children | How many children contributed to both studies? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

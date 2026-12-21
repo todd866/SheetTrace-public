@@ -782,5 +782,34 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-053",
+    "title": "How much precision can 1,964 workers supply?",
+    "dois": [
+      "10.3390/nu15040912"
+    ],
+    "location": "Tables 5 and 6, Men column",
+    "summary": "All 34 sex comparisons exceed the precision available from 1,964 independent workers under ordinary model-based Wald assumptions, allowing for rounding.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-053.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/worker_precision.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-054",
+    "title": "How many children contributed to two mortality studies?",
+    "dois": [
+      "10.2147/IDR.S479580",
+      "10.21037/tp-2025-480"
+    ],
+    "location": "Both Tables 1 and 3",
+    "summary": "Six odds ratios and both limits match across two reports of 119 children. The later paper prints 8 of 119 as 67.22% and an IL-6 estimate above its upper limit.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-054.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/pediatric_overlap.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

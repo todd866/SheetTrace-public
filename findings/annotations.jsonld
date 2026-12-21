@@ -785,6 +785,35 @@
         "https://doi.org/10.3390/ijerph18031174",
         "https://doi.org/10.5498/wjp.v11.i11.1095"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-053.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All 34 sex comparisons exceed the precision available from 1,964 independent workers under ordinary model-based Wald assumptions, allowing for rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-053.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/nu15040912"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-054.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Six odds ratios and both limits match across two reports of 119 children. The later paper prints 8 of 119 as 67.22% and an IL-6 estimate above its upper limit. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-054.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.2147/IDR.S479580",
+        "https://doi.org/10.21037/tp-2025-480"
+      ]
     }
   ]
 }

@@ -378,6 +378,20 @@ ITEMS = [
         "Geneva Table 2 and Bologna Tables 3 and 5",
         "Four odds ratios and intervals recur across different predictors. With ordinary binary logistic Wald intervals, each requires more observations than the corresponding listed admissions.",
     ),
+    (
+        "ST-053",
+        "worker_precision",
+        "10.3390/nu15040912",
+        "Tables 5 and 6, Men column",
+        "All 34 sex comparisons exceed the precision available from 1,964 independent workers under ordinary model-based Wald assumptions, allowing for rounding.",
+    ),
+    (
+        "ST-054",
+        "pediatric_overlap",
+        "10.2147/IDR.S479580 10.21037/tp-2025-480",
+        "Both Tables 1 and 3",
+        "Six odds ratios and both limits match across two reports of 119 children. The later paper prints 8 of 119 as 67.22% and an IL-6 estimate above its upper limit.",
+    ),
 ]
 
 
