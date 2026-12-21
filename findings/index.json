@@ -147,5 +147,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-011",
+    "title": "Which outcome determined the trial size?",
+    "dois": [
+      "10.1038/s41598-021-04511-1"
+    ],
+    "location": "Plan pp. 11 and 16–17, NCT04542213 and paper p. 3",
+    "summary": "The filed plan sizes the trial on glucose and the paper on clinical events. Outcome priorities differ between the current registry and paper. The timing of any amendment is unresolved.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-011.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/outcomes.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

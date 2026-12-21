@@ -151,6 +151,20 @@
         "https://doi.org/10.1513/annalsats.202106-705oc",
         "https://doi.org/10.1007/s12072-021-10181-y"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-011.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The filed plan sizes the trial on glucose and the paper on clinical events. Outcome priorities differ between the current registry and paper. The timing of any amendment is unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-011.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1038/s41598-021-04511-1"
+      ]
     }
   ]
 }

@@ -14,6 +14,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-008](ST-008.md) | Day-three discharge counts sum to two against seven printed | Which discharge count should change? |
 | [ST-009](ST-009.md) | Mortality counts and p-values disagree with their rows | Was the p-value column shifted? |
 | [ST-010](ST-010.md) | Four estimates lie outside the reported intervals | Which interval methods were used? |
+| [ST-011](ST-011.md) | The trial plan and paper base sample size on different outcomes | Which calculation guided recruitment? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

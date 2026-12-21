@@ -84,6 +84,13 @@ ITEMS = [
         "Tables 1, 4, 4 and 7 respectively",
         "Four selected point estimates fall outside the paired 95% intervals after allowing for rounding. The original interval methods and intended entries are unresolved.",
     ),
+    (
+        "ST-011",
+        "outcomes",
+        "10.1038/s41598-021-04511-1",
+        "Plan pp. 11 and 16–17, NCT04542213 and paper p. 3",
+        "The filed plan sizes the trial on glucose and the paper on clinical events. Outcome priorities differ between the current registry and paper. The timing of any amendment is unresolved.",
+    ),
 ]
 
 
