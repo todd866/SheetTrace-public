@@ -329,6 +329,13 @@ ITEMS = [
         "Figures 2A and 3B, Figure 2C and Figure 2 respectively",
         "In the first review only the retracted row moves the overall hazard ratio interval across 1 on deletion. Its highlighted subgroup still excludes 1.",
     ),
+    (
+        "ST-046",
+        "liver_tables",
+        "10.3390/diagnostics13040600 10.3390/cancers17101660",
+        "Table 4 in both papers",
+        "Two studies report mortality hazard ratios below their lower confidence limits. Independent rounding cannot account for either gap.",
+    ),
 ]
 
 

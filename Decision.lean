@@ -578,3 +578,66 @@ theorem unresolved :
   exact no ((h (14, 0)).mp ((h (0, 13)).mpr yes))
 
 end SheetTrace.Projection
+
+namespace SheetTrace.Projection
+
+-- Separate readers see only the extra death count in their own arm.
+-- Reports are simultaneous, deterministic and must work for every completion.
+def leftCode (x : Fin 15) : Fin 6 := ⟨x.val - 9, by omega⟩
+def rightCode (y : Fin 14) : Fin 6 := ⟨min y.val 5, by omega⟩
+
+theorem sixSuffice (x : Fin 15) (y : Fin 14) :
+    (leftCode x).val ≤ (rightCode y).val ↔ lowerRisk (x,y) := by
+  simp only [leftCode, rightCode, lowerRisk]
+  omega
+
+-- The diagonal (9+i,i) and the cells just below it force six distinct
+-- messages on each side, whatever types the two readers use.
+theorem sixNecessary {A B : Type} (left : Fin 15 → A) (right : Fin 14 → B)
+    (read : A → B → Prop)
+    (ok : ∀ x y, read (left x) (right y) ↔ lowerRisk (x,y)) :
+    ∀ i j : Fin 6, i.val < j.val →
+      left ⟨9+i.val, by omega⟩ ≠ left ⟨9+j.val, by omega⟩ ∧
+      right ⟨i.val, by omega⟩ ≠ right ⟨j.val, by omega⟩ := by
+  intro i j h
+  let a : Fin 15 := ⟨9+i.val, by omega⟩
+  let b : Fin 15 := ⟨9+j.val, by omega⟩
+  let c : Fin 14 := ⟨i.val, by omega⟩
+  let d : Fin 14 := ⟨j.val, by omega⟩
+  have ac := (ok a c).mpr (by simp only [lowerRisk,a,c]; omega)
+  have bd := (ok b d).mpr (by simp only [lowerRisk,b,d]; omega)
+  have bc : ¬ read (left b) (right c) := by
+    rw [ok]; simp only [lowerRisk,b,c]; omega
+  change left a ≠ left b ∧ right c ≠ right d
+  constructor
+  · intro eq; rw [eq] at ac; exact bc ac
+  · intro eq; rw [← eq] at bd; exact bc bd
+
+-- Even fixing the total number of deaths does not recover their direction.
+theorem sameTotal :
+    (10:Nat) + 0 = 9 + 1 ∧ ¬ lowerRisk (10,0) ∧ lowerRisk (9,1) := by
+  unfold lowerRisk
+  decide
+
+end SheetTrace.Projection
+
+namespace SheetTrace.Projection
+
+-- Exactly which pooled missing-death totals still permit opposite answers?
+def ambiguous (t : Nat) : Prop :=
+  ∃ x u : Fin 15, ∃ y v : Fin 14,
+    x.val + y.val = t ∧ u.val + v.val = t ∧
+    lowerRisk (x,y) ∧ ¬ lowerRisk (u,v)
+
+theorem ambiguityWindow (t : Nat) : ambiguous t ↔ 10 ≤ t ∧ t ≤ 18 := by
+  constructor
+  · rintro ⟨x,u,y,v,h₁,h₂,yes,no⟩
+    simp only [lowerRisk] at no
+    omega
+  · intro bounds
+    refine ⟨⟨9,by decide⟩, ⟨min t 14,by omega⟩, ⟨t-9,by omega⟩,
+            ⟨t-min t 14,by omega⟩, ?_⟩
+    simp only [lowerRisk]
+    omega
+
+end SheetTrace.Projection

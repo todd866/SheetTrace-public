@@ -681,6 +681,21 @@
         "https://doi.org/10.1002/clc.23421",
         "https://doi.org/10.1038/s41598-021-84678-9"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-046.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two studies report mortality hazard ratios below their lower confidence limits. Independent rounding cannot account for either gap. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-046.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/diagnostics13040600",
+        "https://doi.org/10.3390/cancers17101660"
+      ]
     }
   ]
 }

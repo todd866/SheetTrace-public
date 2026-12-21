@@ -49,6 +49,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-043](ST-043.md) | 69 deaths in the review versus 42 implied by available outcomes. | How were unavailable outcomes classified? |
 | [ST-044](ST-044.md) | Two control totals include 75 extra people. | What extraction rule produced these denominators? |
 | [ST-045](ST-045.md) | Three reviews pool a retracted study. | Which results depend on retaining that row? |
+| [ST-046](ST-046.md) | Two mortality estimates fall below both interval endpoints. | Which model outputs and interval methods produced these rows? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

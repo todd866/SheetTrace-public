@@ -47,3 +47,25 @@ Gemini reviewed shuffled table excerpts without graph labels. It accepted 75 and
 At 05:55 we revisited all 1,108 screen-positive papers then available, looking for an explicit p-value subheading in the putative ratio column. Three papers lost all their flags (16 entries in total). Only the one already identified appeared in the 553 sets. This narrow check holds the matches fixed. A fresh extraction could also change eligibility, matching distances and earlier exposures.
 
 These results leave the recurrence question open. They do not measure misconduct, funding competition or transmission of behaviour. A stronger test would fix the parser in advance, match on opportunities more tightly and evaluate new, disjoint histories against independent table reviews.
+
+## Repeat with stricter headings and fewer shared histories
+
+On 21 December at 08:29 UTC, we reread 26,054 papers with extracted ratios, including screen negatives. Excluding explicit p-value columns in the first three header rows removed 438 entries and left eight papers without a ratio. After the same bibliographic filters, 25,936 papers remained. Of these, 3,687 had an eligible earlier history and 446 had a flagged predecessor.
+
+Before computing the new contrast we fixed the primary sensitivity analysis. Exclude the earlier 102 pairs, their earlier papers and all eligible ORCIDs in those histories, as reconstructed in this larger snapshot. Exclude any new bundle touching those identifiers or papers. Then repeat the previous matching procedure and keep disjoint bundles. This left 2,407 histories, including 185 with a flagged predecessor. Of those 185, 59 received a match and 48 remained disjoint.
+
+| Selection | Pairs | Flagged after earlier flag | Flagged after clean screen | Difference at equal depth |
+|---|---:|---:|---:|---:|
+| All matched | 214 | 28 | 14 | +5.38 pp |
+| Disjoint within this run | 95 | 11 | 6 | +4.99 pp |
+| Earlier bundles excluded, all matches | 59 | 8 | 2 | +9.93 pp |
+| Earlier bundles excluded, disjoint | 48 | 8 | 2 | +12.20 pp |
+| Same comparison with identical current counts | 5 | 1 | 0 | +20.00 pp |
+
+[Equal depth](opportunity.py) takes the smaller number of ratios in each pair and calculates the exact chance of retaining at least one flag in a uniform sample of that size without replacement. Across the 48 pairs this gives 984 opportunities on each side and expected positive fractions of 15.71% and 3.50%. The earlier-flag side still averaged 2.67 more historical ratios. This adjustment addresses current table size only.
+
+All ten raw positives in the 48 pairs were discordant. A two-sided exact sign test gives p = 0.109, assuming independent exchangeable pairs. The larger comparison reuses histories and would give p = 0.024 under that assumption. The stricter analysis is too small to settle recurrence. Identifiers are incomplete and shared reporting conventions can persist even across distinct research teams.
+
+We checked the ten positive focal papers and 49 flagged predecessors in the 48 bundles. A PDF text search found 107 of 108 triples consecutively and one nearby. These checks verify numerals, leaving the scale and column interpretation open. In a post hoc sensitivity check we ignored papers where every flagged interval contained the natural logarithm of its displayed point estimate. Dropping pairs that consequently lost all flagged predecessors, without rematching, left 5 versus 1 positives in 41 pairs. Containment alone cannot establish that the authors used that scale. [Two mortality tables](../findings/ST-046.md) illustrate a discrepancy that survives the check.
+
+This is an exploratory reuse check within an existing corpus. None of these counts estimates misconduct or the effect of publication pressure.
