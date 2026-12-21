@@ -889,6 +889,13 @@ ITEMS = [
         "Supplementary Table 1, count columns, 87 data rows",
         "Six clean counts and three raw counts reach 26.5 million. Reordering cannot reconcile the columns under common-unit subset counting. Same study as ST-124.",
     ),
+    (
+        "ST-126",
+        "fixed_fraction",
+        "10.3389/fgene.2021.753839 10.3389/fimmu.2021.789317",
+        "Supplementary Table 1 in each article, all 43 rows versus the first 33 of 87",
+        "One retention fraction reproduces all 43 clean counts to the nearest integer. A different fraction fits the first 33 rows of ST-125. Exploratory comparison.",
+    ),
 ]
 
 

@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[One percentage reproduces 43 counts.](findings/ST-126.md) Multiply each raw count by 99% and round. Every clean count agrees to the last unit. A second paper follows a 98% rule for its first 33 rows.
+
 [Can a sorting error explain the counts?](findings/ST-125.md) Six clean counts reach 26.5 million. Only three raw totals do. This is a second table from the study below.
 
 [57 sample columns, three profiles.](findings/ST-124.md) In a COVID-19 supplement, moving three columns to the right adds **0.00009** across all 11,663 rows from sample 14 onwards. Which matrix went into the analysis?

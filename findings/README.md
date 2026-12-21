@@ -129,6 +129,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-123](ST-123.md) | A pooled prevalence of 18% falls below a conditional 30% bound | Which denominators and weights generated the plot? |
 | [ST-124](ST-124.md) | 57 sample columns repeat three profiles after centring | Was the released matrix used in the analysis? |
 | [ST-125](ST-125.md) | Six counts above a threshold and only three possible totals | Do both blocks count the same units? |
+| [ST-126](ST-126.md) | A single percentage reproduces 43 exact counts | Were the counts measured individually or reconstructed from a summary? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

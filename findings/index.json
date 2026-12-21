@@ -1829,5 +1829,20 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-126",
+    "title": "One percentage reproduces all 43 clean counts",
+    "dois": [
+      "10.3389/fgene.2021.753839",
+      "10.3389/fimmu.2021.789317"
+    ],
+    "location": "Supplementary Table 1 in each article, all 43 rows versus the first 33 of 87",
+    "summary": "One retention fraction reproduces all 43 clean counts to the nearest integer. A different fraction fits the first 33 rows of ST-125. Exploratory comparison.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-126.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/fixed_fraction.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
