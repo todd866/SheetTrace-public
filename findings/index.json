@@ -2258,5 +2258,19 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-156",
+    "title": "Twenty DOIs point one reference back",
+    "dois": [
+      "10.3389/fimmu.2023.1045009"
+    ],
+    "location": "References 158–162, 164 and 166–179",
+    "summary": "Twenty printed DOIs resolve to the preceding reference title. Fourteen of the entries form a consecutive run.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-156.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/shifted_titles.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

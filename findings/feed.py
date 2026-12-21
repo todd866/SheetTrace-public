@@ -1099,6 +1099,13 @@ ITEMS = [
         "Crossref references and OpenAlex links including 5304_CR133",
         "Fourteen references link to twelve works whose titles and first authors differ from those cited. A COVID mortality paper takes the place of a frailty study.",
     ),
+    (
+        "ST-156",
+        "shifted_titles",
+        "10.3389/fimmu.2023.1045009",
+        "References 158–162, 164 and 166–179",
+        "Twenty printed DOIs resolve to the preceding reference title. Fourteen of the entries form a consecutive run.",
+    ),
 ]
 
 
@@ -1125,7 +1132,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149","ST-150","ST-151","ST-152","ST-153","ST-154","ST-155") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149","ST-150","ST-151","ST-152","ST-153","ST-154","ST-155","ST-156") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

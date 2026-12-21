@@ -159,6 +159,7 @@ These records describe published numbers and figures. They leave the cause open.
 | [ST-153](ST-153.md) | Risk scores in a later comparison | Which figures changed between tables? |
 | [ST-154](ST-154.md) | An AI questionnaire and a blood test | What happens when either test can trigger evaluation? |
 | [ST-155](ST-155.md) | Fourteen mismatched DOI links | Which papers did the reference text name? |
+| [ST-156](ST-156.md) | Twenty displaced DOIs | What happens when a citation range shifts by one? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

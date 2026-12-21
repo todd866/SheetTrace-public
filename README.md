@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Twenty DOIs point one reference back](findings/ST-156.md) Following three citations in a review of smell loss retrieves three papers. One is the wrong paper.
+
 [Can a broader screening rule improve specificity?](findings/ST-154.md) A study combines a blood test with an AI questionnaire. The three reported specificities match reconstructed false-positive rates.
 
 [How a loneliness review acquired a COVID mortality citation](findings/ST-155.md) Fourteen DOI links disagree with both the cited title and first author.
