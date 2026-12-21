@@ -392,6 +392,13 @@ ITEMS = [
         "Both Tables 1 and 3",
         "Six odds ratios and both limits match across two reports of 119 children. The later paper prints 8 of 119 as 67.22% and an IL-6 estimate above its upper limit.",
     ),
+    (
+        "ST-055",
+        "ventilation",
+        "10.3390/jcm15166476 10.1186/s13054-021-03710-6 10.3389/fmed.2021.725265",
+        "Review Table 3 references 23–24, both primary Tables 1 and supplementary flowcharts",
+        "At least 457 patients appear in both ventilation analyses. The review lists 94 women where the source counts imply 194 under binary coding.",
+    ),
 ]
 
 

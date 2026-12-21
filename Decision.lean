@@ -730,3 +730,25 @@ theorem fixedEnough (x : Fin 15) (y : Fin 14) :
   omega
 
 end SheetTrace.Projection
+
+namespace SheetTrace.Ventilation
+
+-- ST-055. d and s count deaths and survivors common to both analyses.
+def feasible (d s : Nat) : Prop :=
+  d ≤ 214 ∧ s ≤ 520 ∧ 1559 - (d+s) ≤ 1102
+
+theorem limits (d s : Nat) (h : feasible d s) :
+    457 ≤ d+s ∧ d+s ≤ 734 ∧
+    227*(1559-(d+s)) ≤ 1102*(441-d) ∧
+    1039*(441-d) ≤ 441*(1559-(d+s)) := by
+  unfold feasible at h
+  omega
+
+theorem endpoints :
+    (feasible 214 243 ∧ feasible 0 520 ∧ feasible 214 520) ∧
+    (441-214)*1102 = 227*(1559-(214+243)) ∧
+    (441-0)*1039 = 441*(1559-(0+520)) := by
+  unfold feasible
+  decide
+
+end SheetTrace.Ventilation

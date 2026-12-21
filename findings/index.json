@@ -811,5 +811,21 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-055",
+    "title": "At least 457 patients appear in both ventilation analyses",
+    "dois": [
+      "10.3390/jcm15166476",
+      "10.1186/s13054-021-03710-6",
+      "10.3389/fmed.2021.725265"
+    ],
+    "location": "Review Table 3 references 23–24, both primary Tables 1 and supplementary flowcharts",
+    "summary": "At least 457 patients appear in both ventilation analyses. The review lists 94 women where the source counts imply 194 under binary coding.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-055.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/ventilation.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

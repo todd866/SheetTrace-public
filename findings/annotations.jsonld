@@ -814,6 +814,22 @@
         "https://doi.org/10.2147/IDR.S479580",
         "https://doi.org/10.21037/tp-2025-480"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-055.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "At least 457 patients appear in both ventilation analyses. The review lists 94 women where the source counts imply 194 under binary coding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-055.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/jcm15166476",
+        "https://doi.org/10.1186/s13054-021-03710-6",
+        "https://doi.org/10.3389/fmed.2021.725265"
+      ]
     }
   ]
 }

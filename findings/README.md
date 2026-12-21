@@ -58,6 +58,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-052](ST-052.md) | Four psychiatric admission estimates change labels between Geneva and Bologna. | Which observations and model produced the intervals? |
 | [ST-053](ST-053.md) | Precision in a worker cohort | Which analysis population and interval method produced these limits? |
 | [ST-054](ST-054.md) | Two reports of 119 children | How many children contributed to both studies? |
+| [ST-055](ST-055.md) | Overlapping ventilation analyses | Which mortality rates are compatible with the two reports? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
