@@ -651,6 +651,13 @@ ITEMS = [
         "Table 2 and Figure 2A",
         "A second estimate retains the same 59 controls and omits 22 injuries without documented recognition. Removing it leaves the pooled odds ratio at 1.37 after rounding.",
     ),
+    (
+        "ST-092",
+        "vaccine_type",
+        "10.1177/20552076261416313",
+        "Abstract, Results, reference 22 and Figure 5",
+        "The sole COVID-19 vaccine comparison cites a 2018–19 influenza trial. The influenza subtotal also counts a shared control group twice.",
+    ),
 ]
 
 

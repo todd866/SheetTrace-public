@@ -1355,6 +1355,20 @@
       "target": [
         "https://doi.org/10.3389/fmed.2021.719472"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-092.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The sole COVID-19 vaccine comparison cites a 2018–19 influenza trial. The influenza subtotal also counts a shared control group twice. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-092.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1177/20552076261416313"
+      ]
     }
   ]
 }

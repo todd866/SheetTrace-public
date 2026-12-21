@@ -1352,5 +1352,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-092",
+    "title": "The only COVID-19 row comes from a flu trial that ended in 2019",
+    "dois": [
+      "10.1177/20552076261416313"
+    ],
+    "location": "Abstract, Results, reference 22 and Figure 5",
+    "summary": "The sole COVID-19 vaccine comparison cites a 2018–19 influenza trial. The influenza subtotal also counts a shared control group twice.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-092.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/vaccine_type.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

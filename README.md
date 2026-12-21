@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A review reports no significant effect of reminders on COVID-19 vaccination. [Its only study for that outcome](findings/ST-092.md) measured **influenza vaccination in 2018–19**. The reported p-value checks out. Removing that row leaves no COVID-19 estimate.
+
 Two studies report **157 and 500 patients**. [Their mortality tables](findings/ST-050.md) share 24 of 28 odds ratios and both confidence limits, including every laboratory row. The same severity statistic appears beside different counts. Only one set of counts reproduces it.
 
 [What would a trial have to report?](findings/ST-043.md#what-would-the-trial-have-to-report) Two possible follow-ups give **52 deaths among 152 people** and opposite answers about which arm had lower mortality. Lean identifies exactly which totals leave the answer open and [why the timing of one question matters](findings/ST-043.md#what-if-the-reader-already-has-the-pooled-total).
