@@ -1001,6 +1001,13 @@ ITEMS = [
         "Figures 1 and 2 in both papers, especially panels C and E in the later paper",
         "In each of two figures, Alpha D28 and Delta D28 controls share a microscopic field that also appears in an earlier Alpha panel. The correct assignment needs verification.",
     ),
+    (
+        "ST-142",
+        "cell_grid",
+        "10.1186/s12974-022-02514-x 10.1186/s12868-022-00728-6",
+        "Figure 1A and the associated Results paragraphs in both papers",
+        "All four fields match across papers attributing the grid to different cell types. The December 2026 correction addresses Figure 6B.",
+    ),
 ]
 
 
@@ -1027,7 +1034,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key == "ST-141" else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

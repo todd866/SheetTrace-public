@@ -2055,5 +2055,20 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-142",
+    "title": "Four microscopy fields, two cell types",
+    "dois": [
+      "10.1186/s12974-022-02514-x",
+      "10.1186/s12868-022-00728-6"
+    ],
+    "location": "Figure 1A and the associated Results paragraphs in both papers",
+    "summary": "All four fields match across papers attributing the grid to different cell types. The December 2026 correction addresses Figure 6B.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-142.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cell_grid.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

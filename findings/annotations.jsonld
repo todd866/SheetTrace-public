@@ -2057,6 +2057,21 @@
         "https://doi.org/10.3389/fimmu.2022.1025500",
         "https://doi.org/10.3390/vaccines10030435"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-142.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All four fields match across papers attributing the grid to different cell types. The December 2026 correction addresses Figure 6B. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-142.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12974-022-02514-x",
+        "https://doi.org/10.1186/s12868-022-00728-6"
+      ]
     }
   ]
 }
