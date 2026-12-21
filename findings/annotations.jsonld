@@ -1425,6 +1425,48 @@
       "target": [
         "https://doi.org/10.1093/ofid/ofaf039"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-097.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The disease-specific counts imply at least 341 deaths against 318 reported. Even assigning all 195 patients with both conditions to the overlap leaves 330 deaths. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-097.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.dsx.2021.05.005"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-098.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The oldest group contains 41 acute long COVID cases but 56 with two additional conditions. At least 214 people would need both duration labels to reconcile the comorbidity counts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-098.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fpubh.2023.1222868"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-099.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Under unweighted binary logistic regression, no common subset omitting fewer than 444 of 966 participants can yield the 11 checked univariate odds ratios. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-099.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.dsx.2021.05.021"
+      ]
     }
   ]
 }

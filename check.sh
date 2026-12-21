@@ -14,6 +14,7 @@ lean Followup.lean
 lean Recognition.lean
 lean OutcomeMargins.lean
 lean Access.lean
+lean Cohorts.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

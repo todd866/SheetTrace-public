@@ -686,6 +686,27 @@ ITEMS = [
         "Table 1, access to health services",
         "Six counts and six percentages also appear under different headings in a vaccine study. They fit the vaccine groups and exceed the infection groups by 63 and 160.",
     ),
+    (
+        "ST-097",
+        "nested_counts",
+        "10.1016/j.dsx.2021.05.005",
+        "Results and Table 2",
+        "The disease-specific counts imply at least 341 deaths against 318 reported. Even assigning all 195 patients with both conditions to the overlap leaves 330 deaths.",
+    ),
+    (
+        "ST-098",
+        "nested_counts",
+        "10.3389/fpubh.2023.1222868",
+        "Tables 1–3",
+        "The oldest group contains 41 acute long COVID cases but 56 with two additional conditions. At least 214 people would need both duration labels to reconcile the comorbidity counts.",
+    ),
+    (
+        "ST-099",
+        "nested_counts",
+        "10.1016/j.dsx.2021.05.021",
+        "Tables 2, 3 and 4b",
+        "Under unweighted binary logistic regression, no common subset omitting fewer than 444 of 966 participants can yield the 11 checked univariate odds ratios.",
+    ),
 ]
 
 

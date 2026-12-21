@@ -100,6 +100,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-094](ST-094.md) | Supplement use in COVID-19 | Can the direction of a mortality comparison be recovered? |
 | [ST-095](ST-095.md) | Dengue and COVID-19 | Who supplied the negative comparison group? |
 | [ST-096](ST-096.md) | Health service access | Which denominators fit the repeated columns? |
+| [ST-097](ST-097.md) | Cardiovascular disease and diabetes | Can the mortality counts fit 318 deaths? |
+| [ST-098](ST-098.md) | Long COVID duration | Can a subgroup of 56 fit inside 41? |
+| [ST-099](ST-099.md) | Mortality regression | How many exclusions could reconcile the estimates? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

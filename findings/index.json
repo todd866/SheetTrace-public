@@ -1422,5 +1422,47 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-097",
+    "title": "The disease groups require more deaths than the cohort reports",
+    "dois": [
+      "10.1016/j.dsx.2021.05.005"
+    ],
+    "location": "Results and Table 2",
+    "summary": "The disease-specific counts imply at least 341 deaths against 318 reported. Even assigning all 195 patients with both conditions to the overlap leaves 330 deaths.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-097.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/nested_counts.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-098",
+    "title": "The oldest group has 41 acute cases and 56 in a subgroup",
+    "dois": [
+      "10.3389/fpubh.2023.1222868"
+    ],
+    "location": "Tables 1–3",
+    "summary": "The oldest group contains 41 acute long COVID cases but 56 with two additional conditions. At least 214 people would need both duration labels to reconcile the comorbidity counts.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-098.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/nested_counts.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-099",
+    "title": "How many exclusions would the reported mortality odds ratios require?",
+    "dois": [
+      "10.1016/j.dsx.2021.05.021"
+    ],
+    "location": "Tables 2, 3 and 4b",
+    "summary": "Under unweighted binary logistic regression, no common subset omitting fewer than 444 of 966 participants can yield the 11 checked univariate odds ratios.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-099.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/nested_counts.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
