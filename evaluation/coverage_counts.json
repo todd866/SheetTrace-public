@@ -1,0 +1,650 @@
+{
+  "stamp": "2026-12-21T05:58:06+00:00",
+  "flow": {
+    "loaded": 10289,
+    "parallel": 701,
+    "other": 3991,
+    "fixed": 835,
+    "profile": 172
+  },
+  "results": {
+    "any_all": {
+      "n": 39,
+      "fixed": 0.23068598068598067,
+      "profile": 0.16666666666666666,
+      "difference": 0.06401931401931402,
+      "higher": 6,
+      "lower": 2,
+      "ties": 31
+    },
+    "any_priority_param": {
+      "n": 22,
+      "fixed": 0.19696969696969696,
+      "profile": 0.22727272727272727,
+      "difference": -0.030303030303030304,
+      "higher": 0,
+      "lower": 1,
+      "ties": 21
+    },
+    "any_name": {
+      "n": 2,
+      "fixed": 0.0,
+      "profile": 0.0,
+      "difference": 0.0,
+      "higher": 0,
+      "lower": 0,
+      "ties": 2
+    },
+    "strict_all": {
+      "n": 39,
+      "fixed": 0.20504495504495504,
+      "profile": 0.16666666666666666,
+      "difference": 0.038378288378288376,
+      "higher": 5,
+      "lower": 2,
+      "ties": 32
+    },
+    "strict_priority_param": {
+      "n": 22,
+      "fixed": 0.19696969696969696,
+      "profile": 0.22727272727272727,
+      "difference": -0.030303030303030304,
+      "higher": 0,
+      "lower": 1,
+      "ties": 21
+    },
+    "strict_name": {
+      "n": 2,
+      "fixed": 0.0,
+      "profile": 0.0,
+      "difference": 0.0,
+      "higher": 0,
+      "lower": 0,
+      "ties": 2
+    }
+  },
+  "ledger": {
+    "NCT04308668": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04333420": {
+      "any_all": [
+        "1",
+        "1"
+      ],
+      "any_priority_param": [
+        "1",
+        "1"
+      ],
+      "strict_all": [
+        "1",
+        "1"
+      ],
+      "strict_priority_param": [
+        "1",
+        "1"
+      ]
+    },
+    "NCT04335136": {
+      "any_all": [
+        "1/3",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "1/3",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04344184": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04355728": {
+      "any_all": [
+        "5/33",
+        "0"
+      ],
+      "strict_all": [
+        "5/33",
+        "0"
+      ]
+    },
+    "NCT04380961": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04388826": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04390022": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04402866": {
+      "any_all": [
+        "1",
+        "1"
+      ],
+      "any_priority_param": [
+        "1",
+        "1"
+      ],
+      "strict_all": [
+        "1",
+        "1"
+      ],
+      "strict_priority_param": [
+        "1",
+        "1"
+      ]
+    },
+    "NCT04407507": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04429555": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04440007": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04475588": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04480424": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04547140": {
+      "any_all": [
+        "1",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04575038": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04579393": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04583592": {
+      "any_all": [
+        "1",
+        "0"
+      ],
+      "strict_all": [
+        "1",
+        "0"
+      ]
+    },
+    "NCT04590586": {
+      "any_all": [
+        "1/3",
+        "1/2"
+      ],
+      "any_priority_param": [
+        "1/3",
+        "1"
+      ],
+      "strict_all": [
+        "1/3",
+        "1/2"
+      ],
+      "strict_priority_param": [
+        "1/3",
+        "1"
+      ]
+    },
+    "NCT04604184": {
+      "any_all": [
+        "1",
+        "1"
+      ],
+      "any_priority_param": [
+        "1",
+        "1"
+      ],
+      "strict_all": [
+        "1",
+        "1"
+      ],
+      "strict_priority_param": [
+        "1",
+        "1"
+      ]
+    },
+    "NCT04619680": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04677660": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04707664": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04712110": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04779879": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT04870606": {
+      "any_all": [
+        "1/2",
+        "1"
+      ],
+      "strict_all": [
+        "1/2",
+        "1"
+      ]
+    },
+    "NCT04878055": {
+      "any_all": [
+        "1",
+        "1"
+      ],
+      "any_priority_param": [
+        "1",
+        "1"
+      ],
+      "strict_all": [
+        "1",
+        "1"
+      ],
+      "strict_priority_param": [
+        "1",
+        "1"
+      ]
+    },
+    "NCT04932941": {
+      "any_all": [
+        "1/4",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "1/4",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05012943": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05065619": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05137236": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_name": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_name": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05254990": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05305547": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05576662": {
+      "any_all": [
+        "1",
+        "1"
+      ],
+      "strict_all": [
+        "1",
+        "1"
+      ]
+    },
+    "NCT05815498": {
+      "any_all": [
+        "3/7",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "3/7",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05877508": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "any_name": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_name": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05897541": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT05973006": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    },
+    "NCT06279871": {
+      "any_all": [
+        "0",
+        "0"
+      ],
+      "any_priority_param": [
+        "0",
+        "0"
+      ],
+      "strict_all": [
+        "0",
+        "0"
+      ],
+      "strict_priority_param": [
+        "0",
+        "0"
+      ]
+    }
+  }
+}

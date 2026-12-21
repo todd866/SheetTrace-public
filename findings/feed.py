@@ -168,6 +168,13 @@ ITEMS = [
         "Methods and Table 3, panels A and B",
         "Zero reference strokes preclude two identified finite contrasts under an ordinary categorical Cox fit to the displayed events. Two other interval entries need reconciliation.",
     ),
+    (
+        "ST-023",
+        "duration",
+        "NCT04870606",
+        "Registry outcomes 1–4, analysis plan pages 6 and 25–28, sponsor release of 5 April 2022",
+        "A duration restriction removes 37 people and half the events. Identical arm marginals permit different outcomes among those who would continue on either assignment.",
+    ),
 ]
 
 
@@ -188,7 +195,8 @@ def records():
         yield dict(
             id=key,
             title=title,
-            dois=ids.split(),
+            dois=[i for i in ids.split() if not i.startswith("NCT")],
+            **({"trials": ids.split()} if ids.startswith("NCT") else {}),
             location=where,
             summary=summary,
             url=BASE + key + ".md",
@@ -230,7 +238,8 @@ def render():
                     format="text/plain",
                     language="en",
                 ),
-                target=["https://doi.org/" + d for d in r["dois"]],
+                target=["https://doi.org/" + d for d in r["dois"]]
+                + ["https://clinicaltrials.gov/study/" + t for t in r.get("trials", [])],
             )
         )
     page = {

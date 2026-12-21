@@ -249,3 +249,33 @@ theorem flat (a b c : Nat) : a * (0 + c*b) = c*a * (0 + b) := by
   grind
 
 end SheetTrace.Stroke
+
+namespace SheetTrace.Duration
+
+-- A hypothetical population of 365 units under two alternative assignments.
+-- Joint duration cells are both, drug only, placebo only, neither.
+-- x of six long-placebo events occur in the shared cell.
+def feasible (both drug placebo neither x : Nat) : Prop :=
+  both + drug + placebo + neither = 365 ∧
+  both + drug = 348 ∧ both + placebo = 345 ∧
+  x ≤ both ∧ x ≤ 6 ∧ 6 - x ≤ placebo ∧
+  4 ≤ placebo + neither ∧ 2 ≤ drug + neither
+
+theorem bounds (b d p n x : Nat) (h : feasible b d p n x) :
+    328 ≤ b ∧ b ≤ 345 ∧ x * 328 ≤ 6 * b := by
+  unfold feasible at h
+  omega
+
+theorem endpoints : feasible 328 20 17 0 0 ∧ feasible 328 20 17 0 6 := by
+  unfold feasible
+  decide
+
+-- The three entries encode adverse counts in both arms and the restricted arm.
+theorem lostEvents : 365-348 = 17 ∧ 365-345 = 20 ∧
+    (365-361)-(348-348) = 4 ∧ (365-357)-(345-339) = 2 := by decide
+
+end SheetTrace.Duration
+
+example : SheetTrace.Duration.feasible 339 9 6 11 0 := by
+  unfold SheetTrace.Duration.feasible
+  decide

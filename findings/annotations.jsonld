@@ -330,6 +330,20 @@
       "target": [
         "https://doi.org/10.3389/fcvm.2022.978420"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-023.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A duration restriction removes 37 people and half the events. Identical arm marginals permit different outcomes among those who would continue on either assignment. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-023.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://clinicaltrials.gov/study/NCT04870606"
+      ]
     }
   ]
 }

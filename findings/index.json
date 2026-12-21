@@ -326,5 +326,20 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-023",
+    "title": "Who remains when protection reaches 100%?",
+    "dois": [],
+    "trials": [
+      "NCT04870606"
+    ],
+    "location": "Registry outcomes 1–4, analysis plan pages 6 and 25–28, sponsor release of 5 April 2022",
+    "summary": "A duration restriction removes 37 people and half the events. Identical arm marginals permit different outcomes among those who would continue on either assignment.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-023.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/duration.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

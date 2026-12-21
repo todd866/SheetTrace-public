@@ -26,6 +26,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-020](ST-020.md) | A postdischarge risk calculation draws on bleeding counted from the first dose | How many bleeds occurred after discharge? |
 | [ST-021](ST-021.md) | Fourteen daily cough summaries reproduce a two-way ANOVA under independent errors | How were observations from the same person linked? |
 | [ST-022](ST-022.md) | Zero reference strokes and two finite hazard ratios | Which stroke events and model produced these estimates? |
+| [ST-023](ST-023.md) | Four of four drug events disappear after restricting treatment duration | Who would continue on either assignment? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

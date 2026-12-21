@@ -18,6 +18,8 @@ A larger model given only the same summary cannot distinguish the two histories 
 
 [When do the 35 days start?](../findings/ST-020.md) gives a worked example. Even retaining the day of every event can lose the answer to a question about events after discharge.
 
+[How often do posted results include a statistical comparison?](COVERAGE.md) follows a trial from four reported visits to one unlabelled p-value.
+
 [Do reporting discrepancies recur across coauthor networks?](NETWORK.md) compares two ways of following a published result into other papers.
 
 ## Three studies

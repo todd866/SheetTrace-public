@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A COVID-19 trial announcement reports **50%, 71% and 100% protection** as the minimum treatment duration increases. The last comparison leaves out 37 people, including half the events. [Who would have stayed on either treatment?](findings/ST-023.md)
+
 A [study of 551 critically ill patients](findings/ST-022.md) reports zero strokes on standard dosing and nine on higher doses. Both estimated hazard ratios are below one. Can the stated model yield those estimates? We can answer that question without a single event date. The study was a [matched control in our coauthorship analysis](evaluation/NETWORK.md).
 
 A [COVID-19 trial](findings/ST-021.md) reports 14 days of cough scores. Keep every daily score fixed and change only which scores belong to the same person. The average difference stays at −0.48 points. One possible set of diaries gives a 95% interval from −2.18 to +1.22, another from −0.75 to −0.22. [How the trial entered the screen](evaluation/TRAJECTORIES.md)
