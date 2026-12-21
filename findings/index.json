@@ -693,5 +693,50 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-047",
+    "title": "Five adjusted survival estimates recur in a 26-person study",
+    "dois": [
+      "10.1007/s00277-021-04644-3",
+      "10.1007/s12288-022-01558-6"
+    ],
+    "location": "Table 4 and Table 3",
+    "summary": "Five adjusted hazard ratios and intervals recur, three under different predictors. With seven deaths none of the six later p values fits a conventional binary Cox Wald calculation.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-047.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/survival_reuse.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-048",
+    "title": "One vascular predictor row appears in four models",
+    "dois": [
+      "10.1016/j.surg.2021.10.016",
+      "10.1016/j.avsg.2022.04.006"
+    ],
+    "location": "Tables IV and V, then II, V and VI",
+    "summary": "A ten-number row recurs across limb loss and mortality models. In the acute study, seven deaths in 23 and eight in 49 give Pearson p = .169 versus .04 printed.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-048.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/limb_outcomes.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-049",
+    "title": "The same recovery estimates move down one vaccine dose",
+    "dois": [
+      "10.3390/jcm12062242",
+      "10.3389/fpubh.2025.1460324"
+    ],
+    "location": "Tables 2 and 5 of both reports",
+    "summary": "Three pairs of estimates and the reference category shift by one dose between two national reports. An adjusted odds ratio of 0.72 changes sex labels.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-049.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/dose_labels.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

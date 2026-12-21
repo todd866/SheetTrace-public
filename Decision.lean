@@ -641,3 +641,27 @@ theorem ambiguityWindow (t : Nat) : ambiguous t ↔ 10 ≤ t ∧ t ≤ 18 := by
     omega
 
 end SheetTrace.Projection
+
+namespace SheetTrace.EventInformation
+
+-- Four times the information from a binary risk set is at most one.
+-- p is its fitted, risk-weighted proportion. This is the algebraic
+-- step only. Model choice and numerical tail probabilities are external.
+theorem single (p : Rat) : 4 * (p * (1-p)) ≤ 1 := by
+  have h : 0 ≤ (2*p-1)*(2*p-1) := by
+    by_cases a : 1 ≤ 2*p
+    · apply Rat.mul_nonneg <;> grind
+    · have : 0 ≤ (1-2*p)*(1-2*p) := by apply Rat.mul_nonneg <;> grind
+      grind
+  grind
+
+theorem total (ps : List Rat) :
+    4 * (ps.map (fun p => p * (1-p))).sum ≤ (ps.length : Rat) := by
+  induction ps with
+  | nil => simp
+  | cons p ps ih =>
+    have h := single p
+    simp only [List.map_cons,List.sum_cons,List.length_cons]
+    grind
+
+end SheetTrace.EventInformation

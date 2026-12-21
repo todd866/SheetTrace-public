@@ -696,6 +696,51 @@
         "https://doi.org/10.3390/diagnostics13040600",
         "https://doi.org/10.3390/cancers17101660"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-047.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Five adjusted hazard ratios and intervals recur, three under different predictors. With seven deaths none of the six later p values fits a conventional binary Cox Wald calculation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-047.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1007/s00277-021-04644-3",
+        "https://doi.org/10.1007/s12288-022-01558-6"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-048.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A ten-number row recurs across limb loss and mortality models. In the acute study, seven deaths in 23 and eight in 49 give Pearson p = .169 versus .04 printed. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-048.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.surg.2021.10.016",
+        "https://doi.org/10.1016/j.avsg.2022.04.006"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-049.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three pairs of estimates and the reference category shift by one dose between two national reports. An adjusted odds ratio of 0.72 changes sex labels. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-049.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/jcm12062242",
+        "https://doi.org/10.3389/fpubh.2025.1460324"
+      ]
     }
   ]
 }

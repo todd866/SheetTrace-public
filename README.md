@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[How much can seven deaths tell us?](findings/ST-047.md) Five adjusted hazard ratios and intervals recur in a second study. Three describe different predictors. Under standard Cox Wald assumptions, the reported precision for one of them would require **at least 36 deaths in a study of 26 people**.
+
 [What would a trial have to report?](findings/ST-043.md#what-would-the-trial-have-to-report) Two possible follow-ups give **52 deaths among 152 people** and opposite answers about which arm had lower mortality. A Lean proof identifies exactly which totals leave the answer open.
 
 [What survives a retraction?](findings/ST-045.md) Removing one study changes a pooled hazard ratio from **0.55 (0.34–0.90) to 0.78 (0.59–1.02)**. The subgroup that gave the study 76.5% of its weight still has an interval below 1.

@@ -50,6 +50,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-044](ST-044.md) | Two control totals include 75 extra people. | What extraction rule produced these denominators? |
 | [ST-045](ST-045.md) | Three reviews pool a retracted study. | Which results depend on retaining that row? |
 | [ST-046](ST-046.md) | Two mortality estimates fall below both interval endpoints. | Which model outputs and interval methods produced these rows? |
+| [ST-047](ST-047.md) | Five adjusted survival estimates recur in a study with seven deaths. | Which fitted models produced the estimates and p values? |
+| [ST-048](ST-048.md) | A vascular predictor row repeats across four models. | Which comparison gave the reported mortality p value? |
+| [ST-049](ST-049.md) | Identical recovery estimates change dose and sex labels. | How were the categories and outcome coded? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

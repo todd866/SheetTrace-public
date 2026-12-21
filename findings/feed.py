@@ -336,6 +336,27 @@ ITEMS = [
         "Table 4 in both papers",
         "Two studies report mortality hazard ratios below their lower confidence limits. Independent rounding cannot account for either gap.",
     ),
+    (
+        "ST-047",
+        "survival_reuse",
+        "10.1007/s00277-021-04644-3 10.1007/s12288-022-01558-6",
+        "Table 4 and Table 3",
+        "Five adjusted hazard ratios and intervals recur, three under different predictors. With seven deaths none of the six later p values fits a conventional binary Cox Wald calculation.",
+    ),
+    (
+        "ST-048",
+        "limb_outcomes",
+        "10.1016/j.surg.2021.10.016 10.1016/j.avsg.2022.04.006",
+        "Tables IV and V, then II, V and VI",
+        "A ten-number row recurs across limb loss and mortality models. In the acute study, seven deaths in 23 and eight in 49 give Pearson p = .169 versus .04 printed.",
+    ),
+    (
+        "ST-049",
+        "dose_labels",
+        "10.3390/jcm12062242 10.3389/fpubh.2025.1460324",
+        "Tables 2 and 5 of both reports",
+        "Three pairs of estimates and the reference category shift by one dose between two national reports. An adjusted odds ratio of 0.72 changes sex labels.",
+    ),
 ]
 
 
