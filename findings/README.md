@@ -61,6 +61,11 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-055](ST-055.md) | Overlapping ventilation analyses | Which mortality rates are compatible with the two reports? |
 | [ST-056](ST-056.md) | Which patients returned for chest CT? | Can two scan percentages establish a trajectory? |
 | [ST-057](ST-057.md) | When the predictor helps decide who is tested | Does a diagnosis label capture the disease or the detection process? |
+| [ST-058](ST-058.md) | Two identical 160-row halves | How were the 320 survey records assembled? |
+| [ST-059](ST-059.md) | A 25-row cycle in teaching responses | How sensitive are the reported associations to repeated profiles? |
+| [ST-060](ST-060.md) | Self-care in a health survey | How many independent observations support the regression? |
+| [ST-061](ST-061.md) | Eight unusually wide intervals | Which variances entered the meta-analysis? |
+| [ST-062](ST-062.md) | Caregivers and clinicians | Which file supports the clinician results? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

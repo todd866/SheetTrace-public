@@ -413,6 +413,41 @@ ITEMS = [
         "Results, S1 Figure and S1 File",
         "Both continuous AUCs reproduce. The information ordering of two binary test flags changes after accounting for screening status.",
     ),
+    (
+        "ST-058",
+        "survey_order",
+        "10.7717/peerj.11584",
+        "Supplemental Information 2 and Tables 1 and 2",
+        "The second 160 rows repeat the first 160 across all 48 fields. The full sample reproduces the reported group counts.",
+    ),
+    (
+        "ST-059",
+        "survey_order",
+        "10.1371/journal.pone.0248758",
+        "S1 Dataset and Table 5",
+        "Across 66 fields the 346 rows contain 43 profiles. All six crude odds ratios reproduce using the full file.",
+    ),
+    (
+        "ST-060",
+        "survey_order",
+        "10.1371/journal.pone.0234850",
+        "S1 Data and Table 3",
+        "All 12 positive self-care records occur in six pairs after removing only the serial field. Estimated precision varies with the weighting assumption.",
+    ),
+    (
+        "ST-061",
+        "eq_variance",
+        "10.1371/journal.pgph.0002137 10.1186/s12913-021-06240-7 10.1371/journal.pone.0234850",
+        "Review Table 2 and Figure 3, original country estimates Table 3",
+        "Two original confidence intervals imply a lower bound on Q above the published value under conventional inverse-variance assumptions.",
+    ),
+    (
+        "ST-062",
+        "speech_files",
+        "10.1371/journal.pone.0253441 10.1371/journal.pone.0262498",
+        "Both S1 files, both demographic tables and clinician Figure 3",
+        "Both files match byte for byte and reproduce caregiver counts. The clinician figure needs item denominators smaller than 30 under ordinary rounding.",
+    ),
 ]
 
 

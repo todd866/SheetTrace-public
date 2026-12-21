@@ -857,5 +857,78 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-058",
+    "title": "A 160-row dental survey block appears twice",
+    "dois": [
+      "10.7717/peerj.11584"
+    ],
+    "location": "Supplemental Information 2 and Tables 1 and 2",
+    "summary": "The second 160 rows repeat the first 160 across all 48 fields. The full sample reproduces the reported group counts.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-058.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/survey_order.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-059",
+    "title": "A 25-row cycle in a survey of medical teaching",
+    "dois": [
+      "10.1371/journal.pone.0248758"
+    ],
+    "location": "S1 Dataset and Table 5",
+    "summary": "Across 66 fields the 346 rows contain 43 profiles. All six crude odds ratios reproduce using the full file.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-059.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/survey_order.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-060",
+    "title": "Twelve self-care events in six pairs",
+    "dois": [
+      "10.1371/journal.pone.0234850"
+    ],
+    "location": "S1 Data and Table 3",
+    "summary": "All 12 positive self-care records occur in six pairs after removing only the serial field. Estimated precision varies with the weighting assumption.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-060.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/survey_order.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-061",
+    "title": "Why do eight quality-of-life studies look so consistent?",
+    "dois": [
+      "10.1371/journal.pgph.0002137",
+      "10.1186/s12913-021-06240-7",
+      "10.1371/journal.pone.0234850"
+    ],
+    "location": "Review Table 2 and Figure 3, original country estimates Table 3",
+    "summary": "Two original confidence intervals imply a lower bound on Q above the published value under conventional inverse-variance assumptions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-061.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/eq_variance.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-062",
+    "title": "Two surveys of different respondents link to the same data",
+    "dois": [
+      "10.1371/journal.pone.0253441",
+      "10.1371/journal.pone.0262498"
+    ],
+    "location": "Both S1 files, both demographic tables and clinician Figure 3",
+    "summary": "Both files match byte for byte and reproduce caregiver counts. The clinician figure needs item denominators smaller than 30 under ordinary rounding.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-062.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/speech_files.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -14,6 +14,7 @@ SheetTrace checks the numbers behind clinical claims and asks what a decision sy
 
 | Check | Result |
 |---|---|
+| [Change the weight of repeated survey profiles](evaluation/SURVEYS.md) | In a medical teaching survey, 346 rows contain 43 distinct profiles. The crude odds ratio for teaching duration falls from 5.54 to 1.50 when each profile counts once. |
 | [Remove a retracted study](findings/ST-045.md) | The pooled hazard ratio moves from 0.55 (0.34–0.90) to 0.78 (0.59–1.02). |
 | [Count a Spanish cohort once](findings/ST-051.md) | The pooled odds ratio changes by about 0.002. |
 | [Check the precision of a psychiatric admission model](findings/ST-052.md) | One interval needs at least 805 observations under ordinary binary logistic Wald assumptions. The listed comparison periods account for 259 admissions. |

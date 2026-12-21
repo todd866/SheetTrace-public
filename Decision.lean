@@ -797,3 +797,20 @@ theorem beatsUniform (m f : Nat) :
     (22*f < m ∧ 4*m < 3319*f) := by omega
 
 end SheetTrace.Alarm
+
+namespace SheetTrace.Heterogeneity
+-- ST-061. Units of 0.001. Gap at least 40 after rounding.
+-- Each 95% interval half-width at most 25, so SE < 13 under a
+-- conventional normal interval. q includes both squared residuals
+-- with their inverse-variance weights, plus other nonnegative terms.
+theorem twoCountryFloor (a b m q : Rat) (gap : 40 ≤ b-a)
+    (weights : (a-m)*(a-m)+(b-m)*(b-m) ≤ 169*q) :
+    800 ≤ 169*q := by
+  have d : 0 ≤ (b-a-40)*(b-a+40) := by apply Rat.mul_nonneg <;> grind
+  have s : 0 ≤ (a+b-2*m)*(a+b-2*m) := by
+    rcases show 0 ≤ a+b-2*m ∨ a+b-2*m ≤ 0 by grind with h|h
+    · exact Rat.mul_nonneg h h
+    · have t : 0 ≤ (2*m-a-b)*(2*m-a-b) := by apply Rat.mul_nonneg <;> grind
+      grind
+  grind
+end SheetTrace.Heterogeneity

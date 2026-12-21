@@ -860,6 +860,79 @@
       "target": [
         "https://doi.org/10.1371/journal.pone.0283459"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-058.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The second 160 rows repeat the first 160 across all 48 fields. The full sample reproduces the reported group counts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-058.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7717/peerj.11584"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-059.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Across 66 fields the 346 rows contain 43 profiles. All six crude odds ratios reproduce using the full file. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-059.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0248758"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-060.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All 12 positive self-care records occur in six pairs after removing only the serial field. Estimated precision varies with the weighting assumption. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-060.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0234850"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-061.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two original confidence intervals imply a lower bound on Q above the published value under conventional inverse-variance assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-061.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pgph.0002137",
+        "https://doi.org/10.1186/s12913-021-06240-7",
+        "https://doi.org/10.1371/journal.pone.0234850"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-062.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Both files match byte for byte and reproduce caregiver counts. The clinician figure needs item denominators smaller than 30 under ordinary rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-062.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0253441",
+        "https://doi.org/10.1371/journal.pone.0262498"
+      ]
     }
   ]
 }
