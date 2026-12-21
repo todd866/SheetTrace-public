@@ -1296,5 +1296,47 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-088",
+    "title": "Two follow-ups account for 36.8% of the mortality weight",
+    "dois": [
+      "10.3389/fcvm.2024.1381408"
+    ],
+    "location": "Table 1 and Figures 3 and 6",
+    "summary": "The 30-day and 90-day results from INSPIRATION enter three pooled comparisons separately. The two mortality rows carry 36.8% of the displayed weight.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-088.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/trial_windows.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-089",
+    "title": "From 6,342 participant entries to 5,780",
+    "dois": [
+      "10.21037/jtd-24-744"
+    ],
+    "location": "Table 1 and Figure 3A–C",
+    "summary": "Two follow-ups contribute 562 participant entries each to a 6,342-entry comparison. The pooled contrast includes intermediate-dose regimens.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-089.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/trial_windows.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-090",
+    "title": "One New York hip-fracture cohort in two rows",
+    "dois": [
+      "10.1007/s43465-021-00386-6"
+    ],
+    "location": "Table 2 and Figures 4, 5 and 9",
+    "summary": "Two reports of overlapping New York hip-fracture admissions receive separate weights. Figure 9 pairs nine confirmed deaths with the combined denominator of 31.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-090.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/trial_windows.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

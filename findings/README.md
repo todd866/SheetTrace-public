@@ -91,6 +91,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-085](ST-085.md) | 28 deaths and a narrow interval | Which event counts and tests generated Table 3? |
 | [ST-086](ST-086.md) | Age and gender in two models | Were the adjusted rows labelled as intended? |
 | [ST-087](ST-087.md) | Survival intervals and p-values | Which tests produced the reported p-values? |
+| [ST-088](ST-088.md) | Two windows of one anticoagulation trial | How does retaining one follow-up change the pooled estimate? |
+| [ST-089](ST-089.md) | 6,342 dose-comparison entries | How many distinct trial participants and which doses contribute? |
+| [ST-090](ST-090.md) | One hip-fracture cohort in two rows | Which patients contribute to each mortality estimate? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

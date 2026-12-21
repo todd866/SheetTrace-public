@@ -1299,6 +1299,48 @@
       "target": [
         "https://doi.org/10.18632/aging.202456"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-088.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The 30-day and 90-day results from INSPIRATION enter three pooled comparisons separately. The two mortality rows carry 36.8% of the displayed weight. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-088.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fcvm.2024.1381408"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-089.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two follow-ups contribute 562 participant entries each to a 6,342-entry comparison. The pooled contrast includes intermediate-dose regimens. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-089.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.21037/jtd-24-744"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-090.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two reports of overlapping New York hip-fracture admissions receive separate weights. Figure 9 pairs nine confirmed deaths with the combined denominator of 31. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-090.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1007/s43465-021-00386-6"
+      ]
     }
   ]
 }

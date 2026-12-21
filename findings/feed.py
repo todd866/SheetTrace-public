@@ -623,6 +623,27 @@ ITEMS = [
         "Tables 1 and 3",
         "Three p-values exceed the limits from the corresponding intervals under a common log-Wald test. Two interval widths also exceed the information from 507 deaths under standard binary Cox assumptions.",
     ),
+    (
+        "ST-088",
+        "trial_windows",
+        "10.3389/fcvm.2024.1381408",
+        "Table 1 and Figures 3 and 6",
+        "The 30-day and 90-day results from INSPIRATION enter three pooled comparisons separately. The two mortality rows carry 36.8% of the displayed weight.",
+    ),
+    (
+        "ST-089",
+        "trial_windows",
+        "10.21037/jtd-24-744",
+        "Table 1 and Figure 3A–C",
+        "Two follow-ups contribute 562 participant entries each to a 6,342-entry comparison. The pooled contrast includes intermediate-dose regimens.",
+    ),
+    (
+        "ST-090",
+        "trial_windows",
+        "10.1007/s43465-021-00386-6",
+        "Table 2 and Figures 4, 5 and 9",
+        "Two reports of overlapping New York hip-fracture admissions receive separate weights. Figure 9 pairs nine confirmed deaths with the combined denominator of 31.",
+    ),
 ]
 
 
