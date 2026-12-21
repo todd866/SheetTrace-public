@@ -621,6 +621,36 @@
         "https://doi.org/10.2139/ssrn.3771318",
         "https://doi.org/10.1210/clinem/dgab405"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three follow-ups of one trial account for 39.5% of the mortality weight. The deficiency or insufficiency subgroup interval spans 1 when any one visit is retained alone. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/nu16101402",
+        "https://doi.org/10.3390/nu16223794"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-043.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The day-60 review row counts 69 deaths. The trial reports 83 survivors among 125 observed. The 27 unaccounted outcomes can change the direction of the trial risk difference. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-043.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/nu16101402",
+        "https://doi.org/10.3390/nu15051234"
+      ]
     }
   ]
 }

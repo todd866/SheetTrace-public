@@ -545,3 +545,36 @@ theorem ratioChange (a n b m : Nat) :
     (a*(m+b))*(n*b*m) = (a*m)*(n*b)*(m+b) := by grind
 
 end SheetTrace.Barcelona
+
+namespace SheetTrace.Projection
+
+-- A binary verdict always has a one-bit representation (itself).
+-- When does a specified observation retain enough to recover that verdict?
+theorem recoverable {X Y : Type} (observe : X → Y) (reject : X → Prop) :
+    (∃ rule : Y → Prop, ∀ x, rule (observe x) ↔ reject x) ↔
+    (∀ x y, observe x = observe y → (reject x ↔ reject y)) := by
+  constructor
+  · rintro ⟨rule, h⟩ x y eq
+    rw [← h x, ← h y, eq]
+  · intro h
+    refine ⟨fun z => ∃ x, observe x = z ∧ reject x, ?_⟩
+    intro y
+    constructor
+    · rintro ⟨x, eq, hx⟩
+      exact (h x y eq).mp hx
+    · exact fun hy => ⟨y, rfl, hy⟩
+
+-- ST-043. Additional deaths among people without reported outcomes.
+abbrev Completion := Fin 15 × Fin 14
+
+def lowerRisk (c : Completion) : Prop :=
+  (16 + c.1.val) * 77 < (26 + c.2.val) * 75
+
+theorem unresolved :
+    ¬ ∃ rule : Unit → Prop, ∀ c : Completion, rule () ↔ lowerRisk c := by
+  rintro ⟨rule, h⟩
+  have yes : lowerRisk (0, 13) := by unfold lowerRisk; decide
+  have no : ¬ lowerRisk (14, 0) := by unfold lowerRisk; decide
+  exact no ((h (14, 0)).mp ((h (0, 13)).mpr yes))
+
+end SheetTrace.Projection

@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[One trial, two possible answers](findings/ST-043.md). The published day-60 counts allow a mortality difference from **−29.3 to +6.2 percentage points**. Across the same possibilities the [pooled estimate](findings/ST-042.md) stays on one side of the null.
+
 [One Barcelona cohort](findings/ST-041.md) enters a review twice, once as a randomised trial and once as an observational study. Removing the preprint widens the randomised subgroup’s ICU risk ratio interval from **0.14–0.89 to 0.09–1.58**.
 
 In [four ICU comparisons](findings/ST-040.md), the control totals grow by exactly the number of admissions. The review counts 206 controls where the original studies report 177.

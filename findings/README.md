@@ -45,6 +45,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-039](ST-039.md) | Three group means exceed stated questionnaire limits | Which scoring and analysis rules were used? |
 | [ST-040](ST-040.md) | Four control groups grow by exactly their ICU event counts | What changes with the source denominators? |
 | [ST-041](ST-041.md) | A cohort appears as both a trial and an observational study | How much precision comes from the preprint? |
+| [ST-042](ST-042.md) | Three follow-ups of one trial carry 39.5% of mortality weight. | How were repeated outcomes modelled? |
+| [ST-043](ST-043.md) | 69 deaths in the review versus 42 implied by available outcomes. | How were unavailable outcomes classified? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

@@ -301,6 +301,20 @@ ITEMS = [
         "Figures 3a and 4, references 25 and 33",
         "Two reports from the same Barcelona cohort appear in different design groups. Removing the preprint widens the ICU interval in the randomised subgroup.",
     ),
+    (
+        "ST-042",
+        "repeated_followup",
+        "10.3390/nu16101402 10.3390/nu16223794",
+        "Figures 3A and 5A in the first review and Figure 3 in the second",
+        "Three follow-ups of one trial account for 39.5% of the mortality weight. The deficiency or insufficiency subgroup interval spans 1 when any one visit is retained alone.",
+    ),
+    (
+        "ST-043",
+        "survival_counts",
+        "10.3390/nu16101402 10.3390/nu15051234",
+        "Figure 5A and trial Table 2",
+        "The day-60 review row counts 69 deaths. The trial reports 83 survivors among 125 observed. The 27 unaccounted outcomes can change the direction of the trial risk difference.",
+    ),
 ]
 
 
