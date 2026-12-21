@@ -1071,6 +1071,20 @@ ITEMS = [
         "Tables 1 and 3, biomarker performance",
         "Four rows disagree on the direction of prediction under a common binary table. Reversing test labels reproduces the ferritin and D-dimer predictive values.",
     ),
+    (
+        "ST-152",
+        "threshold_side",
+        "10.1186/s12879-025-11726-4",
+        "Tables 1 and 2, lymphocyte count and two ratios",
+        "The lymphocyte predictive values match the opposite side of the cutoff. Both ratio rows match the direction shown.",
+    ),
+    (
+        "ST-153",
+        "score_transfer",
+        "10.1186/s12877-023-03864-8 10.1111/jgs.16956",
+        "Table 4 and reference 14, original Table 2",
+        "Two of sixteen performance percentages differ. NEWS negative predictive value changes from 89.2% to 49.2% and ISARIC-4C specificity from 55.9% to 5.9%.",
+    ),
 ]
 
 
@@ -1097,7 +1111,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149","ST-150","ST-151") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149","ST-150","ST-151","ST-152","ST-153") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

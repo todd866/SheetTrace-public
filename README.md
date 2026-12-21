@@ -2,6 +2,10 @@
 
 **What clinical decision can the evidence support?**
 
+[Two mortality figures changed between papers](findings/ST-153.md) A later table gives a negative predictive value of 49.2% for NEWS. The cited study reports 89.2%.
+
+[Mortality on opposite sides of a lymphocyte cutoff](findings/ST-152.md) Reversing the test labels reproduces both predictive values in one row. Two other rows agree with the stated direction.
+
 [Which side of the threshold counted as positive?](findings/ST-151.md) Four biomarker rows disagree about the direction of prediction. Reversing the test labels reproduces two of them.
 
 [Which population does 36.7% describe?](findings/ST-150.md) A 10% event rate reproduces a whole table of predictive values. The observed rate was 7.2%.

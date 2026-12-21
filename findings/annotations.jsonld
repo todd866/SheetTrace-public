@@ -2203,6 +2203,35 @@
       "target": [
         "https://doi.org/10.52225/narra.v5i2.1936"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-152.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The lymphocyte predictive values match the opposite side of the cutoff. Both ratio rows match the direction shown. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-152.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12879-025-11726-4"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-153.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two of sixteen performance percentages differ. NEWS negative predictive value changes from 89.2% to 49.2% and ISARIC-4C specificity from 55.9% to 5.9%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-153.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12877-023-03864-8",
+        "https://doi.org/10.1111/jgs.16956"
+      ]
     }
   ]
 }

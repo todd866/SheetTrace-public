@@ -2201,5 +2201,34 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-152",
+    "title": "Mortality on opposite sides of a lymphocyte cutoff",
+    "dois": [
+      "10.1186/s12879-025-11726-4"
+    ],
+    "location": "Tables 1 and 2, lymphocyte count and two ratios",
+    "summary": "The lymphocyte predictive values match the opposite side of the cutoff. Both ratio rows match the direction shown.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-152.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/threshold_side.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-153",
+    "title": "Two mortality figures changed between papers",
+    "dois": [
+      "10.1186/s12877-023-03864-8",
+      "10.1111/jgs.16956"
+    ],
+    "location": "Table 4 and reference 14, original Table 2",
+    "summary": "Two of sixteen performance percentages differ. NEWS negative predictive value changes from 89.2% to 49.2% and ISARIC-4C specificity from 55.9% to 5.9%.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-153.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/score_transfer.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

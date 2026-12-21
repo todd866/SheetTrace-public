@@ -155,6 +155,8 @@ These records describe published numbers and figures. They leave the cause open.
 | [ST-149](ST-149.md) | Five events in a prediction study | How many people scored above the high-risk cutoff? |
 | [ST-150](ST-150.md) | Admission scores and severe disease | Which population does 36.7% describe? |
 | [ST-151](ST-151.md) | Mortality prediction with six biomarkers | Which side of the threshold counted as positive? |
+| [ST-152](ST-152.md) | Lymphocytes and mortality | Which patients counted as positive? |
+| [ST-153](ST-153.md) | Risk scores in a later comparison | Which figures changed between tables? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
