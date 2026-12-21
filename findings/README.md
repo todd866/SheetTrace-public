@@ -39,6 +39,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-033](ST-033.md) | Ten reported test runs and incompatible error bounds under binary scoring | How were classes and runs averaged? |
 | [ST-034](ST-034.md) | Two cabins, 408 patients and one treatment lottery | What can the randomisation establish? |
 | [ST-035](ST-035.md) | A capsule trial appears under a granule trial’s name | Which formulation does each row describe? |
+| [ST-036](ST-036.md) | Ten mortality comparisons become eleven in the subgroup tables | Can the rounded results identify the extra row? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

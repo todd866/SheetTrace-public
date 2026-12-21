@@ -259,6 +259,13 @@ ITEMS = [
         "Review Table 1 and Figure 3, primary report Table 2",
         "Two panels assign a capsule trial’s counts to a granule trial. Relabelling leaves the pooled estimates unchanged.",
     ),
+    (
+        "ST-036",
+        "mortality_rows",
+        "10.1371/journal.pone.0318892 10.4014/jmb.2009.09029 10.1016/j.phymed.2021.153612",
+        "Figure 2c and Tables S4, S7 and S8",
+        "Two treatment arms share 15 controls counted twice. Ten plotted mortality comparisons become eleven in the subgroup tables. Rounded estimates cannot identify the extra input.",
+    ),
 ]
 
 

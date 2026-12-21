@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A [COVID mortality review](findings/ST-036.md) plots **ten comparisons**. Its subgroup tables add up to **eleven**. Repeating one trial reproduces two published subgroup intervals. So does a different, hypothetical study. We show exactly what the printed numbers can settle.
+
 [One trial enrolled 408 people](findings/ST-034.md). A single lottery decided which of two hospital cabins got the treatment. Three reviews gave the trial **13% to 27% of the weight**. Removing it moved all three estimates toward no effect.
 
 In [another review](findings/ST-035.md), two labels put the evidence for capsules under the name of a trial of granules. The pooled result survives the swap. A search for evidence about capsules gives a different answer.

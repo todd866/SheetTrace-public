@@ -531,6 +531,22 @@
         "https://doi.org/10.1016/j.imr.2020.100644",
         "https://doi.org/10.1016/j.phymed.2020.153242"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-036.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two treatment arms share 15 controls counted twice. Ten plotted mortality comparisons become eleven in the subgroup tables. Rounded estimates cannot identify the extra input. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-036.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0318892",
+        "https://doi.org/10.4014/jmb.2009.09029",
+        "https://doi.org/10.1016/j.phymed.2021.153612"
+      ]
     }
   ]
 }
