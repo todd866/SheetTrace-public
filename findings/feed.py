@@ -1050,6 +1050,13 @@ ITEMS = [
         "Methods, Table 1 and appendix Figures S4, S6 and S7",
         "One denominator counts 185 specimens from 125 participant labels. Two reports share 64 exact antibody profiles and contribute separate rows in three pooled estimates.",
     ),
+    (
+        "ST-149",
+        "five_events",
+        "10.1007/s40121-021-00460-4",
+        "Abstract, statistical methods and Tables 4–6",
+        "The 50% positive predictive value above 20 in validation represents one progression among two people. Four of five progressions occurred at scores of 20 or below.",
+    ),
 ]
 
 
@@ -1076,7 +1083,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

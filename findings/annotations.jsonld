@@ -2161,6 +2161,20 @@
         "https://doi.org/10.1038/s41467-021-22034-1",
         "https://doi.org/10.3389/fimmu.2021.708523"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-149.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The 50% positive predictive value above 20 in validation represents one progression among two people. Four of five progressions occurred at scores of 20 or below. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-149.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1007/s40121-021-00460-4"
+      ]
     }
   ]
 }

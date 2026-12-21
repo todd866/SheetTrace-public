@@ -2159,5 +2159,19 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-149",
+    "title": "One progression among two people above the cutoff",
+    "dois": [
+      "10.1007/s40121-021-00460-4"
+    ],
+    "location": "Abstract, statistical methods and Tables 4–6",
+    "summary": "The 50% positive predictive value above 20 in validation represents one progression among two people. Four of five progressions occurred at scores of 20 or below.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-149.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/five_events.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[One progression among two people above the cutoff](findings/ST-149.md) A COVID-19 score achieved a validation AUC of 0.97. Just two people scored above 20.
+
 [How many people are in the denominator?](findings/ST-148.md) A COVID-19 antibody review counts 185 samples from 125 participant labels. We traced the repeated measurements into three pooled estimates.
 
 [How many independent cohorts are behind ten papers?](findings/ST-147.md) Two COVID-19 studies share 41 exact laboratory profiles. A later paper cites both together. The studies used different comparators.
