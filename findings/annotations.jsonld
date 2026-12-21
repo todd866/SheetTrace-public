@@ -418,6 +418,23 @@
       "target": [
         "https://doi.org/10.1186/s12871-026-03963-0"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Four reviews weight a Mexican component trial separately from its international parent. One also weights a journal summary alongside the original. All eight intervals retain their relation to 1. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s40001-022-00953-z",
+        "https://doi.org/10.3389/fmed.2023.1120837",
+        "https://doi.org/10.1186/s12879-023-08393-8",
+        "https://doi.org/10.1186/s12871-026-03963-0"
+      ]
     }
   ]
 }

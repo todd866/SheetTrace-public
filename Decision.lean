@@ -376,3 +376,26 @@ theorem matchedGroups (x y : Nat) :
   omega
 
 end SheetTrace.Ventilation
+
+namespace SheetTrace.TrialReports
+
+-- A nested report adds no members to its parent population.
+theorem removeNested {Person : Type} (parent nested other : Person → Prop)
+    (included : ∀ p, nested p → parent p) (p : Person) :
+    (parent p ∨ nested p ∨ other p) ↔ (parent p ∨ other p) := by
+  constructor
+  · rintro (h | h | h)
+    · exact Or.inl h
+    · exact Or.inl (included p h)
+    · exact Or.inr h
+  · rintro (h | h)
+    · exact Or.inl h
+    · exact Or.inr (Or.inr h)
+
+-- If the removed rows represent no new people, these nominal row sums
+-- bound the number of distinct participants. Further overlap is possible.
+theorem pengBounds (intubation mortality : Nat)
+    (hi : intubation + 430 + 400 ≤ 3263) (hm : mortality + 430 + 400 ≤ 3223) :
+    intubation ≤ 2433 ∧ mortality ≤ 2393 := by omega
+
+end SheetTrace.TrialReports

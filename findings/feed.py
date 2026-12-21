@@ -210,6 +210,13 @@ ITEMS = [
         "Figures 10 and 3, statistical methods and source Table 4",
         "A row with 57.8% of ventilation weight uses percentages as event counts. Its omission moves the fixed odds ratio from 0.42 to 0.91. The Methods specify random effects.",
     ),
+    (
+        "ST-029",
+        "prone_overlap",
+        "10.1186/s40001-022-00953-z 10.3389/fmed.2023.1120837 10.1186/s12879-023-08393-8 10.1186/s12871-026-03963-0",
+        "Lee Figures 2 and 5, Peng Figures 4 and 5, Cao Figures 3 and 4, Alsarayreh Figures 3 and 5",
+        "Four reviews weight a Mexican component trial separately from its international parent. One also weights a journal summary alongside the original. All eight intervals retain their relation to 1.",
+    ),
 ]
 
 
