@@ -143,6 +143,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-137](ST-137.md) | Milan heart attack admissions | The reported 38 deaths become 81 across periods. |
 | [ST-138](ST-138.md) | RECOVER-SUS baseline symptoms | A repeated pair of counts reverses the ordering relative to the unique Pearson-compatible split. |
 | [ST-139](ST-139.md) | Cardiac and kidney injury | Two complications share the same subgroup counts. Neither p-value follows from the printed split. |
+| [ST-140](ST-140.md) | Chronic kidney disease and COVID-19 mortality | The pooled arithmetic reproduces, but two influential rows match laboratory categories. |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

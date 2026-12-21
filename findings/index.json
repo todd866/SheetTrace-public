@@ -2026,5 +2026,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-140",
+    "title": "What did the kidney disease meta-analysis measure?",
+    "dois": [
+      "10.7759/cureus.14279"
+    ],
+    "location": "Figure 5 and the Mei and Zhou source tables",
+    "summary": "Two rows carrying 78.5% of the mortality analysis match admission laboratory counts. Zhou separately reports different chronic kidney disease counts. Excluding both widens the interval from 3.27–9.54 to 1.58–15.99.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-140.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/proxy_weight.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

@@ -987,6 +987,13 @@ ITEMS = [
         "Table 5, acute kidney injury and cardiogenic shock",
         "The two kidney injury counts add to 21 against 153. The smaller group cannot absorb the 132 missing cases.",
     ),
+    (
+        "ST-140",
+        "proxy_weight",
+        "10.7759/cureus.14279",
+        "Figure 5 and the Mei and Zhou source tables",
+        "Two rows carrying 78.5% of the mortality analysis match admission laboratory counts. Zhou separately reports different chronic kidney disease counts. Excluding both widens the interval from 3.27–9.54 to 1.58–15.99.",
+    ),
 ]
 
 
