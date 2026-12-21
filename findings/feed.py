@@ -455,6 +455,27 @@ ITEMS = [
         "S1 data and Tables 2 and 5",
         "A 37-row block repeats across 87 fields. Cardiovascular counts agree with Table 2 and conflict with Table 5.",
     ),
+    (
+        "ST-064",
+        "paired_surveys",
+        "10.1371/journal.pone.0286289",
+        "S1 File (attachment 5) and Tables 1 and 3",
+        "A block of 34 repeats. All 216 profiles after omitting three fields have even frequencies. Halving retains the group difference.",
+    ),
+    (
+        "ST-065",
+        "paired_surveys",
+        "10.1371/journal.pone.0264916",
+        "S1 file, Table 2 and 2025 correction",
+        "177 of 179 aligned pairs match across all 43 fields. Pair averaging changes precision.",
+    ),
+    (
+        "ST-066",
+        "paired_surveys",
+        "10.1371/journal.pone.0282627",
+        "S1 file and Tables 1, 2 and 4",
+        "Vaccination counts agree. Baselines and a test statistic conflict. Only four rows have opposite-arm support on eight exact fields.",
+    ),
 ]
 
 

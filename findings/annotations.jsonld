@@ -947,6 +947,48 @@
       "target": [
         "https://doi.org/10.1371/journal.pone.0275131"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-064.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A block of 34 repeats. All 216 profiles after omitting three fields have even frequencies. Halving retains the group difference. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-064.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0286289"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-065.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "177 of 179 aligned pairs match across all 43 fields. Pair averaging changes precision. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-065.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0264916"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-066.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Vaccination counts agree. Baselines and a test statistic conflict. Only four rows have opposite-arm support on eight exact fields. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-066.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0282627"
+      ]
     }
   ]
 }

@@ -814,3 +814,22 @@ theorem twoCountryFloor (a b m q : Rat) (gap : 40 ≤ b-a)
       grind
   grind
 end SheetTrace.Heterogeneity
+
+namespace SheetTrace.Support
+-- Missing rates can range from zero to one. On the unnormalised
+-- percentage-point scale each unsupported row adds one unit of width.
+theorem width (a b shared n : Rat) (identity : b - a = n - shared)
+    (size : n = 425) (support : shared = 4) : b - a = 421 := by grind
+
+-- ST-066. Eight-field partition, four shared rows. Observed numerator
+-- after setting missing program rates to zero and missing control rates
+-- to one is -43. Every intermediate total is reachable for fractional rates.
+theorem compatible (d : Rat) :
+    (∃ x : Rat, 0 ≤ x ∧ x ≤ 421 ∧ 425*d = -43+x) ↔
+    -43 ≤ 425*d ∧ 425*d ≤ 378 := by
+  constructor
+  · rintro ⟨x,h1,h2,h3⟩
+    grind
+  · intro h
+    exact ⟨425*d+43, by grind, by grind, by grind⟩
+end SheetTrace.Support

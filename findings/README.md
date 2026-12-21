@@ -67,6 +67,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-061](ST-061.md) | Eight unusually wide intervals | Which variances entered the meta-analysis? |
 | [ST-062](ST-062.md) | Caregivers and clinicians | Which file supports the clinician results? |
 | [ST-063](ST-063.md) | COVID-19 ICU mortality and cardiovascular disease | How many independent admissions support the estimate? |
+| [ST-064](ST-064.md) | COVID-19 vaccine hesitancy in Jordan | Does the group difference depend on the frequency convention? |
+| [ST-065](ST-065.md) | Hospital anxiety survey | Why do the halves agree on 7157 of 7160 item comparisons? |
+| [ST-066](ST-066.md) | Jordanian tele-education program | Which observations support a comparison between groups? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
