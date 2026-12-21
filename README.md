@@ -8,6 +8,10 @@ When did the repeats enter the analysis? Recomputing the ranks and regression re
 
 [Read the analysis](findings/ST-001.md) · [Inspect the calculation](findings/checks/cpr.py) · [Open the original workbook](https://doi.org/10.1371/journal.pone.0251277.s001)
 
+## Can a result answer the clinical question?
+
+A COVID-19 guideline used a D-dimer threshold that cut through the middle of a published trial group. Two different allocations of the same outcomes give opposite results for the patients between those thresholds. [Explore what the trial totals can establish](DECISIONS.md) · [Inspect the Lean proof](Decision.lean)
+
 ## When two studies report the same controls
 
 Two COVID studies in Shanghai describe different allocation procedures and placebo doses. Both report 368 people in the control group. Here are the cumulative counts of participants whose PCR test had turned negative.
