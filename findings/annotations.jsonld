@@ -577,6 +577,20 @@
       "target": [
         "https://doi.org/10.3389/fnut.2024.1441847"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-039.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three coping means exceed stated limits. The reported total SD exceeds the sum of the component SDs. Three of 40 t statistics conflict with ordinary two-group calculations. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-039.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s40359-022-00920-7"
+      ]
     }
   ]
 }

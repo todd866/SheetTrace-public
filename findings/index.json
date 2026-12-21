@@ -574,5 +574,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-039",
+    "title": "Three averages exceed the questionnaire maximum",
+    "dois": [
+      "10.1186/s40359-022-00920-7"
+    ],
+    "location": "Methods, outcome measurements and Table 3",
+    "summary": "Three coping means exceed stated limits. The reported total SD exceeds the sum of the component SDs. Three of 40 t statistics conflict with ordinary two-group calculations.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-039.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/ward_scores.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

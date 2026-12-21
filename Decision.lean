@@ -489,3 +489,44 @@ theorem hospitalStay (leftOnly rightOnly shared neither : Nat)
   omega
 
 end SheetTrace.Overlap
+
+namespace SheetTrace.Scale
+
+-- For centered observations, adding the squared difference gives twice
+-- the sum of the component squares. Division by a shared positive
+-- variance denominator preserves the inequality.
+theorem observation (x y : Rat) :
+    (x+y)*(x+y) + (x-y)*(x-y) = 2*(x*x+y*y) := by grind
+
+-- In thousandths of a score unit, outward bounds for the component
+-- SDs are 5195 and 7605, while the total SD is at least 13095.
+theorem impossible (x y s : Rat)
+    (hx : 0 ≤ x ∧ x ≤ 5195) (hy : 0 ≤ y ∧ y ≤ 7605)
+    (hs : 13095 ≤ s) (necessary : s*s ≤ 2*(x*x+y*y)) : False := by
+  have a : 0 ≤ (5195-x)*(5195+x) := by apply Rat.mul_nonneg <;> grind
+  have b : 0 ≤ (7605-y)*(7605+y) := by apply Rat.mul_nonneg <;> grind
+  have c : 0 ≤ (s-13095)*(s+13095) := by apply Rat.mul_nonneg <;> grind
+  grind
+
+end SheetTrace.Scale
+
+namespace SheetTrace.Scale
+
+def ss (rows : List (Rat × Rat)) (f : Rat → Rat → Rat) :=
+  (rows.map fun r => f r.1 r.2 * f r.1 r.2).sum
+
+theorem sumSquares (rows : List (Rat × Rat)) :
+    ss rows (fun x y => x+y) ≤
+      2*(ss rows (fun x _ => x) + ss rows (fun _ y => y)) := by
+  induction rows with
+  | nil => simp [ss] <;> grind
+  | cons r rs ih =>
+    have eq := observation r.1 r.2
+    have nn : 0 ≤ (r.1-r.2)*(r.1-r.2) := by
+      by_cases h : r.2 ≤ r.1
+      · apply Rat.mul_nonneg <;> grind
+      · have : 0 ≤ (r.2-r.1)*(r.2-r.1) := by apply Rat.mul_nonneg <;> grind
+        grind
+    simp only [ss,List.map_cons,List.sum_cons] at *
+    grind
+end SheetTrace.Scale

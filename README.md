@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A [study of front-line staff](findings/ST-039.md) reports a mean of **36.37 on a scale capped at 36**. The standard deviation of a separate score exceeds what its two components can produce.
+
 A [vitamin D review](findings/ST-038.md) reports **83 ICU admissions** among 586 controls in its lower-dose comparison. The review’s main ICU figure counts 124. The 83 are an exact match for the deaths, study by study, across all six rows.
 
 [Which dose of vitamin D works better?](findings/ST-037.md) A COVID review favours lower doses. Three observational cohorts supply **87.8% of the weight** in that estimate. Among randomised trials alone, the evidence is compatible with either dose category doing better.

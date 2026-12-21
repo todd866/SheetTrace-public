@@ -280,6 +280,13 @@ ITEMS = [
         "Figures 5, 7 and 9, ICU admission by dose",
         "All six lower-dose ICU rows match the review’s mortality cells. Using its ICU counts and restoring a seventh row changes the dose comparison from Q = 13.04 to 5.01.",
     ),
+    (
+        "ST-039",
+        "ward_scores",
+        "10.1186/s40359-022-00920-7",
+        "Methods, outcome measurements and Table 3",
+        "Three coping means exceed stated limits. The reported total SD exceeds the sum of the component SDs. Three of 40 t statistics conflict with ordinary two-group calculations.",
+    ),
 ]
 
 
