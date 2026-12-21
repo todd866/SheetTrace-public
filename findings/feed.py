@@ -658,6 +658,27 @@ ITEMS = [
         "Abstract, Results, reference 22 and Figure 5",
         "The sole COVID-19 vaccine comparison cites a 2018–19 influenza trial. The influenza subtotal also counts a shared control group twice.",
     ),
+    (
+        "ST-093",
+        "partitions",
+        "10.1371/journal.pone.0260287",
+        "Abstract, Results, Tables 1, 3 and 4",
+        "Seven age bands require a standard deviation of at least 8.54 years. The text gives 34 ± 3.9. Sex counts also vary by grouping.",
+    ),
+    (
+        "ST-094",
+        "partitions",
+        "10.3390/nu14235029",
+        "Tables 2 and 4",
+        "Zinc recoveries exceed the user total from sex rows. Two minimum-edit reconciliations of vitamin D counts give opposite crude mortality contrasts.",
+    ),
+    (
+        "ST-095",
+        "coinfection",
+        "10.1093/ofid/ofaf039",
+        "Results and Tables 1–4",
+        "All participants are described as COVID-19 positive, yet two models compare positive and negative status. The reported coinfection age counts also sum to 796 for 763 people.",
+    ),
 ]
 
 

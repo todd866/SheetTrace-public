@@ -69,3 +69,20 @@ All ten raw positives in the 48 pairs were discordant. A two-sided exact sign te
 We checked the ten positive focal papers and 49 flagged predecessors in the 48 bundles. A PDF text search found 107 of 108 triples consecutively and one nearby. These checks verify numerals, leaving the scale and column interpretation open. In a post hoc sensitivity check we ignored papers where every flagged interval contained the natural logarithm of its displayed point estimate. Dropping pairs that consequently lost all flagged predecessors, without rematching, left 5 versus 1 positives in 41 pairs. Containment alone cannot establish that the authors used that scale. [Two mortality tables](../findings/ST-046.md) illustrate a discrepancy that survives the check.
 
 This is an exploratory reuse check within an existing corpus. None of these counts estimates misconduct or the effect of publication pressure.
+
+## What happened when we expanded the award graph?
+
+In the earlier screen, four flagged pairs fell into just two connected groups. We fixed the exclusions and analysis before rerunning the comparison on 25,936 eligible papers from the stricter table screen. We connected papers sharing an award string, ignoring case and spaces, retaining codes of 7–40 characters with at least five digits and groups of 2–100 papers. We then removed both entire connected groups behind the original four pairs. The expanding sample overlaps the original one.
+
+Of 466 remaining connected groups, **three** contained a directly linked pair of flagged papers. The mean under 9,999 conditional shuffles was **2.66**. We saw no compelling excess under this test.
+
+| Graph and matching rule | Papers | Edges | Groups | Groups with a flagged pair | Shuffle mean | Upper tail |
+|---|---:|---:|---:|---:|---:|---:|
+| Primary | 1,449 | 2,079 | 466 | 3 | 2.66 | .5095 |
+| Restore both previous groups | 1,463 | 2,130 | 468 | 5 | 4.03 | .3557 |
+| Omit degree matching | 1,449 | 2,079 | 466 | 3 | 3.70 | .7547 |
+| Also require matching funder text | 786 | 833 | 283 | 1 | 1.35 | .8302 |
+
+The [permutation code](award_components.py) keeps the graph fixed and shuffles binary flags within year, study class, number of extracted ratios and number of neighbours. Both counts use bands 1, 2–3, 4–7 and so on. Only 708 primary labels belonged to strata containing both outcomes. The tail includes ties and adds one to numerator and denominator. The funder check strips Crossref funder identifiers, punctuation and spaces. Spelling differences can remove real links.
+
+Reviewing the three pairs explains why a flag needs context. In one pair, intervals beside odds ratios fit the regression coefficients on the log scale. Another pair contained outlying numbers in separate UK survey tables. The third pair led to independent checks of [age bands](../findings/ST-093.md) and [supplement counts](../findings/ST-094.md). We retained the original screen labels for all comparisons. Shared awards may pay for infrastructure. These data cannot establish who competed for funding, whether reporting errors spread or whether anyone acted deliberately.

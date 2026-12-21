@@ -12,6 +12,7 @@ lean Imputation.lean
 lean Cox.lean
 lean Followup.lean
 lean Recognition.lean
+lean OutcomeMargins.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

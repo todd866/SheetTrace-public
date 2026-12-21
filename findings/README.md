@@ -96,6 +96,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-090](ST-090.md) | One hip-fracture cohort in two rows | Which patients contribute to each mortality estimate? |
 | [ST-091](ST-091.md) | Acute kidney injury in COVID-19 | What happens when only documented recognition counts? |
 | [ST-092](ST-092.md) | Vaccine reminders | Which vaccine did the trial measure? |
+| [ST-093](ST-093.md) | COVID-19 preventive measures | Can the age bands support the reported spread? |
+| [ST-094](ST-094.md) | Supplement use in COVID-19 | Can the direction of a mortality comparison be recovered? |
+| [ST-095](ST-095.md) | Dengue and COVID-19 | Who supplied the negative comparison group? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

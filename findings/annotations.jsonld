@@ -1369,6 +1369,48 @@
       "target": [
         "https://doi.org/10.1177/20552076261416313"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-093.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Seven age bands require a standard deviation of at least 8.54 years. The text gives 34 ± 3.9. Sex counts also vary by grouping. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-093.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0260287"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-094.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Zinc recoveries exceed the user total from sex rows. Two minimum-edit reconciliations of vitamin D counts give opposite crude mortality contrasts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-094.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/nu14235029"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-095.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All participants are described as COVID-19 positive, yet two models compare positive and negative status. The reported coinfection age counts also sum to 796 for 763 people. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-095.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1093/ofid/ofaf039"
+      ]
     }
   ]
 }
