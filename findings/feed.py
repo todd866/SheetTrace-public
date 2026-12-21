@@ -805,6 +805,13 @@ ITEMS = [
         "Table 1, acute myocardial infarction",
         "Subgroup counts total 640, consistent with the overall percentage. The printed total is 340.",
     ),
+    (
+        "ST-114",
+        "conditioning",
+        "10.14740/jocmr4218",
+        "Tables 1–3, study 7 and source Table 3",
+        "The review reports ICU admission by condition under headings for condition prevalence by severity. Transposition preserves the odds ratio and Peto inputs.",
+    ),
 ]
 
 

@@ -117,6 +117,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-111](ST-111.md) | Vaccination coverage | Was coverage 85% or 59%? |
 | [ST-112](ST-112.md) | Thoracic cancer registry | Which prevalence should be extracted? |
 | [ST-113](ST-113.md) | Myocarditis cohort | Which count agrees with the reported 15.7%? |
+| [ST-114](ST-114.md) | COVID-19 meta-analysis | Which question does the denominator answer? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[An odds ratio cannot tell you which question was asked.](findings/ST-114.md) In one cohort **14.1%** of people with hypertension went to intensive care. **38.4%** of intensive care patients had hypertension. A review puts the first figure under a prevalence heading. Both orientations give the same odds ratio.
+
 [Which group had more mild-pain visits?](findings/ST-110.md) The article reports **22.93% versus 28.00%**. Its fractions give **29.75% versus 28.00%**. The surrounding counts rule out a simple denominator fix.
 
 [Fourteen rows in two COVID-19 studies](findings/ST-100.md) match down to the p-values. The group sizes changed. The later table reports fatigue in **72 of 71 cases**.

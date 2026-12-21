@@ -1663,6 +1663,20 @@
       "target": [
         "https://doi.org/10.1093/ehjopen/oeaf130"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The review reports ICU admission by condition under headings for condition prevalence by severity. Transposition preserves the odds ratio and Peto inputs. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.14740/jocmr4218"
+      ]
     }
   ]
 }
