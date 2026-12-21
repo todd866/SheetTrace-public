@@ -34,6 +34,8 @@ lean Comorbidity.lean
 lean TimeOrigin.lean
 lean ResponseUnits.lean
 lean FiveEvents.lean
+lean NewsRate.lean
+lean PredictiveDirection.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

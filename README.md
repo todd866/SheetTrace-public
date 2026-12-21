@@ -2,6 +2,10 @@
 
 **What clinical decision can the evidence support?**
 
+[Which side of the threshold counted as positive?](findings/ST-151.md) Four biomarker rows disagree about the direction of prediction. Reversing the test labels reproduces two of them.
+
+[Which population does 36.7% describe?](findings/ST-150.md) A 10% event rate reproduces a whole table of predictive values. The observed rate was 7.2%.
+
 [One progression among two people above the cutoff](findings/ST-149.md) A COVID-19 score achieved a validation AUC of 0.97. Just two people scored above 20.
 
 [How many people are in the denominator?](findings/ST-148.md) A COVID-19 antibody review counts 185 samples from 125 participant labels. We traced the repeated measurements into three pooled estimates.

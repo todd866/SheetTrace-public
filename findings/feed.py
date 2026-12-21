@@ -1057,6 +1057,20 @@ ITEMS = [
         "Abstract, statistical methods and Tables 4–6",
         "The 50% positive predictive value above 20 in validation represents one progression among two people. Four of five progressions occurred at scores of 20 or below.",
     ),
+    (
+        "ST-150",
+        "news_rate",
+        "10.1002/ams2.851",
+        "Tables 1 and 4, sensitivity and specificity intervals",
+        "A 10% severe disease rate reproduces 13 predictive values and 12 intervals. The study observed 18 severe cases among 249 admissions.",
+    ),
+    (
+        "ST-151",
+        "marker_direction",
+        "10.52225/narra.v5i2.1936",
+        "Tables 1 and 3, biomarker performance",
+        "Four rows disagree on the direction of prediction under a common binary table. Reversing test labels reproduces the ferritin and D-dimer predictive values.",
+    ),
 ]
 
 
@@ -1083,7 +1097,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147","ST-148","ST-149","ST-150","ST-151") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

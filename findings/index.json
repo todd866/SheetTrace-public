@@ -2173,5 +2173,33 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-150",
+    "title": "Which population does 36.7% describe?",
+    "dois": [
+      "10.1002/ams2.851"
+    ],
+    "location": "Tables 1 and 4, sensitivity and specificity intervals",
+    "summary": "A 10% severe disease rate reproduces 13 predictive values and 12 intervals. The study observed 18 severe cases among 249 admissions.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-150.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/news_rate.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-151",
+    "title": "Which side of the threshold counted as positive?",
+    "dois": [
+      "10.52225/narra.v5i2.1936"
+    ],
+    "location": "Tables 1 and 3, biomarker performance",
+    "summary": "Four rows disagree on the direction of prediction under a common binary table. Reversing test labels reproduces the ferritin and D-dimer predictive values.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-151.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/marker_direction.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

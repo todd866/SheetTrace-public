@@ -153,6 +153,8 @@ These records describe published numbers and figures. They leave the cause open.
 | [ST-147](ST-147.md) | Overlap in two matched COVID-19 samples | Which reports provide independent evidence? |
 | [ST-148](ST-148.md) | Repeated specimens in three antibody estimates | Are we counting people, samples or tests? |
 | [ST-149](ST-149.md) | Five events in a prediction study | How many people scored above the high-risk cutoff? |
+| [ST-150](ST-150.md) | Admission scores and severe disease | Which population does 36.7% describe? |
+| [ST-151](ST-151.md) | Mortality prediction with six biomarkers | Which side of the threshold counted as positive? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

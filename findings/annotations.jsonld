@@ -2175,6 +2175,34 @@
       "target": [
         "https://doi.org/10.1007/s40121-021-00460-4"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-150.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "A 10% severe disease rate reproduces 13 predictive values and 12 intervals. The study observed 18 severe cases among 249 admissions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-150.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1002/ams2.851"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-151.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Four rows disagree on the direction of prediction under a common binary table. Reversing test labels reproduces the ferritin and D-dimer predictive values. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-151.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.52225/narra.v5i2.1936"
+      ]
     }
   ]
 }
