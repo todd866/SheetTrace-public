@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+The [same CT image](findings/ST-031.md) illustrates two patients with different severity scores. In a stroke study the same chart appears under two outcomes. In an ICU survey the graph for remote monitoring reappears under AI decision support. All three matches persist in the archived journal PDFs.
+
 In [three reviews](findings/ST-030.md), a study’s odds ratio falls below its confidence interval. The review repeats all three numbers. One describes lower risk despite an interval compatible with higher or lower odds.
 
 In [four reviews of awake prone positioning](findings/ST-029.md), 430 participants from Mexico count twice. One review also treats a journal summary as a separate trial. Removing both overlaps brings its intubation analysis from **3,263 to 2,433** nominal participants. The direction of the result holds.

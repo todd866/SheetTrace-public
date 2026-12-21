@@ -224,6 +224,13 @@ ITEMS = [
         "Three original Table 3 entries and the corresponding review Tables 1, 1 and 4",
         "Three reviews repeat an odds ratio and both confidence limits from the study cited in the same row. Each estimate falls below its lower limit.",
     ),
+    (
+        "ST-031",
+        "figure_pairs",
+        "10.7759/cureus.24190 10.1371/journal.pone.0282045 10.2196/19091",
+        "CT Figures 2 and 3, stroke Figures 1 and 2, ICU survey Figures 5 and 6",
+        "Three pairs of identical images have different captions in journal PDFs. One CT image illustrates both 6/25 and 11/25. The printed severity ranges also leave score 8 unassigned.",
+    ),
 ]
 
 

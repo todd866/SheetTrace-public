@@ -34,6 +34,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-028](ST-028.md) | A ventilation plot uses percentages as event counts | How much weight depends on the unit of measurement? |
 | [ST-029](ST-029.md) | Four reviews separately weight 430 participants already in the parent trial | How many independent participants support the estimate? |
 | [ST-030](ST-030.md) | Three reviews repeat estimates below their confidence intervals | Which numbers survived the review process unchanged? |
+| [ST-031](ST-031.md) | Three PDF image pairs repeat under different captions | Which clinical comparison does the image support? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

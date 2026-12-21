@@ -399,3 +399,15 @@ theorem pengBounds (intubation mortality : Nat)
     intubation ≤ 2433 ∧ mortality ≤ 2393 := by omega
 
 end SheetTrace.TrialReports
+
+namespace SheetTrace.CTScore
+-- Literal transcription of Table 3. No inference about patient scores.
+def assigned (n : Nat) : Prop := n < 8 ∨ (9 ≤ n ∧ n ≤ 15) ∨ 15 < n
+
+theorem missingScore (n : Nat) : ¬ assigned n ↔ n = 8 := by
+  unfold assigned
+  omega
+
+-- Five possible single-lobe scores, all away from boundary percentages.
+theorem attainable : 1 + 1 + 2 + 2 + 2 = 8 := by decide
+end SheetTrace.CTScore

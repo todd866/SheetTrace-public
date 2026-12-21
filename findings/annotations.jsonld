@@ -454,6 +454,22 @@
         "https://doi.org/10.3389/fpubh.2022.841906",
         "https://doi.org/10.1097/md.0000000000034405"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-031.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Three pairs of identical images have different captions in journal PDFs. One CT image illustrates both 6/25 and 11/25. The printed severity ranges also leave score 8 unassigned. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-031.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7759/cureus.24190",
+        "https://doi.org/10.1371/journal.pone.0282045",
+        "https://doi.org/10.2196/19091"
+      ]
     }
   ]
 }
