@@ -131,6 +131,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-125](ST-125.md) | Six counts above a threshold and only three possible totals | Do both blocks count the same units? |
 | [ST-126](ST-126.md) | A single percentage reproduces 43 exact counts | Were the counts measured individually or reconstructed from a summary? |
 | [ST-127](ST-127.md) | Correct totals conceal 100 incompatible rows | Can the original pairing be recovered? |
+| [ST-128](ST-128.md) | 17 conversions from only 13 baseline positives | Which comparison produced the reported p-value? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

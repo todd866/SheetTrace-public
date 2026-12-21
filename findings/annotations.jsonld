@@ -1860,6 +1860,20 @@
       "target": [
         "https://doi.org/10.3389/fgene.2021.741858"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-128.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Only 13 baseline positives are reported. The claimed 17 conversions and p = 0.0016 cannot be recovered from any complete-case paired table. ClinicalTrials.gov submission followed completion. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-128.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/froh.2026.1943222"
+      ]
     }
   ]
 }

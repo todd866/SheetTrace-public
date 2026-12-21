@@ -903,6 +903,13 @@ ITEMS = [
         "Data Sheet 1, first worksheet, rows 3–212 and total row 214",
         "All three totals reconcile, but 100 clean counts exceed raw counts. A permutation can restore nesting in many ways. Plant genetics comparator.",
     ),
+    (
+        "ST-128",
+        "paired_clock",
+        "10.3389/froh.2026.1943222",
+        "Abstract, Tables 1 and 2, Methods and ClinicalTrials.gov NCT07068282",
+        "Only 13 baseline positives are reported. The claimed 17 conversions and p = 0.0016 cannot be recovered from any complete-case paired table. ClinicalTrials.gov submission followed completion.",
+    ),
 ]
 
 

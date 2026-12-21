@@ -1858,5 +1858,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-128",
+    "title": "How could 17 people change from positive to negative if only 13 started positive?",
+    "dois": [
+      "10.3389/froh.2026.1943222"
+    ],
+    "location": "Abstract, Tables 1 and 2, Methods and ClinicalTrials.gov NCT07068282",
+    "summary": "Only 13 baseline positives are reported. The claimed 17 conversions and p = 0.0016 cannot be recovered from any complete-case paired table. ClinicalTrials.gov submission followed completion.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-128.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/paired_clock.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

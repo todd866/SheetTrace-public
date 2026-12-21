@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[How could 17 people change from positive to negative if only 13 started positive?](findings/ST-128.md) A COVID-19 trial reports 17 negatives at follow-up. None of the 17 possible paired tables produces the abstract’s p-value. The registry lists first submission 132 days after completion.
+
 [Three correct totals, 100 incompatible rows.](findings/ST-127.md) A plant genetics comparison shows how a table can pass every column total check and still leave more than 10¹³⁶ possible ways to pair the counts.
 
 [One percentage reproduces 43 counts.](findings/ST-126.md) Multiply each raw count by 99% and round. Every clean count agrees to the last unit. A second paper follows a 98% rule for its first 33 rows.
