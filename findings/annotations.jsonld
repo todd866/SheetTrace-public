@@ -1467,6 +1467,20 @@
       "target": [
         "https://doi.org/10.1016/j.dsx.2021.05.021"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-100.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Fourteen rows recur under new group sizes. All 28 percentages disagree with the ICU denominators and fatigue is reported for 72 of 71 cases. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-100.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/jpm13020195"
+      ]
     }
   ]
 }

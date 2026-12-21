@@ -707,6 +707,13 @@ ITEMS = [
         "Tables 2, 3 and 4b",
         "Under unweighted binary logistic regression, no common subset omitting fewer than 444 of 966 participants can yield the 11 checked univariate odds ratios.",
     ),
+    (
+        "ST-100",
+        "icu_block",
+        "10.3390/jpm13020195",
+        "Table 2, signs and symptoms and treatment",
+        "Fourteen rows recur under new group sizes. All 28 percentages disagree with the ICU denominators and fatigue is reported for 72 of 71 cases.",
+    ),
 ]
 
 

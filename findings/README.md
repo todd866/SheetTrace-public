@@ -103,6 +103,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-097](ST-097.md) | Cardiovascular disease and diabetes | Can the mortality counts fit 318 deaths? |
 | [ST-098](ST-098.md) | Long COVID duration | Can a subgroup of 56 fit inside 41? |
 | [ST-099](ST-099.md) | Mortality regression | How many exclusions could reconcile the estimates? |
+| [ST-100](ST-100.md) | COVID-19 intensive care | Which cohort do the 14 rows describe? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

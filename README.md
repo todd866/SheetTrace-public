@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Fourteen rows in two COVID-19 studies](findings/ST-100.md) match down to the p-values. The group sizes changed. The later table reports fatigue in **72 of 71 cases**.
+
 [Six counts and six percentages](findings/ST-096.md) appear in two studies under different headings. They fit the second and third vaccination groups exactly. In the dengue study the counts exceed the groups by **63 and 160 people**.
 
 A review reports no significant effect of reminders on COVID-19 vaccination. [Its only study for that outcome](findings/ST-092.md) measured **influenza vaccination in 2018–19**. The reported p-value checks out. Removing that row leaves no COVID-19 estimate.

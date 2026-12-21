@@ -1464,5 +1464,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-100",
+    "title": "Fourteen rows recur under different group sizes",
+    "dois": [
+      "10.3390/jpm13020195"
+    ],
+    "location": "Table 2, signs and symptoms and treatment",
+    "summary": "Fourteen rows recur under new group sizes. All 28 percentages disagree with the ICU denominators and fatigue is reported for 72 of 71 cases.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-100.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/icu_block.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
