@@ -2099,5 +2099,33 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-145",
+    "title": "One microscopy field under two tissue labels",
+    "dois": [
+      "10.3390/vaccines11111727"
+    ],
+    "location": "Page 9, Figure 4, panels c and f",
+    "summary": "The same microscopy field appears under different tissue labels within one study group.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-145.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/epithelium.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-146",
+    "title": "Which condition passed the regression screen?",
+    "dois": [
+      "10.1097/MD.0000000000029902"
+    ],
+    "location": "Statistical analysis, Tables 1 and 3, Results section 3.1",
+    "summary": "The printed p-values and group counts imply opposite eligibility for diabetes and hypertension under the stated screening threshold.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-146.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/comorbidity_shift.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

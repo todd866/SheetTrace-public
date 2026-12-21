@@ -2101,6 +2101,34 @@
       "target": [
         "https://doi.org/10.1155/2023/5734675"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-145.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The same microscopy field appears under different tissue labels within one study group. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-145.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/vaccines11111727"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-146.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The printed p-values and group counts imply opposite eligibility for diabetes and hypertension under the stated screening threshold. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-146.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1097/MD.0000000000029902"
+      ]
     }
   ]
 }

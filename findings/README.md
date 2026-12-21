@@ -148,6 +148,8 @@ These records describe published numbers and figures. They leave the cause open.
 | [ST-142](ST-142.md) | Matching four-field microscopy grids in two papers | Which cell type is shown in Figure 1A? |
 | [ST-143](ST-143.md) | Revised COVID-19 trial endpoints and Fisher tails | Which outcome and test direction were prespecified? |
 | [ST-144](ST-144.md) | Missing outcomes and displaced baseline p-values | Which comparisons survive every completion? |
+| [ST-145](ST-145.md) | A repeated microscopy field in Figure 4 | Which tissue do panels c and f show? |
+| [ST-146](ST-146.md) | Four displaced p-values in a sepsis study | Which condition met the model screening threshold? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

@@ -1022,6 +1022,20 @@ ITEMS = [
         "Figure 1, Results and Tables 1 and 2",
         "Eight losses in one arm affect discharge comparisons differently. Four baseline p-values match the next binary row.",
     ),
+    (
+        "ST-145",
+        "epithelium",
+        "10.3390/vaccines11111727",
+        "Page 9, Figure 4, panels c and f",
+        "The same microscopy field appears under different tissue labels within one study group.",
+    ),
+    (
+        "ST-146",
+        "comorbidity_shift",
+        "10.1097/MD.0000000000029902",
+        "Statistical analysis, Tables 1 and 3, Results section 3.1",
+        "The printed p-values and group counts imply opposite eligibility for diabetes and hypertension under the stated screening threshold.",
+    ),
 ]
 
 
@@ -1048,7 +1062,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

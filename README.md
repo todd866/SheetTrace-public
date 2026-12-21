@@ -2,6 +2,10 @@
 
 **What clinical decision can the evidence support?**
 
+[Which condition passed the regression screen?](findings/ST-146.md) A sepsis study singles out hypertension. The reported p-value matches the diabetes counts one row above.
+
+[One microscopy field under two tissue labels](findings/ST-145.md) Two panels in a mouse study show the same tissue detail. The other 14 pairings in the comparison show little similarity.
+
 [Eight missing outcomes in one trial arm](findings/ST-144.md) One additional case would change the myalgia result at the .05 threshold. The fatigue comparison stays below .05 in every scenario.
 
 [Which outcome did the ginger trial test?](findings/ST-143.md) Two registry versions document an endpoint change. In the symptom table, 28 of 30 p-values match the smaller one-sided Fisher tail.
