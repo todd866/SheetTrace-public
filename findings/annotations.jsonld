@@ -563,6 +563,20 @@
         "https://doi.org/10.3389/fnut.2022.979667",
         "https://doi.org/10.1001/jama.2020.26848"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-038.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "All six lower-dose ICU rows match the review’s mortality cells. Using its ICU counts and restoring a seventh row changes the dose comparison from Q = 13.04 to 5.01. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-038.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fnut.2024.1441847"
+      ]
     }
   ]
 }

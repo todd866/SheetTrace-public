@@ -560,5 +560,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-038",
+    "title": "Six mortality rows in an ICU admission analysis",
+    "dois": [
+      "10.3389/fnut.2024.1441847"
+    ],
+    "location": "Figures 5, 7 and 9, ICU admission by dose",
+    "summary": "All six lower-dose ICU rows match the review’s mortality cells. Using its ICU counts and restoring a seventh row changes the dose comparison from Q = 13.04 to 5.01.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-038.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/icu_endpoints.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

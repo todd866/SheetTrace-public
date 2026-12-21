@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+A [vitamin D review](findings/ST-038.md) reports **83 ICU admissions** among 586 controls in its lower-dose comparison. The review’s main ICU figure counts 124. The 83 are an exact match for the deaths, study by study, across all six rows.
+
 [Which dose of vitamin D works better?](findings/ST-037.md) A COVID review favours lower doses. Three observational cohorts supply **87.8% of the weight** in that estimate. Among randomised trials alone, the evidence is compatible with either dose category doing better.
 
 A [COVID mortality review](findings/ST-036.md) plots **ten comparisons**. Its subgroup tables add up to **eleven**. Repeating one trial reproduces two published subgroup intervals. So does a different, hypothetical study. We show exactly what the printed numbers can settle.

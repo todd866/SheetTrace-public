@@ -273,6 +273,13 @@ ITEMS = [
         "Table 1, Figures 3, 5, 6, 11, 15 and 18",
         "Three cohorts supply 87.8% of the lower-dose mortality weight. Regrouping changes counts. Two hospital stay rows draw from the same trial.",
     ),
+    (
+        "ST-038",
+        "icu_endpoints",
+        "10.3389/fnut.2024.1441847",
+        "Figures 5, 7 and 9, ICU admission by dose",
+        "All six lower-dose ICU rows match the review’s mortality cells. Using its ICU counts and restoring a seventh row changes the dose comparison from Q = 13.04 to 5.01.",
+    ),
 ]
 
 

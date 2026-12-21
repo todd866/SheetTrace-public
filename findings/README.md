@@ -41,6 +41,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-035](ST-035.md) | A capsule trial appears under a granule trial’s name | Which formulation does each row describe? |
 | [ST-036](ST-036.md) | Ten mortality comparisons become eleven in the subgroup tables | Can the rounded results identify the extra row? |
 | [ST-037](ST-037.md) | Three cohorts supply 87.8% of the lower-dose vitamin D estimate’s weight | How much dose evidence survives a trial-only analysis? |
+| [ST-038](ST-038.md) | Six mortality rows appear in an ICU admission analysis | How does using the ICU counts change the dose comparison? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 
