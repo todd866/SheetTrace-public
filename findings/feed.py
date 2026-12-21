@@ -875,6 +875,13 @@ ITEMS = [
         "Table 1, Figures 2 and 3, sections 2.8 and 3.1–3.5",
         "With the plotted proportions, tabulated sample sizes and specified random-effects method, a conservative lower bound exceeds 30% against the printed 18%. The actual analysis denominators need confirmation.",
     ),
+    (
+        "ST-124",
+        "shifted_profiles",
+        "10.3389/fimmu.2021.789317",
+        "Supplementary Table 2, COVID-19 sheet, sample columns 14–70",
+        "Across 11,663 rows, 57 columns reduce to three profiles plus systematic offsets. Which matrix was analysed remains unresolved.",
+    ),
 ]
 
 

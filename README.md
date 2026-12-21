@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[57 sample columns, three profiles.](findings/ST-124.md) In a COVID-19 supplement, moving three columns to the right adds **0.00009** across all 11,663 rows from sample 14 onwards. Which matrix went into the analysis?
+
 [Can these 14 studies give 18%?](findings/ST-123.md) A Long COVID review reports that pooled prevalence. Using its plotted points, table sample sizes and stated method, the result must exceed **30%**. The difference matters before anyone uses the estimate in a decision.
 
 [Six counts rise from 28 to 33. Every one says 38.4%.](findings/ST-122.md) In a Long COVID study, five BMI categories total 150 people in a group of 74. Only one of 13,400 possible breakdowns fits the printed p-value under the test used for neighbouring rows.

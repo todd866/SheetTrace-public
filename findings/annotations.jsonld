@@ -1803,6 +1803,20 @@
       "target": [
         "https://doi.org/10.3390/biomedicines13122859"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-124.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Across 11,663 rows, 57 columns reduce to three profiles plus systematic offsets. Which matrix was analysed remains unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-124.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3389/fimmu.2021.789317"
+      ]
     }
   ]
 }
