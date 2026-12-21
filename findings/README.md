@@ -47,6 +47,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-041](ST-041.md) | A cohort appears as both a trial and an observational study | How much precision comes from the preprint? |
 | [ST-042](ST-042.md) | Three follow-ups of one trial carry 39.5% of mortality weight. | How were repeated outcomes modelled? |
 | [ST-043](ST-043.md) | 69 deaths in the review versus 42 implied by available outcomes. | How were unavailable outcomes classified? |
+| [ST-044](ST-044.md) | Two control totals include 75 extra people. | What extraction rule produced these denominators? |
+| [ST-045](ST-045.md) | Three reviews pool a retracted study. | Which results depend on retaining that row? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

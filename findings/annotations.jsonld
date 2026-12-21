@@ -651,6 +651,36 @@
         "https://doi.org/10.3390/nu16101402",
         "https://doi.org/10.3390/nu15051234"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-044.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two control totals exceed the original comparison groups by exactly their death counts. Restoring those denominators moves the pooled odds ratio from 0.99 to 0.90. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-044.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.7759/cureus.13124"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-045.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "In the first review only the retracted row moves the overall hazard ratio interval across 1 on deletion. Its highlighted subgroup still excludes 1. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-045.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s43044-021-00135-y",
+        "https://doi.org/10.1002/clc.23421",
+        "https://doi.org/10.1038/s41598-021-84678-9"
+      ]
     }
   ]
 }

@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[What survives a retraction?](findings/ST-045.md) Removing one study changes a pooled hazard ratio from **0.55 (0.34–0.90) to 0.78 (0.59–1.02)**. The subgroup that gave the study 76.5% of its weight still has an interval below 1.
+
 [One trial, two possible answers](findings/ST-043.md). The published day-60 counts allow a mortality difference from **−29.3 to +6.2 percentage points**. Across the same possibilities the [pooled estimate](findings/ST-042.md) stays on one side of the null.
 
 [One Barcelona cohort](findings/ST-041.md) enters a review twice, once as a randomised trial and once as an observational study. Removing the preprint widens the randomised subgroup’s ICU risk ratio interval from **0.14–0.89 to 0.09–1.58**.

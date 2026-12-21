@@ -315,6 +315,20 @@ ITEMS = [
         "Figure 5A and trial Table 2",
         "The day-60 review row counts 69 deaths. The trial reports 83 survivors among 125 observed. The 27 unaccounted outcomes can change the direction of the trial risk difference.",
     ),
+    (
+        "ST-044",
+        "raas",
+        "10.7759/cureus.13124",
+        "Figure 2, mortality",
+        "Two control totals exceed the original comparison groups by exactly their death counts. Restoring those denominators moves the pooled odds ratio from 0.99 to 0.90.",
+    ),
+    (
+        "ST-045",
+        "raas_influence",
+        "10.1186/s43044-021-00135-y 10.1002/clc.23421 10.1038/s41598-021-84678-9",
+        "Figures 2A and 3B, Figure 2C and Figure 2 respectively",
+        "In the first review only the retracted row moves the overall hazard ratio interval across 1 on deletion. Its highlighted subgroup still excludes 1.",
+    ),
 ]
 
 
