@@ -74,6 +74,40 @@ theorem lowErrorRealised : compatible lowError ∧ errors lowError = 9 := by
   unfold compatible
   decide
 
+
+def sufficient (xs : List Cell) :=
+  (xs.map (fun c => c.1+c.2), (counts xs).1, (byComponent xs).map Prod.fst)
+
+def commonA : List Cell := [
+  (2, 54),(7, 34),(1, 1),(2, 10),(0, 1),(1, 2),(0, 1),(1, 0),
+  (0, 25),(12, 12),(3, 3),(5, 5),(0, 10),(19, 19),(1, 0),(6, 1),
+  (7, 8),(0, 15),(3, 4),(1, 0),(2, 3),(1, 0),(1, 0),(2, 2),
+  (5, 5),(8, 7),(1, 0),(41, 15),(17, 16),(18, 8),(7, 0),(30, 7)]
+
+def commonB : List Cell := [
+  (2, 54),(0, 41),(0, 2),(0, 12),(0, 1),(3, 0),(0, 1),(0, 1),
+  (0, 25),(0, 24),(0, 6),(0, 10),(10, 0),(38, 0),(0, 1),(7, 0),
+  (15, 0),(0, 15),(0, 7),(0, 1),(5, 0),(1, 0),(1, 0),(4, 0),
+  (10, 0),(15, 0),(0, 1),(56, 0),(0, 33),(0, 26),(7, 0),(30, 7)]
+
+theorem sharedFit : compatible commonA ∧ compatible commonB ∧
+    errors commonA = 125 ∧ errors commonB = 9 ∧
+    sufficient commonA = sufficient commonB := by
+  unfold compatible
+  decide
+
+-- Profile 11100 has opposite strict majority labels in the two worlds.
+def majority (xs : List Cell) : Bool :=
+  let c := xs[28]?.getD (0,0)
+  decide (c.1 > c.2)
+
+theorem noDecoder (f : (List Nat × Nat × List Nat) → Bool) :
+    ¬ (f (sufficient commonA) = majority commonA ∧
+       f (sufficient commonB) = majority commonB) := by
+  rintro ⟨ha, hb⟩
+  rw [sharedFit.2.2.2.2, hb] at ha
+  exact (by decide : majority commonB ≠ majority commonA) ha
+
 end SheetTrace.Score
 
 namespace SheetTrace.Prone

@@ -1088,6 +1088,34 @@
         "https://doi.org/10.1111/ajt.17141",
         "https://doi.org/10.3390/ijerph192114585"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-073.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two equivalent thresholds on an integer score have different reported performance. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-073.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/ijms27041770"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-074.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Seven thresholds imply disjoint admission rates under ordinary single-cohort ratios. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-074.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1371/journal.pone.0261508"
+      ]
     }
   ]
 }

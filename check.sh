@@ -7,6 +7,7 @@ lean Diagnostic.lean
 lean Decision.lean
 lean Validation.lean
 lean Score.lean
+lean Thresholds.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

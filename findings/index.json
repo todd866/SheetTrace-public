@@ -1085,5 +1085,33 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-073",
+    "title": "Two cutoffs that select the same patients",
+    "dois": [
+      "10.3390/ijms27041770"
+    ],
+    "location": "Tables 5, 7 and 8",
+    "summary": "Two equivalent thresholds on an integer score have different reported performance.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-073.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/integer_score.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-074",
+    "title": "The admission rate changes with the threshold",
+    "dois": [
+      "10.1371/journal.pone.0261508"
+    ],
+    "location": "Table 7",
+    "summary": "Seven thresholds imply disjoint admission rates under ordinary single-cohort ratios.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-074.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/prevalence.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

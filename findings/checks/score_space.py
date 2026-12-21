@@ -1,4 +1,4 @@
-"""ST-071. Recover threshold and component counts. Check the two synthetic Lean witnesses."""
+"""ST-071. Recover threshold and component counts. Check the synthetic Lean witnesses."""
 from fractions import Fraction
 from math import log2
 from pathlib import Path
@@ -29,7 +29,22 @@ def info(cells):
     return (h(204,268)-sum(h(*cell) for cell in cells))/472
 
 
-def analyse():
+def fit(cells):
+    import numpy as np
+    X = np.array([[1]+list(map(int,format(i,'05b'))) for i in range(32)])
+    n = np.array(list(map(sum,cells)))
+    y = np.array([a for a,b in cells])
+    beta = np.zeros(6)
+    for _ in range(40):
+        p = 1/(1+np.exp(-X@beta))
+        step = np.linalg.solve(X.T@((n*p*(1-p))[:,None]*X),X.T@(y-n*p))
+        beta += step
+        if abs(step).max()<1e-10:
+            return np.exp(beta[1:]).tolist()
+    raise ArithmeticError('fit did not converge')
+
+
+def analyse(regression=False, certificate=False):
     def single(row,scale):
         only, = possibilities(row,scale)
         return only
@@ -39,7 +54,8 @@ def analyse():
     twice = sum(a*(b+2*sum(t for _,t in hist[:i])) for i,(a,b) in enumerate(hist))
     out = dict(hist=hist,margins=margins,auc=twice/(2*204*268),score_bits=info(hist))
     lean = (Path(__file__).resolve().parents[2]/'Score.lean').read_text()
-    for name in ('highError','lowError'):
+    pair = []
+    for name in ('highError','lowError','commonA','commonB'):
         block = lean.split('def '+name+' : List Cell := [')[1].split(']')[0]
         cells = [(int(a),int(b)) for a,b in re.findall(r'\((\d+), *(\d+)\)',block)]
         def totals(test):
@@ -49,8 +65,24 @@ def analyse():
         if [totals(lambda i:i & 2**k) for k in reversed(range(5))]!=margins:
             raise ValueError('component mismatch')
         out[name] = dict(errors=sum(min(x) for x in cells),bits=info(cells))
+        if name.startswith('common'):
+            pair.append(cells)
+    a,b = pair
+    if list(map(sum,a)) != list(map(sum,b)):
+        raise ValueError('pooled profiles differ')
+    if __package__:
+        from .exchanges import cube
+    else:
+        from exchanges import cube
+    out['independent_switches'] = len(cube(a))
+    if certificate:
+        out['certificate'] = a,cube(a)
+    out['profile_11100'] = a[28],b[28]
+    out['moved_labels'] = sum(abs(x-y) for (x,_),(y,_) in zip(a,b))
+    if regression:
+        out['adjusted'] = [fit(z) for z in pair]
     return out
 
 
 if __name__ == '__main__':
-    print(analyse())
+    print(analyse(regression=True))

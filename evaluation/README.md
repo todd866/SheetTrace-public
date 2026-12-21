@@ -51,3 +51,9 @@ The model also treated a claim of exactly 304 clinically confirmed diabetes case
 These are selected demonstrations. The extra text often supplies the result of a completed investigation. We did not test autonomous discovery, patient care, or whether these errors are common. Neither the model nor the project keys provide independent clinical adjudication.
 
 [Response labels and prompt hashes](labels.json) · [Scoring](score.py) · [Pilot limitations](PROTOCOL.md)
+
+## What the record can answer
+
+[The five-test example](../findings/ST-071.md) holds the distribution of inputs and the entire additive logistic likelihood fixed. At least four million outcome tables survive. Even the majority answer for a particular profile can reverse. [Two equivalent cutoffs](../findings/ST-073.md) and [a shifting admission rate](../findings/ST-074.md) illustrate a different problem. Under the stated assumptions, no common table works.
+
+In an exploratory COVID screen, 1,172 articles had extracted diagnostic values, 910 had multiple eligible rows under at least one heading and 555 had separated prevalence intervals. These are retrieval counts. A table comparing different populations, disease definitions or anatomical regions can legitimately produce this result. We selected examples for close reading. The counts cannot estimate error prevalence.

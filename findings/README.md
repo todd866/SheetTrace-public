@@ -76,6 +76,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-070](ST-070.md) | Awake prone positioning | Which endpoint entered the intubation analysis? |
 | [ST-071](ST-071.md) | CENIL severity score | How much information survives a five-point score? |
 | [ST-072](ST-072.md) | Linked and matched papers | Which table flags survive a source check? |
+| [ST-073](ST-073.md) | Equivalent integer cutoffs yield different classifications | Which predictor and cohort entered each row? |
+| [ST-074](ST-074.md) | Seven disjoint admission rates in one threshold table | How were the denominators and rates aggregated? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

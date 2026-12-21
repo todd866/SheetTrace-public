@@ -518,6 +518,20 @@ ITEMS = [
         "Fifteen archived PDFs, individual pages listed in the record",
         "Twelve totals disagree with their parts and nine estimates fall outside adjacent intervals after allowing for rounding.",
     ),
+    (
+        "ST-073",
+        "integer_score",
+        "10.3390/ijms27041770",
+        "Tables 5, 7 and 8",
+        "Two equivalent thresholds on an integer score have different reported performance.",
+    ),
+    (
+        "ST-074",
+        "prevalence",
+        "10.1371/journal.pone.0261508",
+        "Table 7",
+        "Seven thresholds imply disjoint admission rates under ordinary single-cohort ratios.",
+    ),
 ]
 
 
