@@ -1036,6 +1036,13 @@ ITEMS = [
         "Statistical analysis, Tables 1 and 3, Results section 3.1",
         "The printed p-values and group counts imply opposite eligibility for diabetes and hypertension under the stated screening threshold.",
     ),
+    (
+        "ST-147",
+        "henan",
+        "10.1186/s12879-025-10643-w 10.3389/fendo.2025.1467303 10.1038/s41598-025-34514-1",
+        "Kidney and diabetes matched workbooks, hypertension Discussion refs 28 and 30",
+        "The matched samples share 41 exact laboratory profiles across 19 columns. The studies use different comparators.",
+    ),
 ]
 
 
@@ -1062,7 +1069,7 @@ def records():
             summary=summary,
             url=BASE + key + ".md",
             check=BASE + "checks/" + script + ".py",
-            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146") else "2026-12-21",
+            updated="2026-12-22" if key in ("ST-141","ST-142","ST-143","ST-144","ST-145","ST-146","ST-147") else "2026-12-21",
             review="AI only",
             cause="unresolved",
         )

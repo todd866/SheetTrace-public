@@ -2129,6 +2129,22 @@
       "target": [
         "https://doi.org/10.1097/MD.0000000000029902"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-147.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The matched samples share 41 exact laboratory profiles across 19 columns. The studies use different comparators. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-147.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1186/s12879-025-10643-w",
+        "https://doi.org/10.3389/fendo.2025.1467303",
+        "https://doi.org/10.1038/s41598-025-34514-1"
+      ]
     }
   ]
 }

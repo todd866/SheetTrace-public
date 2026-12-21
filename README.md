@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[How many independent cohorts are behind ten papers?](findings/ST-147.md) Two COVID-19 studies share 41 exact laboratory profiles. A later paper cites both together. The studies used different comparators.
+
 [Which condition passed the regression screen?](findings/ST-146.md) A sepsis study singles out hypertension. The reported p-value matches the diabetes counts one row above.
 
 [One microscopy field under two tissue labels](findings/ST-145.md) Two panels in a mouse study show the same tissue detail. The other 14 pairings in the comparison show little similarity.

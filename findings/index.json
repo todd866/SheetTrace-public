@@ -2127,5 +2127,21 @@
     "updated": "2026-12-22",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-147",
+    "title": "How many independent cohorts are behind ten papers?",
+    "dois": [
+      "10.1186/s12879-025-10643-w",
+      "10.3389/fendo.2025.1467303",
+      "10.1038/s41598-025-34514-1"
+    ],
+    "location": "Kidney and diabetes matched workbooks, hypertension Discussion refs 28 and 30",
+    "summary": "The matched samples share 41 exact laboratory profiles across 19 columns. The studies use different comparators.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-147.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/henan.py",
+    "updated": "2026-12-22",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]
