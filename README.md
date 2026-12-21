@@ -8,6 +8,10 @@ When did the repeats enter the analysis? Recomputing the ranks and regression re
 
 [Read the analysis](findings/ST-001.md) · [Inspect the calculation](findings/checks/cpr.py) · [Open the original workbook](https://doi.org/10.1371/journal.pone.0251277.s001)
 
+## How many observations support a prediction?
+
+A [120-patient mortality study](findings/ST-016.md) reports 92.31% sensitivity for C-reactive protein. Both 12/13 and 24/26 give that percentage. The published interval fits 12/13 under the exact binomial method. The specificity intervals point to 47 survivors, and all 15 correlations in a separate table fit a sample of 60.
+
 ## Can a result answer the clinical question?
 
 In a [61-person trial](findings/ST-015.md), two tables assign the same means to opposite treatment groups. The reported difference grows from 1.9 to 6.7 ventilation-free days as the analysis narrows to 28 people. How much came from changing the sample?

@@ -97,3 +97,19 @@ theorem subsetContrast :
          ⟨⟨0,0,0,18,by decide⟩,⟨1,1,1,7,0,by decide⟩⟩,by decide⟩
 
 end SheetTrace.Lsalt
+
+namespace SheetTrace.Severity
+
+-- If the three displayed age means are rounded to hundredths, even their
+-- lower endpoints give a total above the overall upper endpoint (milli-years).
+theorem ageConflict (a b c overall : Nat)
+    (ha : 43015 ≤ a) (hb : 44265 ≤ b) (hc : 52665 ≤ c) (ho : overall ≤ 43925) :
+    180 * overall < 81*a + 60*b + 39*c := by omega
+
+-- Counts in the CRP row, ordered TP, FN, TN, FP. Identical four rates
+-- can coexist with different denominators.
+theorem scaledRates :
+    12*39 = 36*13 ∧ 33*141 = 99*47 ∧
+    12*(36+42) = 36*(12+14) ∧ 33*(99+3) = 99*(33+1) := by decide
+
+end SheetTrace.Severity

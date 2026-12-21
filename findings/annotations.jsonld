@@ -225,6 +225,21 @@
       "target": [
         "https://doi.org/10.1136/bmjopen-2023-076142"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-016.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The first report describes mortality curves for 120 patients. Exact binomial intervals fit 13 deaths and 47 survivors. Its Pearson table also fits 60 observations. The analysis populations remain unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-016.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.2144/fsoa-2022-0082",
+        "https://doi.org/10.3389/fimmu.2023.1145840"
+      ]
     }
   ]
 }

@@ -221,5 +221,20 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-016",
+    "title": "How many patients contributed to the mortality analysis?",
+    "dois": [
+      "10.2144/fsoa-2022-0082",
+      "10.3389/fimmu.2023.1145840"
+    ],
+    "location": "First report Tables 1 and 4–6, second report Tables 1–2",
+    "summary": "The first report describes mortality curves for 120 patients. Exact binomial intervals fit 13 deaths and 47 survivors. Its Pearson table also fits 60 observations. The analysis populations remain unresolved.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-016.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/denominators.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

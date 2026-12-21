@@ -119,6 +119,13 @@ ITEMS = [
         "Abstract, Results, Tables 2 and 3, NCT04402957 results",
         "Two tables assign the same ventilation-free means to opposite arms. The registry agrees with Table 3. The last adjusted analysis includes 28 of 61 people.",
     ),
+    (
+        "ST-016",
+        "denominators",
+        "10.2144/fsoa-2022-0082 10.3389/fimmu.2023.1145840",
+        "First report Tables 1 and 4–6, second report Tables 1–2",
+        "The first report describes mortality curves for 120 patients. Exact binomial intervals fit 13 deaths and 47 survivors. Its Pearson table also fits 60 observations. The analysis populations remain unresolved.",
+    ),
 ]
 
 
