@@ -1958,6 +1958,34 @@
       "target": [
         "https://doi.org/10.1186/s12955-026-02518-8"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-135.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "No common denominators reproduce the two unadjusted odds ratios with the displayed event counts. The four-component counts sum to 74 against 69. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-135.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.34172/jcvtr.33107"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-136.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The coronary disease row reports 378 overall against 68 across subgroups. None of 20 compatible denominator pairs gives the obesity p-value under ordinary chi-square analysis. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-136.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.jacadv.2023.100440"
+      ]
     }
   ]
 }

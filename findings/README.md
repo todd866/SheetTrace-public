@@ -138,6 +138,8 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-132](ST-132.md) | ICU admission by 48 hours | Table counts and estimate point in opposite directions. |
 | [ST-133](ST-133.md) | Secondary co-infection | One comparison reverses direction and a confidence interval changes rows. |
 | [ST-134](ST-134.md) | EPIC-IC baseline characteristics | A subgroup reports 20 solid tumours against 19 in the full population. |
+| [ST-135](ST-135.md) | Heart attack admissions after COVID-19 | Death and composite odds ratios cannot both follow from the stated counts. |
+| [ST-136](ST-136.md) | COVID-19 echocardiography | Coronary disease prevalence is 84% overall and 15% in each subgroup. |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

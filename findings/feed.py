@@ -952,6 +952,20 @@ ITEMS = [
         "Table 1, baseline subgroups across three arms of EPIC-IC",
         "Three categories add across arms but disagree across complementary severity groups. An earlier report of the same trial provides a comparison.",
     ),
+    (
+        "ST-135",
+        "cardiac_margins",
+        "10.34172/jcvtr.33107",
+        "Tables 2 and 3, unadjusted death and composite outcomes",
+        "No common denominators reproduce the two unadjusted odds ratios with the displayed event counts. The four-component counts sum to 74 against 69.",
+    ),
+    (
+        "ST-136",
+        "cardiac_margins",
+        "10.1016/j.jacadv.2023.100440",
+        "Table 1, coronary artery disease and obesity",
+        "The coronary disease row reports 378 overall against 68 across subgroups. None of 20 compatible denominator pairs gives the obesity p-value under ordinary chi-square analysis.",
+    ),
 ]
 
 

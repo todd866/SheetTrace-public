@@ -2,6 +2,8 @@
 
 **What clinical decision can the evidence support?**
 
+[Could the denominators explain it?](findings/ST-135.md) A study of 10,581 heart attack admissions reports two odds ratios that cannot both follow from the event counts, even if both group sizes change. [Another cardiac study](findings/ST-136.md) gives coronary disease prevalence as 84% overall and 15% in each subgroup.
+
 [Twenty people in a subgroup, nineteen in the whole trial.](findings/ST-134.md) Three baseline rows add up across treatment arms and fail across severity groups. An earlier report of the same trial helps locate the differences.
 
 [How many people went to intensive care?](findings/ST-132.md) The table gives 789. The reported odds ratio would imply 355 if the other group and denominators are correct. [In a second paper](findings/ST-133.md), a similar exchange reproduces an odds ratio of 3.95 from a row that gives 0.20.

@@ -25,6 +25,7 @@ lean PairedMargins.lean
 lean MatchedTail.lean
 lean ComplementOdds.lean
 lean OneGroup.lean
+lean CardiacMargins.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess
