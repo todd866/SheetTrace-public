@@ -770,6 +770,13 @@ ITEMS = [
         "Table 1",
         "The female row gives 21,875/49,197 (55.5%) and the male row gives 27,322/49,197 (44.5%). The two percentages fit the opposite fractions.",
     ),
+    (
+        "ST-109",
+        "stroke_periods",
+        "10.1016/j.jstrokecerebrovasdis.2020.105321",
+        "Table 1, mortality and disability",
+        "Five rows recover the published percentages when the last column uses non-events as the second number. Three exact p-values also agree.",
+    ),
 ]
 
 

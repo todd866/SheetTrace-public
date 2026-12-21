@@ -112,6 +112,7 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-106](ST-106.md) | Worsening group | Can the other columns distinguish the counts from the percentages? |
 | [ST-107](ST-107.md) | Dyspnea or wheezing | How frequent was dyspnea or wheezing in the Alpha period? |
 | [ST-108](ST-108.md) | Patient composition | Which patient counts do the death rates support? |
+| [ST-109](ST-109.md) | Stroke care | Does 58/377 mean 58 deaths among 377 patients? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

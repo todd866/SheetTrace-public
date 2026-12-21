@@ -1590,5 +1590,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-109",
+    "title": "Does 58/377 mean 58 deaths among 377 patients?",
+    "dois": [
+      "10.1016/j.jstrokecerebrovasdis.2020.105321"
+    ],
+    "location": "Table 1, mortality and disability",
+    "summary": "Five rows recover the published percentages when the last column uses non-events as the second number. Three exact p-values also agree.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-109.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/stroke_periods.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

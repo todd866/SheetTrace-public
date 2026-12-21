@@ -1593,6 +1593,20 @@
       "target": [
         "https://doi.org/10.11606/s1518-8787.2022056004045"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-109.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Five rows recover the published percentages when the last column uses non-events as the second number. Three exact p-values also agree. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-109.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.105321"
+      ]
     }
   ]
 }
