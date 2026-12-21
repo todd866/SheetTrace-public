@@ -20,6 +20,7 @@ lean Conditioning.lean
 lean ExposureSwap.lean
 lean TwoStudyBound.lean
 lean ShiftChain.lean
+lean NestedCounts.lean
 python3 -m unittest -v
 python3 - <<'PY'
 import subprocess

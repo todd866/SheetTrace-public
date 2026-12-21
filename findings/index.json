@@ -1815,5 +1815,19 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-125",
+    "title": "Can reordering the rows repair these counts?",
+    "dois": [
+      "10.3389/fimmu.2021.789317"
+    ],
+    "location": "Supplementary Table 1, count columns, 87 data rows",
+    "summary": "Six clean counts and three raw counts reach 26.5 million. Reordering cannot reconcile the columns under common-unit subset counting. Same study as ST-124.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-125.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/count_break.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

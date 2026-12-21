@@ -882,6 +882,13 @@ ITEMS = [
         "Supplementary Table 2, COVID-19 sheet, sample columns 14–70",
         "Across 11,663 rows, 57 columns reduce to three profiles plus systematic offsets. Which matrix was analysed remains unresolved.",
     ),
+    (
+        "ST-125",
+        "count_break",
+        "10.3389/fimmu.2021.789317",
+        "Supplementary Table 1, count columns, 87 data rows",
+        "Six clean counts and three raw counts reach 26.5 million. Reordering cannot reconcile the columns under common-unit subset counting. Same study as ST-124.",
+    ),
 ]
 
 
