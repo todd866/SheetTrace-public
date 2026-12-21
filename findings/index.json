@@ -1028,5 +1028,62 @@
     "updated": "2026-12-21",
     "review": "AI only",
     "cause": "unresolved"
+  },
+  {
+    "id": "ST-070",
+    "title": "Which events entered the intubation analysis?",
+    "dois": [
+      "10.1177/17534666231164536",
+      "10.1007/s11739-023-03434-1"
+    ],
+    "location": "Cohort pages 5, 6 and 13, review Table 1 and Figure 3",
+    "summary": "The cohort reports 60 ICU admissions. The review uses 71 intubations. The mapping is unresolved and the row has the largest effect on Q.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-070.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/prone_endpoint.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-071",
+    "title": "How much does a five-point score leave out?",
+    "dois": [
+      "10.3390/diagnostics14222557"
+    ],
+    "location": "Figures 1 and 2 and Table 4",
+    "summary": "Two synthetic profile tables reproduce the five binary component margins and score performance with 9 versus 125 classification errors.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-071.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/score_space.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
+  },
+  {
+    "id": "ST-072",
+    "title": "Table checks in linked and comparison papers",
+    "dois": [
+      "10.5578/tt.202402929",
+      "10.1177/17534666231164536",
+      "10.3390/diagnostics14222557",
+      "10.1007/s15010-021-01624-7",
+      "10.3390/vaccines10101731",
+      "10.3390/jcm12113821",
+      "10.3390/ijerph18178924",
+      "10.3390/pathogens11060652",
+      "10.1002/hsr2.699",
+      "10.3390/nu14061237",
+      "10.3390/antibiotics11111519",
+      "10.3390/v13030371",
+      "10.3390/jcm10173784",
+      "10.1111/ajt.17141",
+      "10.3390/ijerph192114585"
+    ],
+    "location": "Fifteen archived PDFs, individual pages listed in the record",
+    "summary": "Twelve totals disagree with their parts and nine estimates fall outside adjacent intervals after allowing for rounding.",
+    "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-072.md",
+    "check": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/linked_tables.py",
+    "updated": "2026-12-21",
+    "review": "AI only",
+    "cause": "unresolved"
   }
 ]

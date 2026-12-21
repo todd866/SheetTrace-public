@@ -20,7 +20,7 @@ A larger model given only the same summary cannot distinguish the two histories 
 
 [How often do posted results include a statistical comparison?](COVERAGE.md) follows a trial from four reported visits to one unlabelled p-value.
 
-[Do reporting discrepancies recur across coauthor networks?](NETWORK.md) compares two ways of following a published result into other papers.
+[Do reporting discrepancies recur across coauthor networks?](NETWORK.md) compares two ways of following a published result into other papers. A [further check](ANCHORS.md) starts from the first 69 public records.
 
 ## Three studies
 

@@ -1031,6 +1031,63 @@
       "target": [
         "https://doi.org/10.1016/j.sjbs.2021.09.072"
       ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-070.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "The cohort reports 60 ICU admissions. The review uses 71 intubations. The mapping is unresolved and the row has the largest effect on Q. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-070.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.1177/17534666231164536",
+        "https://doi.org/10.1007/s11739-023-03434-1"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-071.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Two synthetic profile tables reproduce the five binary component margins and score performance with 9 versus 125 classification errors. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-071.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.3390/diagnostics14222557"
+      ]
+    },
+    {
+      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-072.md#annotation",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Twelve totals disagree with their parts and nine estimates fall outside adjacent intervals after allowing for rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-072.md",
+        "format": "text/plain",
+        "language": "en"
+      },
+      "target": [
+        "https://doi.org/10.5578/tt.202402929",
+        "https://doi.org/10.1177/17534666231164536",
+        "https://doi.org/10.3390/diagnostics14222557",
+        "https://doi.org/10.1007/s15010-021-01624-7",
+        "https://doi.org/10.3390/vaccines10101731",
+        "https://doi.org/10.3390/jcm12113821",
+        "https://doi.org/10.3390/ijerph18178924",
+        "https://doi.org/10.3390/pathogens11060652",
+        "https://doi.org/10.1002/hsr2.699",
+        "https://doi.org/10.3390/nu14061237",
+        "https://doi.org/10.3390/antibiotics11111519",
+        "https://doi.org/10.3390/v13030371",
+        "https://doi.org/10.3390/jcm10173784",
+        "https://doi.org/10.1111/ajt.17141",
+        "https://doi.org/10.3390/ijerph192114585"
+      ]
     }
   ]
 }

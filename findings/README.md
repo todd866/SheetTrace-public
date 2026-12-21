@@ -73,6 +73,9 @@ These records describe published numbers. They leave the cause open. We have no 
 | [ST-067](ST-067.md) | Cardiac injury and COVID-19 | Does the mortality plot reproduce the reported mortality estimate? |
 | [ST-068](ST-068.md) | ACE2 activity after COVID-19 | Can the missing two-group comparison be recovered? |
 | [ST-069](ST-069.md) | Repeated molecular illustration | Do the two figures display distinct renderings? |
+| [ST-070](ST-070.md) | Awake prone positioning | Which endpoint entered the intubation analysis? |
+| [ST-071](ST-071.md) | CENIL severity score | How much information survives a five-point score? |
+| [ST-072](ST-072.md) | Linked and matched papers | Which table flags survive a source check? |
 
 [Analysis code](checks/) · [Contribution guidelines](../CONTRIBUTING.md)
 

@@ -497,6 +497,27 @@ ITEMS = [
         "Figures 3 and 10, PDF pages 5 and 7",
         "One displayed PDF object occurs under captions specifying different comparisons.",
     ),
+    (
+        "ST-070",
+        "prone_endpoint",
+        "10.1177/17534666231164536 10.1007/s11739-023-03434-1",
+        "Cohort pages 5, 6 and 13, review Table 1 and Figure 3",
+        "The cohort reports 60 ICU admissions. The review uses 71 intubations. The mapping is unresolved and the row has the largest effect on Q.",
+    ),
+    (
+        "ST-071",
+        "score_space",
+        "10.3390/diagnostics14222557",
+        "Figures 1 and 2 and Table 4",
+        "Two synthetic profile tables reproduce the five binary component margins and score performance with 9 versus 125 classification errors.",
+    ),
+    (
+        "ST-072",
+        "linked_tables",
+        "10.5578/tt.202402929 10.1177/17534666231164536 10.3390/diagnostics14222557 10.1007/s15010-021-01624-7 10.3390/vaccines10101731 10.3390/jcm12113821 10.3390/ijerph18178924 10.3390/pathogens11060652 10.1002/hsr2.699 10.3390/nu14061237 10.3390/antibiotics11111519 10.3390/v13030371 10.3390/jcm10173784 10.1111/ajt.17141 10.3390/ijerph192114585",
+        "Fifteen archived PDFs, individual pages listed in the record",
+        "Twelve totals disagree with their parts and nine estimates fall outside adjacent intervals after allowing for rounding.",
+    ),
 ]
 
 
