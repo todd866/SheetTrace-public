@@ -1,8 +1,8 @@
 # All findings, in order of consequence
 
-In 30 papers the posted data cannot be the patients the paper describes. Two separate checks agree on each, and in 21 of them the main result falls or the data cannot carry it.
+In 34 papers the posted data cannot be the patients the paper describes. Two separate checks agree on each, and in 24 of them the main result falls or the data cannot carry it.
 
-156 findings about printed numbers were checked again. 146 hold, though 88 of our own pages needed a correction. 8 turned out not to be errors in the paper. 2 concern only the copy at PubMed Central, not the paper. These counts say nothing about how common such errors are, because the papers were not a random sample.
+156 findings about printed numbers were checked again. 146 hold, though 88 of our own pages needed a correction. 8 turned out not to be errors in the paper. 2 concern only the copy at PubMed Central, not the paper. 4 of them are in the first list too. These counts say nothing about how common such errors are, because the papers were not a random sample.
 
 ## Data that cannot be the patients the paper describes (30)
 

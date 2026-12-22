@@ -34,7 +34,10 @@ class PublicPages(unittest.TestCase):
         front = build.render()[build.ROOT / "README.md"]
         new = [r["id"] for r in build.cases(self.rows)]
         self.assertTrue(new)
-        self.assertEqual(re.findall(r"\]\(findings/(ST-\d{3})\.md\)", front)[: len(new)], new)
+        shown = [i for i, _ in build.data_order(self.rows)]
+        self.assertEqual(re.findall(r"\]\(findings/(ST-\d{3})\.md\)", front)[: len(shown)], shown)
+        self.assertEqual([i for i in shown if i in new], new)
+        self.assertEqual(len(shown), len(new) + len(build.RAISED))
         self.assertFalse(set(new) & set(re.findall(r"ST-\d{3}", build.top(self.rows))))
         for i in new:
             self.assertEqual(build.listing(self.rows).count(f"[{i}]"), 1)
