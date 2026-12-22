@@ -1498,7 +1498,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "In a meta-analysis letter, the row for the 1,590-patient cohort is in the wrong direction. Under 'severe patients' it prints 38/269 (14.1%) for hypertension. That is ICU admission among people with hypertension. Hypertension among severe patients was 88/254 (34.6%). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md",
+    "value": "In a meta-analysis letter, the row for the 1,590-patient cohort is the wrong way round. Under 'severe patients' it prints 38/269 (14.1%) for hypertension. That is ICU admission among people with hypertension. Hypertension among severe patients was 88/254 (34.6%). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -1671,8 +1671,7 @@
     "language": "en"
    },
    "target": [
-    "https://doi.org/10.3389/fgene.2021.753839",
-    "https://doi.org/10.3389/fimmu.2021.789317"
+    "https://doi.org/10.3389/fgene.2021.753839"
    ]
   },
   {

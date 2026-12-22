@@ -4163,7 +4163,7 @@
  },
  {
   "id": "ST-075",
-  "title": "?",
+  "title": "The test-negative figure is a copy of the test-positive one",
   "status": "confirmed_reworded",
   "matters": 1,
   "checked": "22 December 2026",
@@ -4207,7 +4207,7 @@
  },
  {
   "id": "ST-076",
-  "title": "?",
+  "title": "The free copy of a paper shows a map in place of its study design",
   "status": "confirmed_reworded",
   "matters": 1,
   "checked": "22 December 2026",
@@ -4251,7 +4251,7 @@
  },
  {
   "id": "ST-077",
-  "title": "?",
+  "title": "A chart of support resources is a copy of the morale chart",
   "status": "confirmed",
   "matters": 1,
   "checked": "22 December 2026",
@@ -4295,7 +4295,7 @@
  },
  {
   "id": "ST-078",
-  "title": "?",
+  "title": "The indirect-effects diagram is a copy of the direct-effects one",
   "status": "confirmed_reworded",
   "matters": 1,
   "checked": "22 December 2026",
@@ -4319,7 +4319,7 @@
     "conflict": "The picture has six disease types and none of them is rare hematologic disease, and none of its thirteen circuits belongs to the WNT, Toll-like or RIG-I-like pathways. The indirect-effects diagram the text describes is not in the article. Supplementary Figure S4, a denser version of the same analysis, does show rare hematologic disease."
    }
   ],
-  "innocent": "Two selection methods could in principle leave the same links, which is why the page stops short. They did not here. The picture's circuits and hallmarks are the ones the text attributes to the direct analysis, and the two things the text attributes to the indirect analysis, a rare hematologic disease strand and WNT, Toll-like and RIG-I-like circuits, are both absent. A misplaced graphic in preparation or production fits every detail; a shared summary does not.",
+  "innocent": "Two selection methods could in principle leave the same links, but they did not here. The picture's circuits and hallmarks are the ones the text attributes to the direct analysis, and the two things the text attributes to the indirect analysis, a rare hematologic disease strand and WNT, Toll-like and RIG-I-like circuits, are both absent. A misplaced graphic in preparation or production fits every detail; a shared summary does not.",
   "ask": "The diagram printed as Figure 4 is the same image as Figure 2 and shows the direct effects. Please publish the Figure 4 for the indirect effects, the one that includes rare hematologic disease and the WNT, Toll-like and RIG-I-like circuits the Results describe.",
   "known_already": "No. Crossref and Europe PMC list no correction or comment for the article, and we found no report of it.",
   "who_relies": "Nothing numerical is affected. The article has 2 citations in Europe PMC and 2 in Crossref; we did not open them.",
@@ -4339,7 +4339,7 @@
  },
  {
   "id": "ST-079",
-  "title": "?",
+  "title": "A figure of five prototypes shows one photo of the finished device",
   "status": "confirmed",
   "matters": 1,
   "checked": "22 December 2026",
@@ -4350,7 +4350,7 @@
    {
     "where": "PDF pages 4 and 17, the pictures above the Figure 2 and Figure 21 captions",
     "prints": "Page 4: 'Fig. 2. Prototype iterations of main gear. a) 120 mm fan prototype with face mask filter, b) 120 mm fan prototype with ACAM filter, c) 40 mm fan with face mask filter, d) prototype with 4 equal fans in series, and e) prototype with a...'. Page 17: 'Fig. 21. Full assembly of powered and ergonomic personal respirator.'",
-    "conflict": "Both pages draw the same stored picture, object 650, 898 by 872 pixels. It is one photograph of a red full-face mask joined by blue tubing to a blue and yellow blower and filter unit, with no panels and no labels. The publisher's own files for the two figure numbers, gr2_lrg.jpg and gr21_lrg.jpg, are byte for byte the same file of 131,690 bytes; I downloaded both and the checksums match. No other picture in the article is repeated."
+    "conflict": "Both pages draw the same stored picture, object 650, 898 by 872 pixels. It is one photograph of a red full-face mask joined by blue tubing to a blue and yellow blower and filter unit, with no panels and no labels. The publisher's own files for the two figure numbers, gr2_lrg.jpg and gr21_lrg.jpg, are byte for byte the same file of 131,690 bytes; we downloaded both and the checksums match. No other picture in the article is repeated."
    },
    {
     "where": "Development section, the paragraph on filter and fan selection",
@@ -5783,21 +5783,21 @@
   "matters": 1,
   "checked": "22 December 2026",
   "refuted_check": false,
-  "plain": "In a meta-analysis letter, the row for the 1,590-patient cohort is in the wrong direction. Under 'severe patients' it prints 38/269 (14.1%) for hypertension. That is ICU admission among people with hypertension. Hypertension among severe patients was 88/254 (34.6%).",
-  "reader_note": "Do not quote the Guan row of Tables 1 to 3 as prevalence. Use the cohort paper's own Table 3. The direction of the pooled result does not change.",
+  "plain": "In a meta-analysis letter, the row for the 1,590-patient cohort is the wrong way round. Under 'severe patients' it prints 38/269 (14.1%) for hypertension. That is ICU admission among people with hypertension. Hypertension among severe patients was 88/254 (34.6%).",
+  "reader_note": "Do not quote the row for reference 7 in Tables 1 to 3 as prevalence. Use the cohort paper's own Table 3. The pooled result keeps its direction.",
   "proof": [
    {
-    "where": "Review (PMC7295548) Table 2, row Guan et al 2020 [7], column Severe patients",
+    "where": "Review (PMC7295548) Table 2, row for reference [7], column Severe patients",
     "prints": "38/269 (14.1%), beside 61/1,321 (4.6%) under Non-severe patients",
-    "conflict": "These are the Admission to ICU cells in Table 3 of the source cohort (PMC7098485): 38 of 269 people with hypertension and 61 of 1,321 without it. 269 is everybody with hypertension, not the number of severe patients."
+    "conflict": "These are the Admission to ICU cells in Table 3 of the source cohort (PMC7098485): 38 of 269 people with hypertension and 61 of 1,321 without it. 269 is everybody with hypertension, not the number of severe patients. In the other studies the two group sizes stay the same across Tables 1 to 3. Here they change from 130 to 269 to 59."
    },
    {
-    "where": "Review Table 1, row Guan et al 2020 [7]",
+    "where": "Review Table 1, row for reference [7]",
     "prints": "19/130 (14.6%) severe and 80/1,460 (5.5%) non-severe; all patients 30/1,590 (8.2%)",
     "conflict": "Source Table 3, Admission to ICU: 19/130 with diabetes, 80/1,460 without. The source has 130 people with diabetes, and 130/1,590 is 8.2%, so 30 is a dropped digit."
    },
    {
-    "where": "Review Table 3, row Guan et al 2020 [7]",
+    "where": "Review Table 3, row for reference [7]",
     "prints": "8/59 (13.6%) severe and 91/1,531 (5.9%) non-severe",
     "conflict": "Source Table 3, Admission to ICU: 8/59 with cardiovascular disease, 91/1,531 without."
    },
@@ -5807,11 +5807,11 @@
     "conflict": "The right entries can be worked out from this row. There were 254 severe and 1,336 non-severe patients. Diabetes 45/254 (17.7%) vs 85/1,336 (6.4%). Hypertension 88/254 (34.6%) vs 181/1,336 (13.5%). Cardiovascular disease 20/254 (7.9%) vs 39/1,336 (2.9%)."
    }
   ],
-  "innocent": "The review could have meant ICU admission as its marker of severity. That does not rescue the row, because the percentages would still be ICU admission by disease and not disease by ICU admission (hypertension would be 38/99, 38.4%, vs 231/1,491, 15.5%). The other eleven rows are the right way round. The reversal leaves this study's odds ratio unchanged, so the pooled result need not be wrong because of it.",
-  "ask": "Please correct the Guan et al row in Tables 1 to 3 so that it shows the prevalence of each disease among severe and non-severe patients (diabetes 45/254 vs 85/1,336, hypertension 88/254 vs 181/1,336, cardiovascular disease 20/254 vs 39/1,336), and correct 30/1,590 to 130/1,590.",
-  "known_already": "No. Europe PMC and Crossref list no notice, and the journal page shows none. A 2020 letter in the same journal (doi 10.14740/jocmr4328) comments on the review but only says that it gives no search strategy.",
+  "innocent": "The review could have meant ICU admission as its marker of severity. That does not rescue the row, because the percentages would still be ICU admission by disease and not disease by ICU admission (hypertension would be 38/99, 38.4%, vs 231/1,491, 15.5%). The other eleven studies are listed by severity as the headings say. The reversal leaves this study's odds ratio unchanged, so the pooled result need not be wrong because of it.",
+  "ask": "Please correct the row for reference 7 in Tables 1 to 3 so that it shows the prevalence of each disease among severe and non-severe patients (diabetes 45/254 vs 85/1,336, hypertension 88/254 vs 181/1,336, cardiovascular disease 20/254 vs 39/1,336), and correct 30/1,590 to 130/1,590.",
+  "known_already": "No. Europe PMC and Crossref list no notice, and the journal page shows none. A 2020 letter in the same journal (doi 10.14740/jocmr4328) comments on the review but only says that it gives no search strategy. PubPeer could not be reached from here.",
   "who_relies": "Ten citations in Europe PMC. Three later reviews repeat the pooled odds ratios (Cardiol Res 2020, Endocrine 2023, Biomolecules 2024). One cohort paper (J Hum Hypertens 2023) quotes the overall hypertension range of 9.6% to 40.8%. We found none that repeats the reversed row, and no guideline.",
-  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC7295548.1/PMC7295548.1.pdf, page 390, Table 2, row 'Guan et al, 2020 [7]' (38/269 and 61/1,321). Then open https://pmc-oa-opendata.s3.amazonaws.com/PMC7098485.1/PMC7098485.1.pdf, Table 3, Hypertension columns, rows 'Severity' (166/1321, 88/269) and 'Admission to ICU' (61/1321, 38/269).",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC7295548.1/PMC7295548.1.pdf, page 390, Table 2, the row ending in [7] (38/269 and 61/1,321). Then open https://pmc-oa-opendata.s3.amazonaws.com/PMC7098485.1/PMC7098485.1.pdf, Table 3, Hypertension columns, rows 'Severity' (166/1321, 88/269) and 'Admission to ICU' (61/1321, 38/269).",
   "papers": [
    {
     "doi": "10.14740/jocmr4218",
@@ -5858,7 +5858,7 @@
   ],
   "innocent": "A different patient set or time window for the total would be needed. The paper rules that out: the row is headed n = 75, both groups add to 75, and every other row adds up. No footnote explains it.",
   "ask": "Please correct the first row of Table 5-2 to 54/75 (72.0%) overall and 25/31 (80.6%) for the immunocompromised group, and correct 75.8% in the Results text.",
-  "known_already": "No. Europe PMC and Crossref list no correction, comment or update for this paper, and a title search for a corrigendum found nothing.",
+  "known_already": "No. Europe PMC and Crossref list no correction, comment or update for this paper, and a title search for a corrigendum found nothing. PubPeer could not be reached from here.",
   "who_relies": "None found. Europe PMC and Crossref both show 0 citations.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC11532281.1/PMC11532281.1.pdf, page 6. Table 5-2, first row: 31/75 (41.3), 25/31 (75.8), 29/44 (65.9), 0.162. Table 5-1 above it, first row: 6, 25, 15, 29.",
   "papers": [
@@ -5907,7 +5907,7 @@
   ],
   "innocent": "The total column could have been coded as below the cut-off on purpose. The row label and column heading rule that out, and no footnote says so. The group columns cannot be the reversed ones, because the medians in the text agree with them.",
   "ask": "Please correct the Table 1 totals to 61/86 (70.9%) for methemoglobin and 66/86 (76.7%) for carboxyhemoglobin. Please also check the direction of the Table 3 odds ratios for these two markers, sex and C-reactive protein, which are the inverse of the Table 1 counts.",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment, and the paper's own text does not mention it.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment, and the paper's own text does not mention it. PubPeer could not be reached from here.",
   "who_relies": "None found for these two markers. Europe PMC lists 14 citing papers, among them five meta-analyses about MR-proADM and other markers. In the four we could open, and in one narrative review, methemoglobin appears only in the titles of references. The paper's main result, on MR-proADM, is not affected (its odds ratio of 5.22 matches Table 1).",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8709066.1/PMC8709066.1.pdf. Page 5, Table 1 (Cont.), rows 'MetHb >= 1%' and 'COHb > 1.3%', first three columns, and section 3.2 below the table for the medians. Page 7, Table 3, rows 'COHb' and 'MetHb', and the last paragraph for 80.3%.",
   "papers": [
@@ -5956,7 +5956,7 @@
   ],
   "innocent": "The total column could describe different patients from the group columns. The matching denominators (35 + 10 = 45) and the odds ratio in Table 5 rule that out for the counts. The total column's medians may come from another version of the data; the paper does not say.",
   "ask": "Please correct the C-reactive protein totals in Table 3 to 28/45 (62.2%) below 4 mg/L and 17/45 (37.8%) at or above it, and recheck the whole Total column, including its medians.",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment. PubPeer could not be reached from here.",
   "who_relies": "None found. Two papers cite this one (Medicine 2024 and Biomedicines 2024). We found no use of these totals in the text around either citation, though one of the two cites it only within a range of references.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC9411742.1/PMC9411742.1.pdf, page 7, Table 3, last three rows (C-reactive protein). Add 23 + 5 and 12 + 5 and compare with 10/45 and 35/45.",
   "papers": [
@@ -6000,7 +6000,7 @@
   ],
   "innocent": "Some women with pneumonia would have to belong to neither group. The paper rules that out: the two groups make up all 249 women, and the text says no woman outside the admitted group had pneumonia.",
   "ask": "Please correct the overall cell for bilateral pneumonia in Table 2 to 3.2 (8/249). Please also correct the Abstract, which calls the higher preterm birth rate in admitted women significant, while the Discussion says it was not (15.6% vs 8.8%).",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment. PubPeer could not be reached from here.",
   "who_relies": "None found. Europe PMC and Crossref both show 0 citations.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC12295728.1/PMC12295728.1.pdf, page 7, Table 2, row 'Bilateral pneumonia': 10.0 (25/249), 0 (0/217), 25 (8/32).",
   "papers": [
@@ -6044,7 +6044,7 @@
   ],
   "innocent": "The matching counts are expected, because both papers describe the same cohort. That does not explain the wrong percentages or the P value of 0.003. The difference stays significant and in the same direction either way.",
   "ask": "To Frontiers in Immunology: please correct 45.9% to 39.3% in the diabetes row of Table 1. To Microorganisms: please correct 19% to 16% and P 0.003 to 0.009 in Table 1, and the Sex and IL-19 rows of Table 2.",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment for either paper.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment for either paper. PubPeer could not be reached from here.",
   "who_relies": "None found for diabetes. A meta-analysis (Clin Exp Med 2025) and a review by the same group (Front Cell Infect Microbiol 2024) use the 2023 paper for VEGF. The two papers citing the 2024 paper were not checked in full.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC10461055.1/PMC10461055.1.pdf, page 4, Table 1, rows Hypertension and Diabetes (45.9% twice). Then https://pmc-oa-opendata.s3.amazonaws.com/PMC11596914.1/PMC11596914.1.pdf, page 4, Table 1, row Diabetes (19%, 0.003). Work out 48/122 and 6/37.",
   "papers": [
@@ -6088,7 +6088,7 @@
   ],
   "innocent": "The two counts cover different periods, and this explains the conflict. Both patients died in hospital after day 28. What is left is a wrong time frame on the adverse events section, which should cover the hospital stay (up to 50 days).",
   "ask": "To the record holder (University of Chicago): please change the time frame of the adverse events section from 28 days to hospital discharge (up to 50 days), because both deaths happened after day 28.",
-  "known_already": "Partly. The paper gives the day of death and each patient's outcome, but we found nobody who had pointed out the registry label. A 2024 correction to the paper (J Intern Med 296:456) concerns an author's name only.",
+  "known_already": "Partly. The paper gives the day of death and each patient's outcome, but we found nobody who had pointed out the registry label. A 2024 correction to the paper (J Intern Med 296:456) concerns an author's name only. PubPeer could not be reached from here.",
   "who_relies": "Not known. ClinicalTrials.gov links four versions of the Cochrane living review of convalescent plasma to this record. We could not open their full text to see whether the count was used.",
   "sign_off": "Open https://clinicaltrials.gov/study/NCT04340050?tab=results. Look at Outcome 10 (0 deceased) and Adverse Events (28 days, all-cause mortality 2/10). Then open https://pmc.ncbi.nlm.nih.gov/articles/PMC7675325/ and read the last column of Table 3 for R3 and R6.",
   "papers": [],
@@ -6131,7 +6131,7 @@
   ],
   "innocent": "One of the 374 people is missing from the groups (they add to 373). That can explain a difference of one, as in the ICU row (42 vs 41), but not 267 vs 106 or 0 vs 29. Other totals in the table match their groups.",
   "ask": "Please correct the totals in Table 1 to diabetes 106 (28.4%) and solid cancer 29 (7.8%), and correct 71.4% in the Results text.",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment. PubPeer could not be reached from here.",
   "who_relies": "None found. Five citing papers are listed. In the four research papers we read the text around the citation and none uses the 71.4% figure. The fifth is an editorial about the journal.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC10772336.1/PMC10772336.1.pdf, page 4 (journal page 289), Table 1, rows 'Diabetes' and 'Solid cancer'. Add the four group counts in each row.",
   "papers": [
@@ -6180,7 +6180,7 @@
   ],
   "innocent": "A subgroup can overlap other columns, but it cannot hold more people than the whole cohort does in the same class. Weighting for non-response cannot change head counts. The run of numbers looks like a cell copied down a spreadsheet column. The other rows of the column (sex, comorbidity, severity) are sound and reproduce their P values.",
   "ask": "Please correct the persistent Long COVID column of Table 1 (all BMI rows, smoking and two vaccine doses). Please also correct the BMI class labels, which put the same people in different classes in Table 1 and Table S4.",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment. PubPeer could not be reached from here.",
   "who_relies": "Cited 18 times in Europe PMC. A meta-analysis of prospective cohorts (Biomedicines 2025, PMC12730990) includes the study, but uses its prevalence and names smoking as a risk factor in words. It does not pool the smoking or BMI counts. We did not check every other citing paper.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC11680455.1/PMC11680455.1.pdf, page 5, Table 1, column Persistent Long COVID, from 'BMI <18' to 'Number of vaccines 2'. For the BMI labels, open page 7 of the supplement (viruses-16-01955-s001.zip in the same folder), Table S4.",
   "papers": [
@@ -6213,30 +6213,30 @@
    },
    {
     "where": "Results 3.5 (page 10) and Methods 2.8.5 (page 6)",
-    "prints": "Pooled prevalence 'range 34.6-36.9%' whichever study is left out; 34.7% (26.9 to 42.5%) without the Wentz cohort, called 'similar'",
+    "prints": "Pooled prevalence 'range 34.6-36.9%' whichever study is left out; 34.7% (26.9 to 42.5%) without the cohort of 16,764 people (reference 19), called 'similar'",
     "conflict": "A pooled average has to sit within the range of its own leave-one-out results. 18.0% is about half of the lowest one."
    },
    {
     "where": "Figure 2, study points",
-    "prints": "13 of the 14 studies lie at 22% or higher (22 to 55%). Only one lies below 18% (Xie, 10%)",
+    "prints": "13 of the 14 studies lie at 22% or higher (22 to 55%). Only one lies below 18% (reference 14, 10%)",
     "conflict": "We read the points off the figure and pooled them with the sample sizes in Table 1, using the method the paper names (Freeman-Tukey, DerSimonian-Laird random effects). Result: 35.1%. Five other random-effects versions give 33.4% to 35.7%. Leaving out one study at a time gives 33.7% to 38.0%, close to the paper's own range."
    },
    {
     "where": "Results 3.3",
     "prints": "Follow-up 6 to 12 months 39.5%, over 12 months 32.2%. Fatigue alone 41.1%",
-    "conflict": "The overall figure cannot be below both follow-up groups. Having at least one symptom cannot be less than half as common as having fatigue."
+    "conflict": "The overall figure should lie between the two follow-up groups, not far below both. Having any symptom should be at least as common as having fatigue."
    },
    {
     "where": "Abstract and Results 3.3",
-    "prints": "I2 = 9.8% in the Abstract, 93% in the Results, and 'High heterogeneity (I2 > 90%)' later in the same Abstract",
+    "prints": "I2 (how much the studies differ) = 9.8% in the Abstract, 93% in the Results, and 'High heterogeneity (I2 > 90%)' later in the same Abstract",
     "conflict": "The two figures cannot both describe the 18.0% result."
    }
   ],
   "innocent": "If the largest study (441,583 people, 10%) were allowed to dominate, the result by the same method would fall to about 11%, not 18%. The paper says it used random effects, which stops that. The sample size text suggests that an older version of the analysis was partly updated when this study was added. That would explain the mix of numbers but does not make 18.0% right.",
   "ask": "Please recalculate the pooled prevalence and publish the number of cases and people used for each of the 14 studies. The leave-one-out range, the subgroups and a re-pooling of Figure 2 all point to about 35%, not 18.0%.",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment, and none of the nine citing papers we could open questions the figure.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment, and none of the nine citing papers we could open questions the figure. PubPeer could not be reached from here.",
   "who_relies": "Cited 15 times (Crossref) within a year. A 2026 review (Front Physiol, PMC13047745) states that 'the global prevalence of long COVID is 18.0%' from this paper. Another 2026 paper (Physiol Rep, PMC13623666) cites it for a range of 10% to 25%. No guideline found.",
-  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC12730990.1/PMC12730990.1.pdf. Page 8, Figure 2: pooled 18.0% with 13 of 14 points to its right. Page 10, section 3.5: 'range 34.6-36.9%'. Page 6, section 2.8.5: 34.7% without Wentz.",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC12730990.1/PMC12730990.1.pdf. Page 8, Figure 2: pooled 18.0% with 13 of 14 points to its right. Page 10, section 3.5: 'range 34.6-36.9%'. Page 6, section 2.8.5: 34.7% when reference 19 is left out.",
   "papers": [
    {
     "doi": "10.3390/biomedicines13122859",
@@ -6252,13 +6252,13 @@
  },
  {
   "id": "ST-124",
-  "title": "?",
+  "title": "54 of 70 COVID-19 samples are copies of three others",
   "status": "confirmed_reworded",
   "matters": 2,
   "checked": "22 December 2026",
   "refuted_check": false,
   "plain": "A gene network study says it used 70 COVID-19 samples. In its published expression table, the 54 columns for the second data source are copies of three samples from the first. Only 16 columns are distinct.",
-  "reader_note": "Do not reuse Supplementary Table 2. Treat the network results as resting on 16 COVID-19 samples, not 70, until the authors show the data for the other 54.",
+  "reader_note": "Do not reuse Supplementary Table 2. Treat the network results as resting on 16 COVID-19 samples, not 70, until the data for the other 54 are available.",
   "proof": [
    {
     "where": "Supplementary Table 2 (Table_2.xlsx), sheet COVID-19, first gene row, columns COVID_19_14, _17, _20",
@@ -6277,15 +6277,15 @@
    },
    {
     "where": "Results and Supplementary Table 4, module preservation scores (the main result)",
-    "prints": "Zsummary: salmon 24, green 43, magenta 25, brown 28, turquoise 7.4",
+    "prints": "Preservation score (Zsummary) by gene module: salmon 24, green 43, magenta 25, brown 28, turquoise 7.4",
     "conflict": "We recomputed the scores for all 21 modules with the method the paper names. The 16 distinct samples give 23.9, 40.0, 23.9, 24.7 and 6.4 (rank correlation with print 0.98 and 0.94 in two runs). The 70 columns as published give 9.3, 17.2, 8.1, 9.6 and 0.2. The printed scores fit 16 samples."
    }
   ],
-  "innocent": "The second source is a controlled-access archive, so the authors may not have been allowed to share those 54 samples and may have filled the columns. The file and the paper do not say so. The analysis itself seems not to have used the copied columns, because they do not reproduce the printed scores. Our recalculation is approximate and cannot prove which samples were used.",
+  "innocent": "The second source is a controlled-access archive, so the authors may not have been allowed to share those 54 samples. The file and the paper do not say so. The analysis itself seems not to have used the copied columns, because they do not reproduce the printed scores. Our recalculation is approximate and cannot prove which samples were used.",
   "ask": "Please supply the expression data for the 54 samples from EGAS00001004571, or a note that they cannot be shared, and state how many COVID-19 samples entered the module preservation analysis. The published table holds 16.",
-  "known_already": "No. The one published correction (Front Immunol 2025;16:1572273) changes an author affiliation only. We found no comment on the table.",
+  "known_already": "No. The one published correction (Front Immunol 2025;16:1572273) changes an author affiliation only. We found no comment on the table. PubPeer could not be reached from here.",
   "who_relies": "Cited 51 times in Europe PMC (60 in Crossref), mostly as background for candidate genes. Of the five citing papers we read, three take gene names from it (Comput Biol Med 2022, Front Cell Infect Microbiol 2023, Front Microbiol 2025). We found no reuse of the table and no guideline.",
-  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8714803.1/Table_2.xlsx, sheet COVID-19, row 3. Compare columns COVID_19_14, _17, _20 and _23 (steps of 0.00009), then any other row. Compare with 'n = 70' on page 4 of the paper.",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8714803.1/Table_2.xlsx, sheet COVID-19, row 3. Compare columns COVID_19_14, _17, _20 and _23 (steps of 0.00009), then any other row. Compare with '70 COVID-19 patients' on page 4 of the paper.",
   "papers": [
    {
     "doi": "10.3389/fimmu.2021.789317",
@@ -6301,7 +6301,7 @@
  },
  {
   "id": "ST-125",
-  "title": "?",
+  "title": "Read counts for 54 samples repeat the first 33 in order",
   "status": "confirmed_reworded",
   "matters": 1,
   "checked": "22 December 2026",
@@ -6327,7 +6327,7 @@
   ],
   "innocent": "A different counting unit or a sorting mistake could explain clean counts above raw counts. Neither explains exact copies in the same order or raw counts with decimals. A copying error while filling the spreadsheet fits all of it. This table is descriptive, so the network results do not depend on it directly.",
   "ask": "Please replace the read counts for the 54 samples from EGAS00001004571 in Supplementary Table 1 with the real ones. This belongs in the same request as Supplementary Table 2 (ST-124).",
-  "known_already": "No. The one published correction (Front Immunol 2025;16:1572273) changes an author affiliation only.",
+  "known_already": "No. The one published correction (Front Immunol 2025;16:1572273) changes an author affiliation only. PubPeer could not be reached from here.",
   "who_relies": "None found for this table. The paper itself is cited 51 times in Europe PMC, mostly for candidate genes.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8714803.1/Table_1.xlsx. In column Clean Reads, compare spreadsheet rows 36 to 45 with rows 23 to 32, and rows 46 to 65 with rows 3 to 22. In column Raw Reads, look at rows 54 to 56 (decimals).",
   "papers": [
@@ -6345,7 +6345,7 @@
  },
  {
   "id": "ST-126",
-  "title": "?",
+  "title": "Clean read counts are exactly 99% of raw counts in all 43 samples",
   "status": "confirmed_reworded",
   "matters": 0,
   "checked": "22 December 2026",
@@ -6371,7 +6371,7 @@
   ],
   "innocent": "The likely explanation is that the authors worked out these columns from an average retention rate and rounded mapping rates when they prepared the supplement. That accounts for all the numbers and does no harm to the results. The paper does not say that the values are estimates.",
   "ask": "Please give the measured clean and mapped read counts for each sample, or state in Supplementary Table 1 that these columns were calculated from average rates.",
-  "known_already": "No. The one published correction (Front Genet 2025;16:1572285) concerns an author affiliation only.",
+  "known_already": "No. The one published correction (Front Genet 2025;16:1572285) concerns an author affiliation only. PubPeer could not be reached from here.",
   "who_relies": "None found for these columns. The paper is cited 22 times in Europe PMC. We did not read the citing papers, because the columns feed no result.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8559434.1/Table1.xlsx. In an empty column enter =ROUND(C3*0.99,0), copy it down and compare with column D (Clean Reads).",
   "papers": [
@@ -6387,7 +6387,7 @@
     "title": "Differential Co-Expression Network Analysis Reveals Key Hub-High Traffic Genes as Potential Therapeutic Targets for COVID-19 Pandemic.",
     "journal": "Frontiers in immunology",
     "year": "2021",
-    "role": "in question"
+    "role": "source"
    }
   ],
   "trials": [],
@@ -6396,7 +6396,7 @@
  },
  {
   "id": "ST-127",
-  "title": "?",
+  "title": "One column was sorted alone, so 100 plant lines gain reads",
   "status": "confirmed_reworded",
   "matters": 0,
   "checked": "22 December 2026",
@@ -6412,7 +6412,7 @@
    {
     "where": "Same sheet, column Raw reads",
     "prints": "Values rise in every row from top to bottom",
-    "conflict": "The plants are not listed by read count and no other column is in order. If both columns are sorted, every clean count is 98.4% to 99.8% of its raw count, as expected."
+    "conflict": "The clean and mapped counts beside it do not rise in order. If both columns are sorted, every clean count is 98.4% to 99.8% of its raw count, as expected."
    },
    {
     "where": "Same file, sheet S5 (non-redundant reads for each accession) and the depth column of S1",
@@ -6422,7 +6422,7 @@
   ],
   "innocent": "One column sorted on its own in a spreadsheet explains everything. The totals and averages of all columns are correct, and the paper uses the raw counts only as a total. This is a harmless slip in a supplement.",
   "ask": "Please put the Raw reads column of Supplementary Table 1 back in accession order. It was sorted separately from the other columns.",
-  "known_already": "No. Europe PMC and Crossref list no correction or comment.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment. PubPeer could not be reached from here.",
   "who_relies": "None found. The paper is cited 6 times in Europe PMC (8 in Crossref), all plant research by title. We did not read the citing papers, because the column feeds no result.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8476912.1/Data_Sheet_1.xlsx, sheet S1. Scroll down column F (Raw reads): it only rises. Compare F5 (57,673,812) with G5 (76,978,730).",
   "papers": [
@@ -6440,7 +6440,7 @@
  },
  {
   "id": "ST-128",
-  "title": "?",
+  "title": "17 tests turned negative, though only 13 were positive to begin with",
   "status": "confirmed",
   "matters": 2,
   "checked": "22 December 2026",
@@ -6469,9 +6469,9 @@
     "conflict": "The registry shows a start on 24 July 2024, completion on 12 February 2025 and first submission on 24 June 2025, 132 days after completion. The registered outcome already contains the result ('RAT positivity dropped by 68%')."
    }
   ],
-  "innocent": "The word 'converting' could be loose wording for 'were negative'. The Abstract rules that out by saying 'from RAT-positive to RAT-negative'. A real fall in positive tests is possible, and the paper itself says dilution by the rinse cannot be excluded. 'Prospectively registered' may refer to the Saudi registration, whose date we could not check.",
+  "innocent": "The word 'converting' could be loose wording for 'were negative'. The Abstract rules that out by saying 'from RAT-positive to RAT-negative'. A real fall in positive tests is possible, and the paper itself says dilution by the rinse cannot be excluded. The Saudi registration may be earlier (we could not check its date), but the paper attaches the word 'prospectively' to ClinicalTrials.gov.",
   "ask": "Please correct the 68% conversion claim and p = 0.0016 in the Abstract and Discussion, and report the paired before and after antigen results with their own test. Please also say whether Table 2 or Table 3 has the right before and after headings, and correct 'prospectively registered'.",
-  "known_already": "No. The paper appeared in September 2026. Europe PMC and Crossref list no correction or comment.",
+  "known_already": "No. The paper appeared in September 2026. Europe PMC and Crossref list no correction or comment. PubPeer could not be reached from here.",
   "who_relies": "None found. Europe PMC and Crossref both show 0 citations.",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC13574574.1/PMC13574574.1.pdf. Page 1, Abstract, Results. Page 5, Table 2: RAT rows (13 and 11 before, 8 and 17 after). Page 4, Table 1, fourth row (10.00, 0.0016). Then compare the Error rows of Table 2 with Table 3 beside it.",
   "papers": [
