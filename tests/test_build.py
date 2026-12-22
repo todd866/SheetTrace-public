@@ -25,8 +25,19 @@ class PublicPages(unittest.TestCase):
                 self.assertTrue((build.HERE / "checks" / x["file"]).is_file(), r["id"])
             if r["lean"]:
                 self.assertIn(r["lean"]["covers"], build.proof(r["lean"]), r["id"])
+            if build.is_case(r):
+                self.assertTrue(all(r[k] for k in ("line", "reports", "people", "results", "holds", "not_settled")), r["id"])
             if build.holds(r):
                 self.assertTrue(r["proof"] and r["reader_note"], r["id"])
+
+    def test_repeated_people_come_first_and_only_once(self):
+        front = build.render()[build.ROOT / "README.md"]
+        new = [r["id"] for r in build.cases(self.rows)]
+        self.assertTrue(new)
+        self.assertEqual(re.findall(r"\]\(findings/(ST-\d{3})\.md\)", front)[: len(new)], new)
+        self.assertFalse(set(new) & set(re.findall(r"ST-\d{3}", build.top(self.rows))))
+        for i in new:
+            self.assertEqual(build.listing(self.rows).count(f"[{i}]"), 1)
 
     def test_every_proof_is_used_by_a_page(self):
         used = {r["lean"]["file"] for r in self.rows if r["lean"]}

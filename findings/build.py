@@ -25,6 +25,8 @@ GROUPS = [
     (0, "Real, but nothing changes for a reader"),
 ]
 OWN = {0: "a slip that changes nothing", 1: "wrong numbers, but its conclusion stands", 2: "changes a main result of this paper"}
+DATA = "Data that cannot be the patients the paper describes"
+WEIGHT = {2: "The main result falls, or these data cannot carry it", 1: "People or their data are counted twice, but the main result stands"}
 STATUS = {
     "confirmed": "holds",
     "confirmed_reworded": "holds, and this page was corrected",
@@ -42,6 +44,16 @@ def load():
 
 def holds(r):
     return r["status"] in HOLDS
+
+
+def is_case(r):
+    """A paper whose posted data were searched for repeated people, not one of the first 156 findings."""
+    return "people" in r
+
+
+def cases(rows):
+    """Worst first: their numbers follow that order."""
+    return [r for r in rows if is_case(r) and holds(r)]
 
 
 def ordered(rows):
@@ -82,6 +94,8 @@ def about(r, p):
 
 
 def who(r):
+    if is_case(r):
+        return "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot."
     text = "Found by one AI system (OpenAI's Codex) and checked against the source by another (Anthropic's Claude)."
     if r["refuted_check"]:
         text += " A further Claude check then tried to refute it, and it held." if holds(r) else " A further Claude check agreed that the paper is not at fault."
@@ -103,7 +117,27 @@ def proof(x):
     return f"[Machine-checked proof](../lean/{x['file']}#L{n}) ({x['covers']})"
 
 
+def case_page(r, rows):
+    out = [f"# {r['id']} · {r['title']}", "", f"**Two separate checks, {r['checked']}: {STATUS[r['status']]}.** {WEIGHT[r['matters']]}.", ""]
+    out += ["- " + paper_line(p) for p in r["papers"]]
+    out += ["", "## What the paper reports", "", r["reports"], "", "## What is wrong", "", r["plain"], ""]
+    out += [f"**People in the paper:** {r['people'][0]}. **People in the file:** {r['people'][1]}.", "", f"**What to do:** {r['reader_note']}", ""]
+    out += ["## The rows and columns that show it", "", "| Where | What it is given as | What it is |", "|---|---|---|"]
+    out += [f"| {cell(x['where'])} | {cell(x['prints'])} | {cell(x['conflict'])} |" for x in r["proof"]]
+    out += ["", "## The results with each person counted once", "", "| Result | As published | Each person once |", "|---|---|---|"]
+    out += [f"| {cell(x['what'])} | {cell(x['published'])} | {cell(x['once'])} |" for x in r["results"]]
+    out += ["", "## What holds", "", r["holds"], "", "## Could there be an ordinary explanation?", "", r["innocent"], ""]
+    out += ["## What is not settled", "", r["not_settled"], "", "## Corrections and use", ""]
+    out += [f"- Already corrected or reported: {r['known_already']}", f"- Used elsewhere: {r['who_relies']}"]
+    out += [f"- Another finding about the same paper: [{x['id']}]({x['id']}.md), {x['title']}" for x in related(r, rows)]
+    out += ["", "## See it in a spreadsheet", "", r["sign_off"], "", f"[Report a mistake in this page]({REPO}/issues/new)", ""]
+    out += ["*" + who(r) + " The cause is not known and nothing here implies intent.*", ""]
+    return "\n".join(out)
+
+
 def page(r, rows):
+    if is_case(r):
+        return case_page(r, rows)
     out = [f"# {r['id']} · {r['title']}", ""]
     level = dict(GROUPS)[r["matters"]]
     out.append(f"**Second check, {r['checked']}: {STATUS[r['status']]}.**" + (f" {level}." if holds(r) else ""))
@@ -141,9 +175,16 @@ def page(r, rows):
 
 
 def summary(rows):
+    new = cases(rows)
+    old = [r for r in rows if not is_case(r)]
+    text = f"In {len(new)} papers the posted data cannot be the patients the paper describes. Two separate checks agree on each, and in {sum(r['matters'] == 2 for r in new)} of them the main result falls or the data cannot carry it.\n\n" if new else ""
+    return text + first_summary(old)
+
+
+def first_summary(rows):
     n = lambda *names: sum(r["status"] in names for r in rows)
     held = n(*HOLDS)
-    text = f"{len(rows)} findings were checked again. {held} hold, though {n('confirmed_reworded')} of our own pages needed a correction."
+    text = f"{len(rows)} findings about printed numbers were checked again. {held} hold, though {n('confirmed_reworded')} of our own pages needed a correction."
     for count, words in (
         (n("not_an_error"), "turned out not to be errors in the paper"),
         (n("archive_copy"), "concern only the copy at PubMed Central, not the paper"),
@@ -156,13 +197,17 @@ def summary(rows):
 
 
 def listing(rows):
-    good = [r for r in rows if holds(r)]
+    good = [r for r in rows if holds(r) and not is_case(r)]
     out = [
         "# All findings, in order of consequence",
         "",
         summary(rows) + " These counts say nothing about how common such errors are, because the papers were not a random sample.",
         "",
     ]
+    if cases(rows):
+        out += [f"## {DATA} ({len(cases(rows))})", "", "Worst first, by how completely the paper falls.", "", "| | What is wrong | What to do |", "|---|---|---|"]
+        out += [f"| [{r['id']}]({r['id']}.md) | **{cell(r['title'])}.** {cell(r['plain'])} | {cell(r['reader_note'])} |" for r in cases(rows)]
+        out.append("")
     for level, name in GROUPS:
         some = [r for r in ordered(good) if r["matters"] == level]
         if some:
@@ -183,8 +228,12 @@ def listing(rows):
     return "\n".join(out)
 
 
+def data_list(rows):
+    return "\n".join(f"{n}. {r['line']} [{r['id']}](findings/{r['id']}.md)" for n, r in enumerate(cases(rows), 1))
+
+
 def top(rows):
-    some = [r for r in ordered(rows) if holds(r) and r["matters"] == 3]
+    some = [r for r in ordered(rows) if holds(r) and r["matters"] == 3 and not is_case(r)]
     out = ["| | What is wrong | What to do |", "|---|---|---|"]
     out += [f"| [{r['id']}](findings/{r['id']}.md) | **{cell(r['title'])}.** {cell(r['plain'])} | {cell(r['reader_note'])} |" for r in some]
     return "\n".join(out)
@@ -193,6 +242,8 @@ def top(rows):
 def public(r):
     keys = "id title status matters plain reader_note proof innocent known_already who_relies sign_off checked".split()
     d = {k: r[k] for k in keys}
+    if is_case(r):
+        d.update({k: r[k] for k in ("reports", "people", "results", "holds", "not_settled")})
     d.update(
         would_settle=r["ask"],
         dois=[p["doi"] for p in cited(r)],
@@ -221,7 +272,7 @@ def feeds(rows):
                 dict(
                     doi=p["doi"], finding_url=url, title=p.get("title", ""), journal=p.get("journal", ""), year=p.get("year", ""),
                     severity=p["matters"], review="two AI systems, no person yet", reviewed_on=r["checked"], source="SheetTrace",
-                    added="2026-12-21", repo_url=REPO, finding=about(r, p), card_markdown=f"[{r['id']}]({url}) · {r['title']}. {about(r, p)}",
+                    added="2026-12-22" if is_case(r) else "2026-12-21", repo_url=REPO, finding=about(r, p), card_markdown=f"[{r['id']}]({url}) · {r['title']}. {about(r, p)}",
                 )
             )
         targets = {}
@@ -250,7 +301,7 @@ def render():
     for r in rows:
         files[HERE / (r["id"] + ".md")] = page(r, rows)
     front = (ROOT / "README.md").read_text(encoding="utf8")
-    for tag, body in (("top", top(rows)), ("counts", summary(rows))):
+    for tag, body in (("data", data_list(rows)), ("top", top(rows)), ("counts", summary(rows))):
         front = re.sub(rf"(<!-- {tag} -->\n).*?(<!-- /{tag} -->)", lambda m: m[1] + body + "\n" + m[2], front, flags=re.S)
     files[ROOT / "README.md"] = front
     return files
