@@ -1,6 +1,8 @@
-"""ST-032. Aggregate checks of training membership. No individual output."""
+"""ST-032. Counts the patients that stand in both the training and the test file, then tests the model on patients it has not seen.
 
-import csv, io, json, statistics, sys
+Downloads four supplementary files and prints totals only. The forests need scikit-learn and take a minute or two."""
+
+import csv, io, math, statistics
 from hashlib import sha256
 from urllib.request import urlopen
 
@@ -76,63 +78,80 @@ def audit(raw, train, test):
     return out
 
 
-def validate(raw, train, test):
+def number(text):
+    """Gaps, and one CD4 value with two decimal points, count as missing."""
+    try:
+        return float(text)
+    except ValueError:
+        return math.nan
+
+
+def fair_test(raw):
+    """Twenty runs each of three designs: the paper's, every patient on one side only, and the same with the predictors chosen again."""
     import numpy as np
-    import sklearn
     from sklearn.ensemble import RandomForestClassifier
     from sklearn.metrics import roc_auc_score
     from sklearn.model_selection import StratifiedKFold
 
-    def model(seed):
-        return RandomForestClassifier(
-            n_estimators=300, max_features=1, random_state=seed, n_jobs=1
-        )
-
-    def metrics(y, scores):
-        z = scores >= 0.5
-        return dict(
-            auc=float(roc_auc_score(y, scores)),
-            sensitivity=float(z[y].mean()),
-            specificity=float((~z[~y]).mean()),
-            accuracy=float((z == y).mean()),
-            detected=int(z[y].sum()),
-        )
-
-    m = model(3100).fit(list(map(profile, train)), [r[11] == "death" for r in train])
-    supplied = metrics(
-        np.array([r[11] == "death" for r in test]),
-        m.predict_proba(list(map(profile, test)))[:, 1],
-    )
-    X = np.array(
-        [[float(r[i]) if r[i] not in ("", "NA") else np.nan for i in COLS] for r in raw]
-    )
+    every = np.array([[number(v) for v in r[1:-1]] for r in raw])
+    chosen = every[:, [i - 1 for i in COLS]]
     y = np.array([r[-1] == "death" for r in raw])
-    runs = []
-    for seed in range(3100, 3120):
-        scores = np.full(len(y), np.nan)
-        for j, (a, b) in enumerate(
-            StratifiedKFold(4, shuffle=True, random_state=seed).split(X, y)
-        ):
-            rng = np.random.default_rng(seed * 10 + j)
-            med = np.nanmedian(X[a], axis=0)
-            ix = np.r_[
-                a, rng.choice(a[y[a]], int((~y[a]).sum() - y[a].sum()), replace=True)
-            ]
-            if np.intersect1d(ix, b).size or y[b].sum() != 4:
-                raise ValueError("fold mismatch")
-            m = model(seed * 10 + j).fit(np.where(np.isnan(X[ix]), med, X[ix]), y[ix])
-            scores[b] = m.predict_proba(np.where(np.isnan(X[b]), med, X[b]))[:, 1]
-        runs.append(metrics(y, scores))
-    return dict(
-        sklearn=sklearn.__version__,
-        numpy=np.__version__,
-        supplied=supplied,
-        baseline=float((~y).mean()),
-        summary={
-            k: [f([r[k] for r in runs]) for f in (min, statistics.median, max)]
-            for k in runs[0]
-        },
-        runs=runs,
+    seeds = range(1, 21)
+
+    def forest(X, y, seed, trees=500, features=1):
+        return RandomForestClassifier(trees, max_features=features, random_state=seed).fit(X, y)
+
+    def fill(X, source):
+        return np.where(np.isnan(X), np.nanmedian(source, axis=0), X)
+
+    def copy_deaths(y, rng):
+        return np.r_[np.arange(len(y)), rng.choice(np.flatnonzero(y), (~y).sum() - y.sum())]
+
+    def copied_first(seed):
+        rng = np.random.default_rng(seed)
+        rows = copy_deaths(y, rng)
+        X, z = fill(chosen, chosen)[rows], y[rows]
+        test = np.r_[rng.permutation(np.flatnonzero(z))[:20], rng.permutation(np.flatnonzero(~z))[:20]]
+        train = np.setdiff1d(np.arange(len(z)), test)
+        return roc_auc_score(z[test], forest(X[train], z[train], seed).predict_proba(X[test])[:, 1])
+
+    def kept_apart(seed, X, choose):
+        scores = np.zeros(len(y))
+        for fold, (train, test) in enumerate(StratifiedKFold(4, shuffle=True, random_state=seed).split(X, y)):
+            rows = train[copy_deaths(y[train], np.random.default_rng(1000 * seed + fold))]
+            A, B = fill(X[rows], X[train]), fill(X[test], X[train])
+            if choose:
+                best = np.argsort(-forest(A, y[rows], seed, 300, "sqrt").feature_importances_)[:11]
+                A, B = A[:, best], B[:, best]
+            scores[test] = forest(A, y[rows], 7 * seed + fold).predict_proba(B)[:, 1]
+        return scores
+
+    def spread(aucs, d=2):
+        return f"AUC {statistics.median(aucs):.{d}f} ({min(aucs):.{d}f} to {max(aucs):.{d}f} in {len(aucs)} runs)"
+
+    yield "copies made before the split, as in the paper's code: " + spread([copied_first(seed) for seed in seeds], 3)
+    runs = [kept_apart(seed, chosen, False) for seed in seeds]
+    yield "every patient on one side only: " + spread([roc_auc_score(y, s) for s in runs])
+    # The paper's cut-off, 0.385 in Figure 2D, is a probability of survival.
+    for cut, name in ((0.5, "cut-off 0.5"), (1 - 0.385, "the paper's own cut-off"), (0.3, "cut-off 0.3")):
+        found, false = (statistics.median(int((s[group] >= cut).sum()) for s in runs) for group in (y, ~y))
+        yield f"  {name}: {found:g} of {y.sum()} deaths found and {false:g} false alarms among {(~y).sum()} survivors in the middle run"
+    yield "the same, predictors chosen again each time: " + spread([roc_auc_score(y, kept_apart(seed, every, True)) for seed in seeds])
+
+
+def ratios(raw, column, limit):
+    """Deaths at or above a limit against below it."""
+    high = [r[-1] == "death" for r in raw if number(r[column]) >= limit]
+    low = [r[-1] == "death" for r in raw if number(r[column]) < limit]
+    a, n, c, m = sum(high), len(high), sum(low), len(low)
+
+    def line(ratio, variance, d):
+        low, high = (ratio * math.exp(z * variance ** 0.5) for z in (-1.96, 1.96))
+        return f"{ratio:.{d}f} ({low:.{d}f} to {high:.{d}f})"
+
+    return (
+        f"{a} of {n} v {c} of {m} died, relative risk {line(a * m / (n * c), 1 / a - 1 / n + 1 / c - 1 / m, 2)}, "
+        f"odds ratio {line(a * (m - c) / (c * (n - a)), 1 / a + 1 / (n - a) + 1 / c + 1 / (m - c), 1)}"
     )
 
 
@@ -140,10 +159,14 @@ if __name__ == "__main__":
     raw, train, test = map(read, [4, 6, 7])
     code = fetch(9)
     out = audit(raw, train, test)
-    out["script_lines"] = {
-        s: code.count("\n", 0, code.index(s)) + 1
-        for s in ["na.roughfix(", "upSample(", "rfe(", "createDataPartition("]
-    }
-    if "--validate" in sys.argv:
-        out["validation"] = validate(raw, train, test)
-    print(json.dumps(out))
+    print(f"{len(raw)} patients, {len(train) + len(test)} rows: {len(train)} for training, {len(test)} for testing")
+    for label, name in (("death", "deaths"), ("survival", "survivors")):
+        x = out[label]
+        print(f"{name}: {x['train']} training rows from {x['train_unique']} patients, {x['test']} test rows from {x['test_unique']} patients; {x['seen']} test rows have the same 11 values as a training row")
+    print(f"AUC in the test file: {out['stored_auc']:.0%}")
+    lines = [code.count("\n", 0, code.index(s)) + 1 for s in ("upSample(", "createDataPartition(")]
+    print("R code: upSample in line {}, createDataPartition in line {}".format(*lines))
+    print("myoglobin 80 or more:", ratios(raw, 14, 80))
+    print("LDH 500 or more:", ratios(raw, 12, 500), flush=True)
+    for line in fair_test(raw):
+        print(line, flush=True)

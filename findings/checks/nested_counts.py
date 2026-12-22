@@ -1,4 +1,4 @@
-"""ST-097 to ST-099. Recover numerator sums and check binary univariate odds ratios."""
+"""ST-097 to ST-099. Add up the printed counts and check the univariate odds ratios against every whole number of deaths."""
 
 from fractions import Fraction
 from hashlib import sha256
@@ -44,34 +44,29 @@ def nums(row):
 
 def deaths(root):
     t = rows(root, 2)
-    cvd, diabetes, both, dc, dd, db = [nums(t[i][1:9]) for i in (6, 9, 12, 24, 27, 30)]
-    n = 318  # Results, page 1010
-    return dict(
-        cases=list(map(sum, (cvd, diabetes, both))),
-        deaths=list(map(sum, (dc, dd, db))),
-        union=sum(dc) + sum(dd) - sum(db),
-        required=sum(dc) + sum(dd) - n,
-        excess_by_age=[max(0, a - b) for a, b in zip(db, both)],
-        impossible_cells=[
-            i for i, (a, b, c) in enumerate(zip(dc, dd, db)) if c > min(a, b)
-        ],
-    )
+    groups = {
+        name: (nums(t[i][1:9]), nums(t[j][1:9]))
+        for name, i, j in (("cardiovascular disease", 6, 24), ("diabetes", 9, 27), ("both", 12, 30))
+    }
+    (_, heart), (_, sugar), (people, both) = groups.values()
+    alone = sum(heart) + sum(sugar)
+    print("ST-097. Deaths:", ", ".join(f"{sum(d)} with {name}" for name, (_, d) in groups.items()))
+    print(f"  so at least {alone - sum(both)} deaths; the paper reports 318")  # Results, page 1010
+    print(f"  to fit 318 deaths, at least {alone - 318} of the {sum(people)} patients with both would have had to die")
+    for name, (patients, dead) in groups.items():
+        more = [f"{d} of {n} at {band}" for band, n, d in zip(t[1], patients, dead) if d > n]
+        print(f"  more deaths than patients, {name}:", ", ".join(more))
 
 
 def duration(root):
     a, b, c = [rows(root, i) for i in (1, 2, 3)]
-    all_counts = nums([row[3] for row in a[3:9]])
-    infected = nums([row[5] for row in b[1:7]])
-    acute = nums([row[1] for row in b[1:7]])
-    both, short, long = [nums(c[i][1:7]) for i in (9, 21, 24)]
-    return dict(
-        cohort=all_counts,
-        infected=infected,
-        acute=acute,
-        joint=[both, short, long],
-        need_overlap=[max(0, x + y - z) for x, y, z in zip(short, long, both)],
-        complication_counts=nums(c[15][1:8]),
-    )
+    both, acute, chronic, died = [nums(c[i][1:7]) for i in (9, 21, 24, 27)]
+    print(f"ST-098. People with both illnesses: {sum(both)}")
+    print(f"  with acute long COVID {sum(acute)}, with chronic {sum(chronic)}, together {sum(acute + chronic)}")
+    print("  the same by age band:", ", ".join(f"{x + y} of {n}" for x, y, n in zip(acute, chronic, both)))
+    print(f"  deaths of people with both illnesses and COVID-19: {sum(died)} of 585 ({sum(died) / 585:.0%})")  # Results, page 3
+    print(f"  above 70: {nums(b[6][1:2])[0]} people with acute long COVID, {acute[5]} of them with both illnesses")
+    print(f"  age 20-29: {nums(a[3][3:])[0]} participants, {nums(b[1][5:])[0]} of them infected")
 
 
 def alloc(n, m, d):
@@ -124,27 +119,6 @@ def loss_grid(n, d, contrasts, limit=30):
     return possible
 
 
-def common_subsets(n, d, contrasts):
-    # Prune using the three smallest groups, then test each survivor.
-    ordered = sorted(contrasts, key=lambda c: c[1])
-    grid = loss_grid(n, d, ordered[:3], n - 1)
-    left = set.intersection(*grid.values())
-    trace = [("three smallest", len(left), min(left, default=None))]
-    for label, m, target, *_ in ordered[3:]:
-        if not left:
-            break
-        left = {
-            (k, j)
-            for k, j in left
-            if any(
-                matches(n - k, M, d - j, target)
-                for M in range(max(2, m - k), min(m, n - k - 2) + 1)
-            )
-        }
-        trace.append((label, len(left), min(left, default=None)))
-    return trace
-
-
 def crude(root):
     t, u, v = [rows(root, i) for i in (2, 3, 5)]
     n = sum(nums(u[2][1:9]))
@@ -158,23 +132,13 @@ def crude(root):
             key=lambda z: abs(z - Fraction(target)),
         )
         out.append((v[i][0], m, target, len(matches(n, m, d, target)), float(nearest)))
-    options = loss_grid(n, d, out)
-    common = set.intersection(*options.values())
-    return dict(
-        n=n,
-        deaths=d,
-        contrasts=out,
-        minimum_omitted={k: min(v, default=None) for k, v in options.items()},
-        first_common=min(common, default=None),
-        subset_trace=common_subsets(n, d, out),
-    )
+    omitted = {k: min(v)[0] for k, v in loss_grid(n, d, out).items()}
+    print(f"ST-099. {n} patients, {d} deaths. Table 4b, odds ratios for death against every possible number of deaths:")
+    for name, m, target, hits, near in out:
+        print(f"  {name}, {m} patients: printed {target}, nearest possible {near:.2f} (it fits only with at least {omitted[name]} left out)")
+    print(f"  rows that some number of deaths can give: {sum(hits > 0 for *_, hits, _ in out)} of {len(out)}")
 
 
 if __name__ == "__main__":
-    import json
-
-    print(
-        json.dumps(
-            [f(source(k)) for k, f in zip(FILES, (deaths, duration, crude))], indent=2
-        )
-    )
+    for k, show in zip(FILES, (deaths, duration, crude)):
+        show(source(k))

@@ -1,11 +1,10 @@
-"""Recompute selected published totals and compare equal margins in Table 1."""
+"""ST-006 to ST-008. Adds up the two groups in rows of three published baseline tables."""
 
 import hashlib
 import re
 from urllib.request import urlopen
 
 from defusedxml import ElementTree as ET
-from scipy.stats import chi2_contingency
 
 HASHES = {
     "PMC10704623": "c69c71823d057db55e023c3907dac61e51eec6491df27fc8146d502c1108dda0",
@@ -26,45 +25,27 @@ def tables(pmc):
     ]
 
 
-def check(row):
+def groups(row):
     total, a, b = [int(v.split()[0]) for v in row[1:4]]
-    if total == a + b:
-        raise ValueError("Recheck reported counts")
-    print(row[0], total, "reported vs", a + b, "summed")
-    return total, a, b
+    return f"{total} in all, {a} + {b} = {a + b} in the two groups"
 
 
 def run():
     t = tables("PMC12959602")[0]
-    check(t[35])
-    check(t[44])
-    for i, j in [(39, 40), (42, 45), (52, 70), (53, 69)]:
-        x, y = t[i], t[j]
-        if x[1:4] != y[1:4] or x[4] == y[4]:
-            raise ValueError("Check alignment")
-        a, b = [int(s.split()[0]) for s in x[2:4]]
-        p = chi2_contingency([[a, 137 - a], [b, 138 - b]], correction=False).pvalue
-        print(x[0], y[0], x[4], y[4], "Pearson with full denominators", round(p, 4))
+    for row in (t[35], t[44]):
+        print("ST-006. Table 1,", row[0] + ":", groups(row))
     first, second = tables("PMC9116967")[:2]
-    check(first[22])
-    idx = next(
-        i
-        for i, r in enumerate(second)
-        if "history of congestive heart failure" in r[0].lower()
-    )
-    print(
-        "Heart failure subgroup denominators",
-        [int(re.search(r"\((\d+)\)", s)[1]) for s in second[idx + 1][1:3]],
-    )
+    print("ST-007. Table 1,", first[22][0] + ":", groups(first[22]))
+    i = next(i for i, r in enumerate(second) if "history of congestive heart failure" in r[0].lower())
+    yes, no = [[int(re.search(r"\((\d+)\)", s)[1]) for s in r[1:3]] for r in second[i + 1 : i + 3]]
+    a, b = (f"{y} of {y + n} ({y / (y + n):.1%})" for y, n in zip(yes, no))
+    print(f"ST-007. Table 2, history of heart failure: {a} and {b}")
     t = tables("PMC10704623")[0]
-    check(t[18])
-    print(
-        "Discharge days 2–6, column sums",
-        [
-            sum(int(r[j + int(i == 0)].split()[0]) for i, r in enumerate(t[17:22]))
-            for j in (1, 2, 3)
-        ],
-    )
+    print("ST-008. Table 1, discharged on day 3:", groups(t[18]))
+    everyone, treated, placebo = [
+        sum(int(r[j + int(i == 0)].split()[0]) for i, r in enumerate(t[17:22])) for j in (1, 2, 3)
+    ]
+    print(f"ST-008. Table 1, days 2 to 6 added: {everyone} in all, {treated} treated, {placebo} placebo")
 
 
 if __name__ == "__main__":

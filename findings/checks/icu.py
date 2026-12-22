@@ -1,4 +1,4 @@
-"""ST-012. Exact identification sets for rounded diagnostic percentages."""
+"""ST-012. Two papers print the same table on how well blood tests predict death. Which group of patients does it fit?"""
 
 import hashlib
 import re
@@ -17,6 +17,7 @@ SOURCES = [
         "16714372f1b3ed40b8359762ef8ba0f438aa2b4981205b4e4f457e45da92e0c7",
     ),
 ]
+NAMES = "ferritin on admission", "D-dimer on admission", "LDH on admission", "peak ferritin", "peak D-dimer"
 # Numeric tokens in table order. Inequality symbols on p-values checked visually.
 ROWS = [
     "0.624 0.001 0.552 0.695 1297.5 50.7 65.7 68.47 47.89 56.92",
@@ -47,7 +48,6 @@ def verify(pmc, page, digest):
         values = values.replace(wrapped, row)
     if " ".join(ROWS) not in values:
         raise ValueError("Check PDF layout")
-    print(pmc, page, "verified six numeric sequences")
 
 
 def fits(s, x, n):
@@ -76,23 +76,11 @@ def reconstruct(ppv, npv, accuracy, limit):
 
 
 def analyse():
-    deaths, discharges = set(range(1, 152)), set(range(1, 107))
-    for row in ROWS[:5]:
-        se, sp, ppv, npv, acc = row.split()[-5:]
-        cells = list(reconstruct(ppv, npv, acc, 257))
-        joint = [
-            (a, b, c, d)
-            for a, b, c, d in cells
-            if fits(se, a, a + b) and fits(sp, d, c + d)
-        ]
-        deaths.intersection_update(n for n, _ in candidates(se, 151))
-        discharges.intersection_update(n for n, _ in candidates(sp, 106))
-        print(row.split()[4], "TP FN FP TN", cells, "all five", joint)
-    print(
-        "Common outcome denominators from sensitivity and specificity only",
-        deaths,
-        discharges,
-    )
+    print(f"Table 8 of the 2024 paper and Table 5 of the 2025 paper: the same {len(' '.join(ROWS).split())} numbers")
+    print("Deaths and survivors that give the printed predictive values and accuracy, among all groups of up to 257 patients:")
+    for name, row in zip(NAMES, ROWS):
+        fit = {(a + b, c + d) for a, b, c, d in reconstruct(*row.split()[-3:], 257)}
+        print(f"  {name}: only", " or ".join(f"{dead} deaths and {alive} survivors" for dead, alive in fit))
 
 
 if __name__ == "__main__":

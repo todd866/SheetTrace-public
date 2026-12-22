@@ -1,12 +1,10 @@
-"""Check registry marginals and construct compatible examples, without patient data."""
+"""ST-023. Reads the posted results of NCT04870606 from ClinicalTrials.gov: counts and group means only."""
 
-from hashlib import sha256
+from math import erfc, sqrt
 from urllib.request import urlopen
 import json
-from math import hypot
 
 API = "https://clinicaltrials.gov/api/v2/studies/NCT04870606"
-PLAN = "https://cdn.clinicaltrials.gov/large-docs/06/NCT04870606/SAP_001.pdf"
 
 
 def verify(s):
@@ -54,37 +52,20 @@ def verify(s):
     return viral
 
 
-def compatible_days(viral):
-    from scipy.stats import t
-
-    df = 4 / (1 / 276 + 1 / 271)
-    for cl in viral["classes"]:
-        m = cl["categories"][0]["measurements"]
-        se = float(m[0]["spread"])
-        if se != float(m[1]["spread"]):
-            continue
-        gap = t.isf(0.0038 / 2, df) * hypot(se, se)
-        mid = sum(float(x["value"]) for x in m) / 2
-        proposed = [mid - gap / 2, mid + gap / 2]
-        if all(
-            round(y, 1) == float(x["value"])
-            and round(se, len(x["spread"].split(".")[1])) == float(x["spread"])
-            for x, y in zip(m, proposed)
-        ):
-            yield (
-                cl["title"],
-                proposed,
-                2 * t.sf(abs(proposed[0] - proposed[1]) / hypot(se, se), df),
-            )
+def report(viral):
+    # Chi-square test on 4 of 365 against 8 of 365: 12 events in 730 people, 718 without one.
+    p = erfc(sqrt(730 * (4 * 365 - 8 * 365) ** 2 / (2 * 365 * 365 * 12 * 718))) / 2
+    days = [c["categories"][0]["measurements"] for c in viral["classes"]]
+    gaps = [abs(float(x["value"]) - float(y["value"])) for x, y in days]
+    return [
+        f"all treated: 4 of 365 on the drug and 8 of 365 on placebo had an event, one-sided p = {p:.2f}",
+        "treated for more than seven days: 348 of 348 and 339 of 345 had none",
+        f"left out of that group: {730 - 348 - 345} of 730 people, with {4 + 8 - (345 - 339)} of the 12 events",
+        f"differences: {100 * (348 / 348 - 339 / 345):.1f} and {100 * (8 - 4) / 365:.1f} percentage points,"
+        f" {min(gaps):.1f} to {max(gaps):.1f} log10 for viral load. The registry prints 0.025 for all three",
+    ]
 
 
 if __name__ == "__main__":
-    with urlopen(PLAN, timeout=30) as response:
-        assert (
-            sha256(response.read()).hexdigest()
-            == "acf99fbb5c2314baed43b1b02a6dc986863601eee5bc5dddf3645919db86ff63"
-        )
     with urlopen(API, timeout=30) as response:
-        examples = list(compatible_days(verify(json.load(response))))
-    assert {x[0] for x in examples} == {"Days28", "Days 3"}
-    print(examples)
+        print(*report(verify(json.load(response))), sep="\n")

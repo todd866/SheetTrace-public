@@ -53,7 +53,7 @@ def analyse(regression=False, certificate=False):
     margins = [single(row,1) for row in COMPONENT]
     twice = sum(a*(b+2*sum(t for _,t in hist[:i])) for i,(a,b) in enumerate(hist))
     out = dict(hist=hist,margins=margins,auc=twice/(2*204*268),score_bits=info(hist))
-    lean = (Path(__file__).resolve().parents[2]/'Score.lean').read_text()
+    lean = (Path(__file__).resolve().parents[2]/"lean"/"Score.lean").read_text()
     pair = []
     for name in ('highError','lowError','commonA','commonB'):
         block = lean.split('def '+name+' : List Cell := [')[1].split(']')[0]
