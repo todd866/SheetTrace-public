@@ -2267,6 +2267,426 @@
    "target": [
     "https://doi.org/10.3389/fimmu.2023.1045009"
    ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-157.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 'COPD' column is the survey's thyroid question, the same for 4,274 of 4,274 people. The 'serum zinc' column is zinc in single foods. The 67,502 participants are 4,274 people, one row per food eaten. With each person counted once, zinc shows no protection. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-157.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1097/MD.0000000000043340"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-158.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "All 72 control patients have the sodium of the patient 76 rows higher, in the other arm, minus 0.5, the chloride minus 1.1 and the day-1 white cells minus 0.2. Ten more blood columns follow the same rule in 49 to 72 of the 72. So the blood comparison between the arms is not a comparison of two groups. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-158.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12894-024-01577-7"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-159.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "All 31 healthy controls repeat stroke or mini-stroke (TIA) patients in the same file, with the same height and cholesterol and other values shifted by fixed amounts. The study has no separate control group. The file also gives an AUC of 0.96, not the printed 0.818. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-159.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7717/peerj.14440"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-160.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper describes 45 women, 15 in each of three posture groups. The file holds 22. One group is 3 women repeated to make 15, another is 5 women repeated to make 15. With each woman counted once, none of the muscle differences or links with pelvic tilt is significant. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-160.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0312480"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-161.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0, P=0.18. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-161.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0313176"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-162.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 70 analysed men are 35, each entered twice, and the 18 deaths are 9. With each man counted once, the statin no longer changes LDL (P=0.06), total cholesterol (0.12 to 0.13), HMG-CoA reductase (0.05 to 0.06) or EGFR (0.12 to 0.14) significantly. The triglyceride result just holds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-162.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0278282"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-163.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 412 patients are 174 to 178 people. Most repeats are metformin users, entered up to 13 times with the same blood results and a different B12 intake. The headline odds ratio for B12 deficiency on metformin, 4.72 (P=0.036), is 4.30 with each person counted once (0.89 to 20.8, P=0.10). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-163.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0204420"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-164.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The last 48 of the 123 patients have the same reason for ventilation, albumin, coma score, cough strength and secretions as the first 48, in the same order. Their ages, blood counts and days on the ventilator differ. Oxygen and pressure settings repeat down the sheet at fixed steps too. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-164.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0277915"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-165.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In six laboratory columns, long runs of results repeat in the same order under different patients. For triglycerides, 143 of 223 patients carry a run already used higher up, the longest 49 patients long. Each column repeats at different places, so these cannot be the patients' own results. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-165.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fendo.2025.1473517"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-166.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight, age, body fat and diet all rise from the first row to the last, so a row does not look like one woman. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-166.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fpubh.2025.1589036"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-167.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper finds no difference between patients and healthy controls. Its own table shows a central choroid of 219 against 305 um with P=0.213; those numbers give P below 0.001. One patient's two eyes also reappear as a healthy control, with a new ID and an age 7 years lower. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-167.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0260241"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-168.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The study tests whether patients answer an arthritis questionnaire the same way a week later. In the file 175 of 195 second-round rows have exactly the 20 answers of a first-round row. The 208 patients are 167, and 117 of the 208 rows in this study of men are marked female. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-168.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7717/peerj.18122"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-169.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Before surgery, 165 of 259 disability scores equal the score exactly 147 rows higher; chance would give about 10 to 12. Leg pain repeats at the same step, hospital bills at 95 rows and other columns at other steps. Separate patients cannot give this. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-169.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s13018-025-05792-2"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-170.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 300 women are about 182 to 193. At least four are in both arms. In some repeated women the main outcome, infected urine, changes between copies. With each woman counted once, infections are 1 against 3 rather than 5 against 9. Neither difference is significant. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-170.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1177/17455065211060637"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-171.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The file has at most 31 or 32 different people, not 39. Five of the 13 controls are exact copies of other controls. One person's results appear in both exercise arms. One starting record is used twice: in the exercise arm with fitness rising and in the control arm with it falling. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-171.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0326026"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-172.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 'before' readings of two back muscles are copied between patients and across both arms. Among 32 patients there are only 13 different sets for multifidus and 17 for erector spinae. The reported gains in these muscles start from the copied numbers. Pain and disability are not affected. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-172.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7717/peerj.18390"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-173.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 1,300 newborns are 716 to 741. Whole blocks of babies, the longest 150, are repeated in the same order with new serial numbers. With each baby counted once, the finding that girls get fewer off-label drugs is no longer significant (P=0.03 becomes 0.12 to 0.22). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-173.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12887-018-1211-y"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-174.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 1,745 pupils are 1,517. In three schools the pupils were entered twice, 228 extra rows, 199 of them in the health-promoting group. With each pupil counted once, the difference in grades goes from P=0.03 to P=0.16. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-174.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7717/peerj.13041"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-175.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The last 73 of the 250 stroke patients repeat earlier ones, 43 of them with one to three fields changed. In nine, a patient who died in the first row is discharged in the copy. That leaves at most 177. The link between stomach acid drugs and death (P=0.041) goes (0.07 to 0.24). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-175.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0295208"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-176.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The survey reports 255 tuberculosis patients. Rows 183 to 255 are all copies of earlier patients with new serial numbers, so there are 182. With each patient counted once, one of the five published factors, being underweight, disappears (odds ratio 1.74, P=0.045, becomes 1.29, P=0.43). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-176.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0255327"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-177.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract says postnatal visits were more frequent with the phone programme, 79.6% against 54.8%. The paper's Table 5 and the data file show the reverse: 79.6% is the control group. Separately, the last 27 of the 743 women repeat earlier women's household data. The care score result holds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-177.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1093/inthealth/ihae080"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-178.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The last 31 of the 209 patients repeat earlier patients: the same height, and the same weight and BMI at all five time points. In 30 of them the age is changed by a year or two, and in most the hospital bill is changed too. That leaves 172 to 178 patients. The paper's conclusion holds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-178.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1097/MD.0000000000040025"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-179.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 17,874 patients are 15,671. 2,203 hospital stays are in the file twice, and most have a different blood pressure in each copy. In 889 pairs the copies disagree on atrial fibrillation, and in 471 they fall in different blood pressure groups. The main pattern holds with each patient counted once. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-179.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2022.1060612"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-180.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper counts 717 operations in 660 patients. The last 86 rows of the file are second copies of earlier operations, which leaves 631 in 579 patients. The rate of re-narrowing goes from 2.8% to 3.2%, and the higher risk in women just holds (P=0.03 becomes 0.04). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-180.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0244544"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-181.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In this CPR trial the group that had the feedback device in both training and testing is reported as 32 people. It is 16 people entered twice, so the file holds 121 people, not 137. With each person counted once, the device used during the test still gives better compressions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-181.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s13019-024-02669-z"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-182.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The last 27 of the 764 women repeat 27 earlier women's household details and wealth score, in the same order under new codes. Their contraceptive use differs in 13 of the 27. The main result holds without them: about 51% used contraception with the phone programme and 38% without. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-182.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0310124"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-183.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Between 21 and 39 of the 500 women repeat another woman's whole interview under a new code. In some of the pairs the HPV result differs between the copies. The overall rate hardly moves: 37.2% becomes 37.3% to 37.6%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-183.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1177/10732748221094721"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-184.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "27 of the 819 patients are in the file twice, which leaves 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-184.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0275101"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-185.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "At least 24 of the 500 patients are copies of others, which leaves about 476. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-185.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0212976"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-186.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Patients 52 to 89 have the same ages, to one decimal, and the same sex as patients 1 to 38, in the same order. Everything else about them differs. The table comparing the two arms at the start used these ages. The infection results do not use age or sex. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-186.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0184859"
+   ]
   }
  ]
 }

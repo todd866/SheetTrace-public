@@ -9970,5 +9970,2200 @@
   ],
   "lean": null,
   "anonymous": false
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data workbook. Sheet1 and Sheet2 together have 67,502 data rows.\n2. Remove duplicates on the column SEQN.1 alone, over both sheets: 4,274 remain.\n3. Filter on any one SEQN.1 value and look at the zinc column, which changes from row to row.\n4. Download MCQ_L from the NHANES 2021 to 2023 questionnaire data on the CDC website. Look up each SEQN and compare MCQ160M with the COPD column: they agree for every person. Compare MCQ160P too: it does not.",
+  "id": "ST-157",
+  "matters": 2,
+  "title": "The COPD column in a zinc and COPD study is a thyroid question",
+  "line": "A paper saying zinc protects against the lung disease COPD used the answer to a thyroid question as COPD, zinc in single foods as blood zinc, and 4,274 people as 67,502.",
+  "plain": "The 'COPD' column is the survey's thyroid question, the same for 4,274 of 4,274 people. The 'serum zinc' column is zinc in single foods. The 67,502 participants are 4,274 people, one row per food eaten. With each person counted once, zinc shows no protection.",
+  "reader_note": "Do not cite this paper for zinc and COPD. Its survey analysis contains neither COPD nor blood zinc. The genetic part uses other data and was not checked.",
+  "reports": "In 67,502 participants of the US survey NHANES, higher serum zinc went with less COPD: odds ratio 0.824 (0.769 to 0.882) for the highest against the lowest quarter. It calls this robust evidence that zinc protects.",
+  "people": [
+   "67,502 participants, 10,405 with COPD",
+   "4,274 people, up to 40 rows each"
+  ],
+  "proof": [
+   {
+    "where": "Column outcome.COPD_discrete, against the survey's public file MCQ_L (NHANES 2021 to 2023)",
+    "prints": "641 people marked as having COPD.",
+    "conflict": "It equals question MCQ160m, \"ever told you had thyroid problem\", for 4,274 of 4,274 people. The COPD question is MCQ160p, and 338 of the same people answered yes to it."
+   },
+   {
+    "where": "Column exposure.Zinc_continuous, against the public file DR2IFF_L",
+    "prints": "Called serum zinc, in ug/dL.",
+    "conflict": "It equals the zinc in one food eaten on the second diet day (DR2IZINC) in 67,502 of 67,502 rows. The median is 0.14, far too low for zinc in blood."
+   },
+   {
+    "where": "Sheet1 (33,750 rows) and Sheet2 (33,752 rows), column SEQN.1",
+    "prints": "67,502 rows, the number of participants in the paper.",
+    "conflict": "SEQN is the survey number of a person. There are 4,274 different ones, about 16 rows each. Between the rows of one person the zinc value changes, because each row is a food."
+   }
+  ],
+  "results": [
+   {
+    "what": "Highest against lowest quarter of zinc",
+    "published": "OR 0.824 (0.769 to 0.882)",
+    "once": "OR 1.21 (0.93 to 1.58), P=0.15, using total zinc for the day and the same adjustments. The outcome is still the thyroid question."
+   },
+   {
+    "what": "People aged 65 or under, per unit of zinc",
+    "published": "OR 0.963, P=0.003",
+    "once": "OR 1.00, P=0.93"
+   },
+   {
+    "what": "Smokers, per unit of zinc",
+    "published": "OR 0.965, P=0.023",
+    "once": "OR 1.00, P=0.82"
+   }
+  ],
+  "holds": "Nothing in the survey analysis. One check put in the real COPD question and found no clear link: adjusted odds ratio 0.965 (0.69 to 1.35).",
+  "innocent": "A diet file with one row per food was joined to the survey answers, and the wrong question number was picked for COPD. The file fits that. The rows were still reported as participants, and the thyroid answers as COPD.",
+  "not_settled": "The genetic analysis (Mendelian randomisation) uses other data and was not checked. The recalculations are unweighted. The thyroid match was found by one of the two checks and then confirmed directly against the public survey file.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "No citations in Europe PMC or Crossref.",
+  "papers": [
+   {
+    "doi": "10.1097/MD.0000000000043340",
+    "title": "Zinc as a protective factor against COPD: Insights from observational and Mendelian randomization analyses",
+    "journal": "Medicine",
+    "year": "2025",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and its supplementary data.\n2. In an empty column beside row 78, subtract the sodium in row 2 from the sodium in row 78, and fill down to row 149. Every answer is -0.5.\n3. Do the same for chloride (-1.1) and day-1 white cells (-0.2).\n4. Do the same for day-1 sodium: +1.3 in all but four rows.",
+  "id": "ST-158",
+  "matters": 2,
+  "title": "One arm's blood results are the other arm's plus a fixed number",
+  "line": "In a trial of bowel preparation before surgery, the 72 control patients' blood results are the other arm's results with a fixed number added to each column.",
+  "plain": "All 72 control patients have the sodium of the patient 76 rows higher, in the other arm, minus 0.5, the chloride minus 1.1 and the day-1 white cells minus 0.2. Ten more blood columns follow the same rule in 49 to 72 of the 72. So the blood comparison between the arms is not a comparison of two groups.",
+  "reader_note": "Do not use the electrolyte or other blood results of this trial, and do not pool it. They cannot show whether bowel preparation disturbs electrolytes.",
+  "reports": "In 148 older patients having robotic surgery for urological tumours, electrolyte disorders were more common after bowel preparation: 42.1% against 19.4%, P=0.003.",
+  "people": [
+   "148 patients, 76 and 72",
+   "148 rows, but at most 76 separate sets of blood results"
+  ],
+  "proof": [
+   {
+    "where": "Supplementary data sheet: rows 78 to 149 (control) against rows 2 to 73 (bowel preparation), 76 rows apart",
+    "prints": "Sodium, chloride, day-1 white cells and day-1 neutrophil percentage for 72 control patients.",
+    "conflict": "Each equals the value 76 rows higher minus 0.5, 1.1, 0.2 and 2.3, in 72 of 72 rows."
+   },
+   {
+    "where": "The same rows, other blood columns",
+    "prints": "Potassium, day-1 sodium, day-1 potassium and day-1 chloride.",
+    "conflict": "The same rule: -0.09 in 69 of 72 rows, +1.3 in 68, +0.04 in 69 and +0.3 in 66. Neutrophil percentage, prealbumin and albumin columns follow it too, in 49 to 69 of 72."
+   },
+   {
+    "where": "Age, sex, disease and other illnesses in the same pairs",
+    "prints": "Different between the paired patients.",
+    "conflict": "So these are not the same patients entered twice. The shifted blood results stand beside other patients' descriptions."
+   }
+  ],
+  "results": [
+   {
+    "what": "Electrolyte disorder",
+    "published": "42.1% against 19.4%, P=0.003",
+    "once": "Cannot be worked out: the control arm has no blood results of its own."
+   },
+   {
+    "what": "Day-1 sodium",
+    "published": "139.30 against 140.75, P=0.001",
+    "once": "The gap between the arms is the added 1.3, in 68 of 72 rows."
+   },
+   {
+    "what": "Day-1 potassium",
+    "published": "3.88 against 4.11, P<0.001",
+    "once": "The posted file gives P=0.36 even before the copying is considered."
+   }
+  ],
+  "holds": "Nothing about the blood results. Age, sex and disease are not copied in this way.",
+  "innocent": "It is not the same patients entered twice, because age, sex and disease differ. It is not a change of unit, because the shift is an addition and differs from column to column. Matching patients between arms cannot give the same difference 72 times. We found no ordinary cause that fits.",
+  "not_settled": "Which arm, if either, holds the measured values. The two checks count the electrolyte disorders in the bowel preparation arm differently: 32 of 76 in one, as printed, and 28 of 76 in the other. The posted file also disagrees with the paper on day-1 chloride (P=0.31 against P<0.001).",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited once in Europe PMC and once in Crossref.",
+  "papers": [
+   {
+    "doi": "10.1186/s12894-024-01577-7",
+    "title": "Prospective study on the effects of mechanical bowel preparation under the enhanced recovery after surgery concept on electrolyte disturbances and functional recovery after robotic surgery for urologic tumors in older adults",
+    "journal": "BMC Urology",
+    "year": "2024",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its raw data. Use the sheet 'AIS, TIA, and PE'.\n2. Put height and LDL-C from rows 137 to 162 beside rows 163 to 188. They are identical all the way down.\n3. Subtract IL-6 in rows 149 to 162 from rows 175 to 188. Every answer is -1.5.\n4. Average S100A1 for the controls and compare it with the abstract. It is 45 lower.",
+  "id": "ST-159",
+  "matters": 2,
+  "title": "The healthy controls of a stroke blood test are copied patient rows",
+  "line": "In a study of a blood test for stroke, all 31 healthy controls are altered copies of stroke or mini-stroke patients in the same file, so there is no healthy group to compare with.",
+  "plain": "All 31 healthy controls repeat stroke or mini-stroke (TIA) patients in the same file, with the same height and cholesterol and other values shifted by fixed amounts. The study has no separate control group. The file also gives an AUC of 0.96, not the printed 0.818.",
+  "reader_note": "Do not use S100A1 as a test for stroke on this evidence, and do not quote either AUC. The comparison group is not separate people.",
+  "reports": "In 141 stroke patients, 20 patients with TIA and 31 healthy controls, the blood protein S100A1 was highest in stroke (230.96 against 185.85 and 181.47). It detected stroke with an AUC of 0.818.",
+  "people": [
+   "192 people: 141 stroke, 20 TIA, 31 controls",
+   "about 133 to 140 separate people, none of them a separate control"
+  ],
+  "proof": [
+   {
+    "where": "Rows 163 to 188 (26 controls) against rows 137 to 162 (6 stroke and 20 TIA patients)",
+    "prints": "Different people in different groups.",
+    "conflict": "Height and LDL cholesterol are the same in 26 of 26 pairs, HDL in 25, total cholesterol in 21, neutrophils in 20."
+   },
+   {
+    "where": "Rows 175 to 188 against rows 149 to 162, 14 pairs",
+    "prints": "Different values of IL-6, NF-kB, glucose, triglycerides and diastolic pressure.",
+    "conflict": "Each differs by one fixed amount in all 14 pairs: IL-6 by 1.5, NF-kB by 0.48, glucose by 0.7, triglycerides by 0.3 and diastolic pressure by 5."
+   },
+   {
+    "where": "Rows 189 to 193 against rows 2 to 6",
+    "prints": "The other five controls.",
+    "conflict": "The first five stroke patients, with the same height, white cells, total cholesterol and LDL. S100A1 is 70 to 100 lower in the copies (one check, seen again in the file)."
+   },
+   {
+    "where": "Mean S100A1, paper against file",
+    "prints": "TIA 185.85, controls 181.47.",
+    "conflict": "The file gives 140.85 and 136.47, both 45 lower. The stroke mean, 230.96, agrees."
+   }
+  ],
+  "results": [
+   {
+    "what": "S100A1, stroke against controls",
+    "published": "230.96 against 181.47, P<0.001",
+    "once": "No comparison is left, because no control is a separate person."
+   },
+   {
+    "what": "AUC for stroke",
+    "published": "0.818",
+    "once": "The posted file, copies included, gives 0.96."
+   },
+   {
+    "what": "S100A1 and size of the stroke",
+    "published": "r 0.259, P=0.002",
+    "once": "r 0.277, P=0.001 in 130 stroke patients (one check)"
+   }
+  ],
+  "holds": "The link between S100A1 and the size of the stroke, which uses stroke patients only.",
+  "innocent": "Matching controls to patients does not give the same cholesterol to two decimals. A repeated measurement does not fit either, since the controls are described as other people. Chance is ruled out by the fixed differences over 14 rows in a row. We found no ordinary cause that fits.",
+  "not_settled": "How many TIA patients are separate people: one check finds 3 of 20. Why the printed means and AUC differ from the posted file.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 7 times in Europe PMC, including one 2026 review.",
+  "papers": [
+   {
+    "doi": "10.7717/peerj.14440",
+    "title": "Diagnostic value and mechanism of plasma S100A1 protein in acute ischemic stroke: a prospective and observational study",
+    "journal": "PeerJ",
+    "year": "2023",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S1. Use the sheet Data.\n2. Sort by age, height, weight and pelvic tilt.\n3. Count the different women in each group: 3 with decreased tilt and 5 with increased tilt.",
+  "id": "ST-160",
+  "matters": 2,
+  "title": "The 45 women in a pelvic tilt study are 22, and no result is left",
+  "line": "A study of 45 women in three posture groups holds 22: one group of 15 is three women, another is five, and with each woman counted once no result is left.",
+  "plain": "The paper describes 45 women, 15 in each of three posture groups. The file holds 22. One group is 3 women repeated to make 15, another is 5 women repeated to make 15. With each woman counted once, none of the muscle differences or links with pelvic tilt is significant.",
+  "reader_note": "Do not cite this study for any link between pelvic tilt and muscle stiffness.",
+  "reports": "Muscle stiffness differs between women with decreased, normal and increased pelvic tilt in five muscles (P from 0.0002 to 0.0071) and is linked with the angle of tilt.",
+  "people": [
+   "45 women, 15 in each group",
+   "22 women: 3 decreased tilt, 14 normal, 5 increased"
+  ],
+  "proof": [
+   {
+    "where": "Sheet Data, rows 2 to 16 (decreased tilt)",
+    "prints": "15 women.",
+    "conflict": "Three. Rows 2, 3, 5, 8, 10 and 12 are one woman, rows 4, 6, 9, 11, 13 and 14 a second, rows 7, 15 and 16 a third."
+   },
+   {
+    "where": "Rows 17 to 31 (increased tilt)",
+    "prints": "15 women.",
+    "conflict": "Five. Rows 17 and 22 are one; 18, 23 and 27; 19, 24 and 28; 20, 25, 29 and 31; 21, 26 and 30."
+   },
+   {
+    "where": "Row 36 (normal tilt)",
+    "prints": "A woman with normal tilt.",
+    "conflict": "She is the woman of rows 17 and 22 again, moved to the normal group with one muscle reading changed."
+   },
+   {
+    "where": "P values",
+    "prints": "P=0.5505 for a correlation of 0.064.",
+    "conflict": "That needs about 90 readings, not 45. The posted 45 rows do not give the printed group P values either."
+   }
+  ],
+  "results": [
+   {
+    "what": "Erector spinae",
+    "published": "P=0.0012",
+    "once": "P=0.95"
+   },
+   {
+    "what": "Gluteus maximus",
+    "published": "P=0.0004",
+    "once": "P=0.54 to 0.55"
+   },
+   {
+    "what": "Rectus abdominis",
+    "published": "P=0.0005",
+    "once": "P=0.70"
+   },
+   {
+    "what": "External oblique",
+    "published": "P=0.0002",
+    "once": "P=0.56"
+   },
+   {
+    "what": "Rectus femoris",
+    "published": "P=0.0071",
+    "once": "P=0.38"
+   },
+   {
+    "what": "Links with the angle of tilt",
+    "published": "rho 0.43 to 0.51",
+    "once": "rho 0.02 to 0.32, none significant"
+   }
+  ],
+  "holds": "Nothing that the abstract reports as significant.",
+  "innocent": "Several readings of the same woman, pasted as separate women, would explain the repeats, but the values agree to the last digit in every muscle. Left and right sides would explain two rows per woman, not six. The paper counts 45 women.",
+  "not_settled": "Whether 45 women were measured and the wrong rows were posted. How the printed P values were worked out: they fit about 90 readings, which would be both sides counted as separate people.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 4 times in Europe PMC and 8 in Crossref. No review or guideline was found.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0312480",
+    "title": "Pelvic tilt and stiffness of the muscles stabilising the lumbo-pelvic-hip (LPH) complex in tensiomyography examination",
+    "journal": "PLOS ONE",
+    "year": "2024",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S1 Data. Use Sheet1.\n2. Compare rows 2 to 57 with 58 to 113, and rows 114 to 171 with 172 to 229.\n3. In an empty column enter =INT(T2*24)-S2, where T is drainage days and S is drainage duration, and fill down.\n4. The answer is 0 in nearly every control row (random = 0) and 10 in every new-tube row (random = 1).",
+  "id": "ST-161",
+  "matters": 2,
+  "title": "228 chest drain patients are 114, and the drainage times conflict",
+  "line": "A chest drain trial counts 114 patients twice, and its headline, 36 hours of drainage against 51, uses hours exactly 10 lower than the file's own days column gives, in every row of the new-tube arm.",
+  "plain": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0, P=0.18.",
+  "reader_note": "Do not cite this trial for shorter drainage with the multi-pore tube, or pool its 228 patients, until the drainage times are explained.",
+  "reports": "In 228 randomised patients, a chest tube with more side holes shortened drainage after lung surgery (36.41 against 51.02 hours, P<0.01), drained more fluid and gave less pleural effusion.",
+  "people": [
+   "228 patients, 116 and 112",
+   "114 patients, 58 and 56"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, control rows 2 to 57 against 58 to 113; new-tube rows 114 to 171 against 172 to 229",
+    "prints": "228 different patients.",
+    "conflict": "114 pairs in the same order, no row left over. Lung function, operation time and drainage agree in all 114. In 79 pairs all 41 columns agree. The other 35 differ in one or two cells, nearly all in surgical site or adhesions."
+   },
+   {
+    "where": "Columns drainage duration (hours) and drainage days",
+    "prints": "New tube 36.4 hours, control 51.0.",
+    "conflict": "Days times 24, in whole hours, minus the hours column: exactly 10 in 116 of 116 new-tube rows, 0 in 110 of 112 control rows and 1 in the other two."
+   },
+   {
+    "where": "The paper's sample size sum",
+    "prints": "It assumes a benefit of 10 hours.",
+    "conflict": "That is the exact gap between the two time columns in every new-tube row."
+   },
+   {
+    "where": "Table 4 against the file, pneumothorax",
+    "prints": "14 against 17.",
+    "conflict": "The file has 16 with the new tube and 2 without."
+   }
+  ],
+  "results": [
+   {
+    "what": "Drainage time, hours column",
+    "published": "36.4 against 51.0 hours, P<0.01",
+    "once": "36.4 against 51.0 hours, P=0.003"
+   },
+   {
+    "what": "Drainage time, days column",
+    "published": "Not reported",
+    "once": "46.4 against 51.0 hours, P=0.35 (P=0.18 with all 228 rows)"
+   },
+   {
+    "what": "Fluid per day",
+    "published": "199.70 against 149.43 mL, P=0.03 in the results",
+    "once": "P=0.12"
+   },
+   {
+    "what": "Total fluid",
+    "published": "342.79 against 272.68 mL, P=0.04",
+    "once": "P=0.16"
+   },
+   {
+    "what": "Pleural effusion",
+    "published": "2 against 10, P=0.04",
+    "once": "1 against 5, P=0.11 to 0.19"
+   }
+  ],
+  "holds": "If the hours column is right, drainage is still shorter with each patient counted once (P=0.003). If the days column is right, it is not.",
+  "innocent": "A double paste of each arm would explain the pairs, but not why 35 of the second copies differ. The 10-hour gap is not rounding or a unit, because the control rows do not have it.",
+  "not_settled": "Which of the two time columns is right: the file cannot say. Which copy in a changed pair is the original. Why pneumothorax, pain and blood loss differ between the file and the paper.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "No citations in Europe PMC or Crossref.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0313176",
+    "title": "Is it safe and feasible to use multi-lateral-pores drainage strategy after video-assisted thoracoscopic surgery?",
+    "journal": "PLOS ONE",
+    "year": "2024",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data workbook. Use Sheet1.\n2. Compare rows 2 to 21 with rows 22 to 41 across all columns: three cells differ.\n3. Compare rows 43 to 57 with rows 58 to 72: none differ.\n4. Look at the total counts in Table 1 of the paper: nearly all are even.",
+  "id": "ST-162",
+  "matters": 2,
+  "title": "The 70 men in a prostate cancer statin trial are 35, entered twice",
+  "line": "A statin trial in prostate cancer analyses 70 men who are 35 men entered twice, so its 18 deaths are 9 and most of its differences between the arms go.",
+  "plain": "The 70 analysed men are 35, each entered twice, and the 18 deaths are 9. With each man counted once, the statin no longer changes LDL (P=0.06), total cholesterol (0.12 to 0.13), HMG-CoA reductase (0.05 to 0.06) or EGFR (0.12 to 0.14) significantly. The triglyceride result just holds.",
+  "reader_note": "Do not use the survival or lipid results as coming from 70 men. They come from 35 men and 9 deaths.",
+  "reports": "In 70 analysed men with metastatic prostate cancer, rosuvastatin lowered LDL, cholesterol and triglycerides and raised HMG-CoA reductase at 6 months. High levels of PSA and of two proteins, CAV1 and SLDLRP1, went with shorter survival.",
+  "people": [
+   "70 men analysed, 40 on the statin and 30 not",
+   "35 men, 20 and 15"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, rows 2 to 21 against 22 to 41 (statin)",
+    "prints": "40 men.",
+    "conflict": "The same 20 men in the same order. 17 pairs agree in all 81 columns. The other 3 differ in one cell each."
+   },
+   {
+    "where": "Rows 43 to 57 against 58 to 72 (no statin)",
+    "prints": "30 men.",
+    "conflict": "The same 15 men in the same order. All 81 columns agree."
+   },
+   {
+    "where": "Table 1",
+    "prints": "Nearly all the total counts are even numbers.",
+    "conflict": "A list with everybody entered twice gives even counts."
+   }
+  ],
+  "results": [
+   {
+    "what": "LDL at 6 months, statin against none",
+    "published": "P=0.005",
+    "once": "P=0.056 to 0.059"
+   },
+   {
+    "what": "Total cholesterol",
+    "published": "P=0.032",
+    "once": "P=0.12 to 0.13"
+   },
+   {
+    "what": "Triglycerides",
+    "published": "P=0.003",
+    "once": "P=0.046 to 0.048"
+   },
+   {
+    "what": "HMG-CoA reductase",
+    "published": "P=0.003",
+    "once": "P=0.052 to 0.062"
+   },
+   {
+    "what": "Survival by PSA",
+    "published": "P=0.003",
+    "once": "P=0.036, on 9 deaths"
+   },
+   {
+    "what": "Survival by CAV1",
+    "published": "P=0.021",
+    "once": "P=0.10 to 0.12"
+   },
+   {
+    "what": "Survival by SLDLRP1",
+    "published": "P=0.001",
+    "once": "P=0.012"
+   }
+  ],
+  "holds": "Triglycerides, and survival by PSA and SLDLRP1, stay below 0.05, on 35 men and 9 deaths.",
+  "innocent": "The file fits a double paste of each arm. The published P values come from the doubled file, so the copies were in the analysis and not only in the posted file.",
+  "not_settled": "Whether 70 men were seen and 35 of them overwritten, or 35 were seen. Two looks at the file count 35 men and a third counts 36.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 7 times in Europe PMC, mostly by reviews of lipid metabolism in cancer. Whether any pools its numbers was not checked.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0278282",
+    "title": "The prognosis of lipid reprogramming with the HMG-CoA reductase inhibitor, rosuvastatin, in castrated Egyptian prostate cancer patients: Randomized trial",
+    "journal": "PLOS ONE",
+    "year": "2022",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article, download the S2 file (.dta) and convert it to a spreadsheet with a free tool.\n2. Sort by Vit_D, then Folate, then HbA1c, then Weight.\n3. Blocks of up to 13 rows with the same blood results stand together.\n4. Within a block, look at B12mcg and Met_Intake: they change.",
+  "id": "ST-163",
+  "matters": 2,
+  "title": "412 diabetes patients are fewer than 180, some entered 13 times",
+  "line": "A study of metformin and vitamin B12 counts 412 patients who are fewer than 180, some entered up to 13 times with a new B12 intake each time, and its headline link is no longer significant.",
+  "plain": "The 412 patients are 174 to 178 people. Most repeats are metformin users, entered up to 13 times with the same blood results and a different B12 intake. The headline odds ratio for B12 deficiency on metformin, 4.72 (P=0.036), is 4.30 with each person counted once (0.89 to 20.8, P=0.10).",
+  "reader_note": "Do not pool this study as 412 patients. With each person counted once, B12 deficiency is 8 cases on metformin against 2 without it.",
+  "reports": "In 412 people with type 2 diabetes, B12 deficiency was commoner on metformin: 9.4% against 2.2%, odds ratio 4.72 (1.11 to 20.15), P=0.036. High dose and more than 4 years of use added to the risk.",
+  "people": [
+   "412 people, 319 on metformin and 93 not",
+   "174 to 178 people, about half on metformin"
+  ],
+  "proof": [
+   {
+    "where": "Data file, rows 184 to 412 (229 rows)",
+    "prints": "229 further patients.",
+    "conflict": "At most two of them are new people. The rest repeat earlier patients: same weight, height, blood pressure, HbA1c, serum B12, folate and vitamin D."
+   },
+   {
+    "where": "Rows 172, 225, 236, 254, 273, 297, 315, 326, 348, 357, 366, 375 and 396",
+    "prints": "13 patients.",
+    "conflict": "One person. All blood results agree in the 13 rows. The B12 intake and how long metformin was taken differ."
+   },
+   {
+    "where": "B12 intake and years on metformin within repeated patients",
+    "prints": "Each row has its own values.",
+    "conflict": "B12 intake differs between nearly all copies of the same person. Years on metformin differ in many. Both are reported as risk factors."
+   }
+  ],
+  "results": [
+   {
+    "what": "B12 deficiency, metformin against none",
+    "published": "30/319 against 2/93, OR 4.72 (1.11 to 20.15), P=0.036",
+    "once": "8 against 2 people, OR 4.30 (0.89 to 20.8), P=0.10"
+   },
+   {
+    "what": "Serum B12, metformin against none",
+    "published": "313.7 against 365.4, P=0.016",
+    "once": "About 322 against 365, P=0.14"
+   },
+   {
+    "what": "Dose above 2,000 mg a day",
+    "published": "OR 32.5 (5.31 to 198.8)",
+    "once": "OR about 21, on 6 people; no longer significant after adjustment (P=0.10 to 0.11)"
+   }
+  ],
+  "holds": "The direction of the link is the same. More than 4 years of use gives an odds ratio of about 8, but one check found that this depends on which copy of a person is kept (P=0.006 or 0.057).",
+  "innocent": "Repeat visits do not fit: identical HbA1c, vitamin D, folate and blood pressure across up to 13 visits is not possible, and the paper says 412 participants. Weighting patients by repeating them is not described in the paper.",
+  "not_settled": "The exact count: 178 by grouping on 14 measured columns, 174 in the other check. Which copy of a person carries the true B12 intake and years on metformin.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 56 times in Europe PMC and 60 in Crossref, including systematic reviews of metformin and B12. Whether each pools it was not checked.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0204420",
+    "title": "The association of metformin use with vitamin B12 deficiency and peripheral neuropathy in Saudi individuals with type 2 diabetes mellitus",
+    "journal": "PLoS ONE",
+    "year": "2018",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data workbook. Patients are in rows 3 to 125 of Sheet1.\n2. Copy the Albumin cells of rows 78 to 125 beside rows 3 to 50 and subtract. Every difference is 0.\n3. Do the same for GCS, cough strength and endotracheal secretions.\n4. Then compare Age in the same rows: it differs.",
+  "id": "ST-164",
+  "matters": 2,
+  "title": "48 of 123 intensive care patients carry the first 48 patients' findings",
+  "line": "In an intensive care study of 123 patients, the last 48 have the same albumin, coma score, cough strength and secretions, in the same order, as the first 48, beside different ages and days on the ventilator.",
+  "plain": "The last 48 of the 123 patients have the same reason for ventilation, albumin, coma score, cough strength and secretions as the first 48, in the same order. Their ages, blood counts and days on the ventilator differ. Oxygen and pressure settings repeat down the sheet at fixed steps too.",
+  "reader_note": "Do not use the three predictors of failed extubation from this study. One of them, secretions, is among the copied columns.",
+  "reports": "Of 123 ventilated patients, 34.15% needed the tube back. Moderate to copious secretions (odds ratio 3.48), age over 60 (4.16) and more than 10 days on the ventilator (4.77) predicted it.",
+  "people": [
+   "123 patients",
+   "at most 75 by one check; the other says the number cannot be told"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, rows 3 to 50 against rows 78 to 125",
+    "prints": "48 different patients.",
+    "conflict": "Reason for ventilation, cough strength, coma score, secretions and albumin agree in 48 of 48 pairs, in order. At other distances albumin agrees in 0 to 4% of rows."
+   },
+   {
+    "where": "The same 48 pairs, other columns",
+    "prints": "Age, haemoglobin, white cells and days on the ventilator.",
+    "conflict": "They differ: age agrees in only 8 pairs, days on the ventilator in 1, white cells in none."
+   },
+   {
+    "where": "Columns PEEP, FIO2 and Spo2",
+    "prints": "A setting for each patient.",
+    "conflict": "PEEP equals the value 17 rows higher in 104 of 106 rows, FIO2 the value 20 rows higher in 100 of 103, Spo2 the value 22 rows higher in 94 of 101 (one check, seen again in the file)."
+   }
+  ],
+  "results": [
+   {
+    "what": "Secretions as a predictor",
+    "published": "OR 3.48 (1.10 to 11.4)",
+    "once": "Cannot be rerun: the posted file has no column for the outcome."
+   },
+   {
+    "what": "Age over 60",
+    "published": "OR 4.16 (1.38 to 12.48)",
+    "once": "Cannot be rerun"
+   },
+   {
+    "what": "More than 10 days on the ventilator",
+    "published": "OR 4.77 (1.55 to 14.66)",
+    "once": "Cannot be rerun"
+   }
+  ],
+  "holds": "Nothing can be confirmed. The totals in the file agree with the paper, so the copied rows were in the analysed data.",
+  "innocent": "A second attempt in the same patients does not fit: ages change by several years in both directions, and sex differs in about 29% of the pairs. Sorting does not fit, because albumin is not in order. We found no ordinary cause that fits.",
+  "not_settled": "What happens to the odds ratios, because the outcome is not in the file. Which half is the original.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 11 times in Europe PMC and 15 in Crossref. A 2024 position statement on weaning by the Indian Society of Critical Care Medicine cites it.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0277915",
+    "title": "Incidence of extubation failure and its predictors among adult patients in intensive care unit of low-resource setting: A prospective observational study",
+    "journal": "PLOS ONE",
+    "year": "2022",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download supplementary Table 1. Patients are in rows 3 to 225.\n2. Copy the TG cells of rows 134 to 182 beside rows 75 to 123 and subtract: 49 zeros.\n3. Do the same for TC, rows 68 to 95 against rows 28 to 55.\n4. Compare age or BMI in the same rows: they differ.",
+  "id": "ST-165",
+  "matters": 2,
+  "title": "Blood results for 223 diabetics are long runs copied down the columns",
+  "line": "In a study of 223 people with diabetes, long runs of blood results are copied from one set of patients to another, up to 49 patients in a row, in six laboratory columns.",
+  "plain": "In six laboratory columns, long runs of results repeat in the same order under different patients. For triglycerides, 143 of 223 patients carry a run already used higher up, the longest 49 patients long. Each column repeats at different places, so these cannot be the patients' own results.",
+  "reader_note": "Do not use the creatinine, urine protein or blood fat comparisons. The three markers in the abstract have no repeated runs.",
+  "reports": "In 223 patients with type 2 diabetes, worse eye disease went with higher homocysteine, cystatin C and beta2-microglobulin, taken as signs of kidney disease. Urine protein, HDL and LDL also differed between groups.",
+  "people": [
+   "223 patients",
+   "223 rows; how many carry their own laboratory results cannot be worked out"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, triglycerides (TG), rows 134 to 182 against rows 75 to 123",
+    "prints": "49 different patients.",
+    "conflict": "The same 49 values in the same order."
+   },
+   {
+    "where": "Total cholesterol (TC), rows 68 to 95 against 28 to 55",
+    "prints": "28 different patients.",
+    "conflict": "The same 28 values in the same order."
+   },
+   {
+    "where": "Creatinine (SCr), rows 171 to 192 against 91 to 112, and rows 132 to 152 against 111 to 131",
+    "prints": "43 different patients.",
+    "conflict": "The same 22 and the same 21 values in order."
+   },
+   {
+    "where": "Patients whose value lies in a repeated run",
+    "prints": "Each value is presented as that patient's own.",
+    "conflict": "Triglycerides 143, creatinine 139, cholesterol 106, HDL 96 to 101, LDL 75 and urine protein 73 to 95 of 223, depending on how long a run must be to count."
+   }
+  ],
+  "results": [
+   {
+    "what": "Retinopathy stage and homocysteine",
+    "published": "rs 0.223",
+    "once": "Unchanged: no repeated runs in this column"
+   },
+   {
+    "what": "Retinopathy stage and cystatin C",
+    "published": "rs 0.452",
+    "once": "Unchanged"
+   },
+   {
+    "what": "Retinopathy stage and beta2-microglobulin",
+    "published": "rs 0.564",
+    "once": "Unchanged"
+   },
+   {
+    "what": "Urine protein, HDL and LDL between groups",
+    "published": "P<0.001, 0.006 and 0.001",
+    "once": "Cannot be worked out: nobody knows whose values these are."
+   }
+  ],
+  "holds": "The three correlations in the abstract come out exactly from the file and use columns without repeated runs.",
+  "innocent": "It is not repeat visits, because the other columns differ and each column repeats at different places. It is not chance: 28 cholesterol values in a row do not recur in order. The columns are not sorted. A wrong paste into single columns fits the file, but it would have happened many times.",
+  "not_settled": "Whether homocysteine, cystatin C and beta2-microglobulin are right: the file has no repeats there, but that does not prove them. One check found no relation between creatinine and eGFR in the file (rank correlation -0.02).",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 3 times in Europe PMC and 4 in Crossref. No review or guideline was found.",
+  "papers": [
+   {
+    "doi": "10.3389/fendo.2025.1473517",
+    "title": "The association of diabetic retinopathy and diabetic kidney disease in patients with type 2 diabetes mellitus: a prospective observational research study",
+    "journal": "Frontiers in Endocrinology",
+    "year": "2025",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download supplementary file 2. Use the sheet DATA nutritional intake.\n2. Filter TIME = 1. Set the height column of groups 1, 3 and 4 side by side: they are identical.\n3. In an empty column work out weight divided by height squared and compare it with BMI.\n4. Within one group, read down height, age, body fat and carbohydrate: all climb together.",
+  "id": "ST-166",
+  "matters": 2,
+  "title": "Three trial groups have the same 18 heights, and BMI does not fit",
+  "line": "In a trial of 72 women, three of the four groups have the same 18 heights in the same order, and nobody's BMI fits her own height and weight.",
+  "plain": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight, age, body fat and diet all rise from the first row to the last, so a row does not look like one woman.",
+  "reader_note": "Do not use the BMI results. Do not rely on the other results until rows that belong to real women are posted.",
+  "reports": "In 72 college women with overweight, 12 weeks of high-intensity resistance training reduced body fat more than low-intensity training (P=0.035) or no training (P=0.026), and changed what the women ate.",
+  "people": [
+   "72 women, 18 in each of four groups",
+   "72 rows at the start; at most 36 of the heights can belong to their owners"
+  ],
+  "proof": [
+   {
+    "where": "Column height, before training: groups 1, 3 and 4",
+    "prints": "54 different women.",
+    "conflict": "The same 18 heights in the same order in all three groups. Group 2 agrees with them in 1 of 18."
+   },
+   {
+    "where": "Column BMI against weight divided by height squared",
+    "prints": "A BMI for each woman.",
+    "conflict": "It is off by 2.2 on average and by up to 4.0. None of the 72 agrees to within 0.1."
+   },
+   {
+    "where": "Height, weight, age, body fat, waist, energy and carbohydrate, rows of one group in order",
+    "prints": "18 women with their own values.",
+    "conflict": "All of them rise together, step by step, from the first row to the last in every group, and fitness (VO2max) falls. One check found this, and a further look at the file found the same. Sorting by one column cannot do that to all the others."
+   }
+  ],
+  "results": [
+   {
+    "what": "Body fat after training",
+    "published": "High against low intensity, P=0.035",
+    "once": "Cannot be worked out: change within a woman needs rows that belong to one woman."
+   },
+   {
+    "what": "Height",
+    "published": "1.59 to 1.60 m in all groups",
+    "once": "The true heights cannot be recovered."
+   }
+  ],
+  "holds": "The average body fat of the groups in the file agrees with the paper.",
+  "innocent": "Two rows for each woman, before and after, are ordinary and were allowed for. If every column had been sorted on its own before posting, the file would look like this. That would still leave the paper without data that can be checked.",
+  "not_settled": "Whether the analysis used unsorted data that were not posted. The two checks differ on how bad this is: one says body fat and diet do not depend on height and may stand, the other says no row can be tied to a woman.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked. A published comment on the paper exists (10.3389/fpubh.2025.1653392). We have not read it.",
+  "who_relies": "Cited once in Europe PMC and 3 times in Crossref.",
+  "papers": [
+   {
+    "doi": "10.3389/fpubh.2025.1589036",
+    "title": "Impact of resistance training intensity on body composition and nutritional intake among college women with overweight and obesity: a cluster randomized controlled trial",
+    "journal": "Frontiers in Public Health",
+    "year": "2025",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S1.\n2. Compare rows 14 and 15 with rows 95 and 96 across all columns.\n3. Read the columns TIPO and genotipo in rows 95 and 96: CONTROL, with a genotype.\n4. Enter the means, SDs and numbers for the central choroid from the printed table into any two-sample t test calculator.",
+  "id": "ST-167",
+  "matters": 2,
+  "title": "A patient's eyes reappear as a control's, and P values do not fit",
+  "line": "A study saying eyes in Gaucher's disease are no different from healthy eyes lists one patient's eyes again as a healthy control, and its own numbers show a large difference.",
+  "plain": "The paper finds no difference between patients and healthy controls. Its own table shows a central choroid of 219 against 305 um with P=0.213; those numbers give P below 0.001. One patient's two eyes also reappear as a healthy control, with a new ID and an age 7 years lower.",
+  "reader_note": "Do not cite this paper as showing that the choroid is normal in Gaucher's disease. Its own numbers show it thinner.",
+  "reports": "In 18 eyes of 9 patients with Gaucher's disease and 80 eyes of 40 healthy controls, no eye measurement differed significantly. Some eye measurements went with how severe the disease was.",
+  "people": [
+   "18 patient eyes and 80 control eyes",
+   "18 patient eyes and 73 control eyes with their own retina and choroid scans"
+  ],
+  "proof": [
+   {
+    "where": "Rows 95 and 96 (labelled CONTROL) against rows 14 and 15 (labelled case)",
+    "prints": "Two eyes of a healthy control.",
+    "conflict": "The two eyes of a patient. All retina and choroid values agree, and the Gaucher genotype and severity scores are still filled in. ID, group, age and refraction differ."
+   },
+   {
+    "where": "Control rows 93, 94, 97, 98, 99 and 100",
+    "prints": "Six more control eyes.",
+    "conflict": "Copies of rows 77, 78, 75, 76, 77 and 78 under other IDs, with age or refraction changed."
+   },
+   {
+    "where": "Printed table, central choroid",
+    "prints": "219 (SD 63) against 305 (SD 68) um, P=0.213.",
+    "conflict": "Those means, SDs and numbers of eyes give P of about 0.00002. Other parts of the choroid have the same fault."
+   }
+  ],
+  "results": [
+   {
+    "what": "Central choroid",
+    "published": "219 against 305 um, P=0.213",
+    "once": "In the file 197 against 308 um, P<0.001, with or without the copies"
+   },
+   {
+    "what": "Conclusion",
+    "published": "No difference in any eye measurement",
+    "once": "The choroid is thinner in patients, far beyond chance"
+   }
+  ],
+  "holds": "The links with disease severity use only the 9 patients, so the copied controls do not touch them. They were not rerun.",
+  "innocent": "Two rows for one person, right and left eye, are ordinary and were allowed for. These copies carry other IDs. A pasting slip would explain them, but not a patient's genotype under the label CONTROL being counted as healthy, nor the printed P values.",
+  "not_settled": "How much of the difference is age: in the file the patients are older than the controls. One check also found that front-of-eye measurements repeat in 61 of 81 control rows, 18 of them the patients' own values. The other check did not look at that.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 3 times in Europe PMC and 4 in Crossref, including one expert panel paper.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0260241",
+    "title": "New correlations between ocular parameters and disease severity in Spanish patients with Gaucher's disease Type I",
+    "journal": "PLoS ONE",
+    "year": "2021",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data workbook.\n2. In both sheets join the 20 answers of each row into one text cell.\n3. Use COUNTIF to look up each second-round text in BASELINE: 175 of 195 are found.\n4. Count Female in the Gender column of BASELINE: 117.",
+  "id": "ST-168",
+  "matters": 2,
+  "title": "The second round of a questionnaire is mostly the first round copied",
+  "line": "A study testing whether patients give the same answers a week later used the first week's answers again: 175 of 195 second-round rows are copies, and 117 of the 208 'male' patients are marked female.",
+  "plain": "The study tests whether patients answer an arthritis questionnaire the same way a week later. In the file 175 of 195 second-round rows have exactly the 20 answers of a first-round row. The 208 patients are 167, and 117 of the 208 rows in this study of men are marked female.",
+  "reader_note": "Do not quote the test-retest reliability of 0.947. The file does not hold a second round of answers that could give it.",
+  "reports": "The Arabic Mini-OAKHQOL questionnaire was given to 208 men with osteoarthritis and again a week later to 195. Test-retest reliability was high (ICC 0.947), and internal consistency was 0.931.",
+  "people": [
+   "208 men, 195 of them twice",
+   "167 patients; 20 second-round rows with new answers"
+  ],
+  "proof": [
+   {
+    "where": "Sheet RETEST-OAKHQOL, 195 rows",
+    "prints": "A second set of answers, one week later.",
+    "conflict": "175 rows have the same 20 answers, each from 0 to 10, as a first-round row. The other 20 (rows 70 to 89) match nobody on more than 9."
+   },
+   {
+    "where": "Sheet BASELINE, rows 75 to 99, 139 to 145 and 181 to 185",
+    "prints": "37 patients.",
+    "conflict": "Exact copies of rows 36 to 60, 125 to 131 and 170 to 174. With four single rows, 41 copies in all."
+   },
+   {
+    "where": "Sheet BASELINE, column Gender",
+    "prints": "Male patients, in the title and the text.",
+    "conflict": "117 rows say Female and 91 say Male."
+   }
+  ],
+  "results": [
+   {
+    "what": "Test-retest reliability (ICC)",
+    "published": "0.947 (0.774 to 0.983)",
+    "once": "Cannot be worked out. Taken in sheet order, the two rounds give 0.01."
+   },
+   {
+    "what": "Internal consistency (alpha)",
+    "published": "0.931",
+    "once": "0.905 (0.900 with all 208 rows)"
+   },
+   {
+    "what": "Factors",
+    "published": "Five",
+    "once": "Four pass the paper's own cut-off (one check)"
+   }
+  ],
+  "holds": "Internal consistency stays high, at about 0.90.",
+  "innocent": "Real agreement cannot give 20 identical answers on an 11-point scale in 175 people while the other 20 people match nobody. The wrong sheet posted as the second round would explain it, but the paper names this file as its data.",
+  "not_settled": "Whether a real second round exists. How 0.947 was worked out. Whether sex was recorded wrongly.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited twice. No reviews were found.",
+  "papers": [
+   {
+    "doi": "10.7717/peerj.18122",
+    "title": "Cross-cultural adaptation and validation of the Arabic version of the knee and hip health-related quality of life (Mini-OAKHQOL) questionnaire in male Saudi patients with osteoarthritis: a methodological observational design",
+    "journal": "PeerJ",
+    "year": "2024",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data workbook. Use Sheet1.\n2. In an empty column enter =AH2=AH149 (Pre ODI) and fill down to row 260. Count TRUE: 165.\n3. Do the same one row further down, =AH2=AH150: only 5 are TRUE.\n4. Compare Hospital costs with the row 95 below.",
+  "id": "ST-169",
+  "matters": 2,
+  "title": "Scores of 406 back surgery patients repeat every 147 rows",
+  "line": "In a study of 406 back surgery patients, disability scores repeat every 147 rows and hospital bills every 95, so the scores are not each patient's own.",
+  "plain": "Before surgery, 165 of 259 disability scores equal the score exactly 147 rows higher; chance would give about 10 to 12. Leg pain repeats at the same step, hospital bills at 95 rows and other columns at other steps. Separate patients cannot give this.",
+  "reader_note": "Do not use the pain, disability or cost results. The finding of no long-term harm from a durotomy cannot be tested with these data.",
+  "reports": "A tear of the dura during back surgery meant longer stays, higher costs and worse disability at 1 month (16.6 against 14.0, P=0.044), but no difference at 3, 6 and 12 months.",
+  "people": [
+   "406 patients in the analysis, 35 with a tear",
+   "406 different rows; how many carry their own scores cannot be worked out"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, column Pre ODI, each row against the row 147 higher",
+    "prints": "A disability score for each patient.",
+    "conflict": "165 of 259 are equal. At 146 or 148 rows only 5 or 6 are."
+   },
+   {
+    "where": "Pre VAS and Post LP VAS 1 day (leg pain), same step",
+    "prints": "A pain score for each patient.",
+    "conflict": "165 and 162 of 259 are equal. Chance would give about 45 and 70."
+   },
+   {
+    "where": "Hospital costs, to the tenth of a yuan",
+    "prints": "A bill for each patient.",
+    "conflict": "38 of 311 equal the bill 95 rows higher, and 20 of 216 the bill 190 rows higher."
+   },
+   {
+    "where": "The 35 patients with a tear, rows 2 to 36, against rows 149 to 183",
+    "prints": "Patients with and without a tear.",
+    "conflict": "27 of 35 leg pain scores and 20 of 35 disability scores reappear, in order, in patients without a tear."
+   }
+  ],
+  "results": [
+   {
+    "what": "Disability at 1 month",
+    "published": "16.6 against 14.0, P=0.044",
+    "once": "P=0.09 in the first 147 rows alone (one check)"
+   },
+   {
+    "what": "3, 6 and 12 months",
+    "published": "No difference",
+    "once": "Cannot be tested: the scores are not independent."
+   }
+  ],
+  "holds": "The printed means come out of the file. Age, sex and BMI show no clear repeat.",
+  "innocent": "Scores with few possible values agree by chance, so the count at each step was compared with other steps. Filling in missing values gives one repeated value, not a repeated series. Stacking the hospitals does not fit, because each column repeats at its own step.",
+  "not_settled": "How the columns were made, and which values, if any, are true measurements. A count with each patient once is not possible, because the repeats run by column and not by patient.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "No citations in Europe PMC, one in Crossref.",
+  "papers": [
+   {
+    "doi": "10.1186/s13018-025-05792-2",
+    "title": "Does incidental durotomy affect clinical outcome in patients with lumbar degenerative diseases after posterior open lumbar interbody fusion? a multicenter observational study",
+    "journal": "Journal of Orthopaedic Surgery and Research",
+    "year": "2025",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. The data file is with the article (SPSS format). Free programs such as PSPP or jamovi open it. Add a row number.\n2. Compare row 165 with row 196: only the column randomization differs.\n3. Compare signif_bacteriuria in rows 65 and 159, 77 and 202, 91 and 269, 94 and 270: the other clinical details agree and the outcome does not.",
+  "id": "ST-170",
+  "matters": 2,
+  "title": "A trial of 300 women has under 200, some with two different outcomes",
+  "line": "A catheter trial of 300 women holds between 182 and 193, at least four of them in both arms, and women entered as free of infection reappear as infected.",
+  "plain": "The 300 women are about 182 to 193. At least four are in both arms. In some repeated women the main outcome, infected urine, changes between copies. With each woman counted once, infections are 1 against 3 rather than 5 against 9. Neither difference is significant.",
+  "reader_note": "Do not pool this trial as 150 against 150 women. Its infection counts depend on which copy of a woman is used.",
+  "reports": "After planned caesarean section in 300 women, removing the catheter at 8 hours rather than 24 made no significant difference to infected urine (5 against 9 women, P=0.274). It caused more urinary retention (11 against 0), and more women were satisfied.",
+  "people": [
+   "300 women, 150 in each arm",
+   "about 182 women in one check, 191 to 193 in the other"
+  ],
+  "proof": [
+   {
+    "where": "Whole data file, 300 rows",
+    "prints": "300 different women.",
+    "conflict": "109 to 118 rows repeat a woman already listed, with the same details of age, surgery and timing. Of the last 50 rows, 48 are repeats (one check)."
+   },
+   {
+    "where": "Row pairs 28 and 90, 89 and 181, 37 and 219, 165 and 196",
+    "prints": "Eight women.",
+    "conflict": "Four women, each once in the 8-hour arm and once in the 24-hour arm. In rows 165 and 196 the arm is the only field that differs. One check counts seven such women."
+   },
+   {
+    "where": "Row pairs 65 and 159, 77 and 202, 91 and 269, 94 and 270, 11 and 264",
+    "prints": "Ten women.",
+    "conflict": "Five women. The earlier row says no infected urine and the later row says infected."
+   },
+   {
+    "where": "Time to first voiding",
+    "prints": "190.0 and 211.4 minutes, with the arms swapped between abstract and Table 2, P=0.36.",
+    "conflict": "The file gives 191 minutes in the 8-hour arm and 137 in the 24-hour arm, P=0.00007."
+   }
+  ],
+  "results": [
+   {
+    "what": "Infected urine, 8 hours against 24",
+    "published": "5 against 9, P=0.274",
+    "once": "1 against 3, P=0.34 to 0.62"
+   },
+   {
+    "what": "Urinary retention",
+    "published": "11 against 0",
+    "once": "7 against 0, P=0.006 (one check)"
+   },
+   {
+    "what": "Would choose the same timing again",
+    "published": "82 against 54, P=0.001",
+    "once": "8 hours still preferred (P=0.0005 to 0.008)"
+   }
+  ],
+  "holds": "The direction of the conclusions: no clear difference in infection, more retention and more satisfaction with 8 hours.",
+  "innocent": "Entering the same form twice would explain exact copies. It does not explain a changed arm or a changed outcome, and the women were still counted twice.",
+  "not_settled": "The number of women: the two checks matched rows in different ways, by 9 of 12 identifying fields and by patient code. Which copy of each woman is right.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 6 times in Europe PMC and 8 in Crossref, including a 2023 network meta-analysis of catheter removal after caesarean section. Whether that pooled it was not checked.",
+  "papers": [
+   {
+    "doi": "10.1177/17455065211060637",
+    "title": "Eight-hour versus 24-h urethral catheter removal following elective caesarean section for reducing significant bacteriuria: A randomized controlled trial",
+    "journal": "Women's Health",
+    "year": "2021",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S1 Data.\n2. Compare rows 32, 35 and 40, then 28 with 38, 29 with 39 and 33 with 36: every cell agrees.\n3. Compare row 14 with row 19 and read the Group column.\n4. Compare row 10 with row 34: the starting columns agree and the later exercise tests do not.",
+  "id": "ST-171",
+  "matters": 2,
+  "title": "39 people in an exercise trial are at most 32, one in two arms",
+  "line": "An exercise trial of 39 people holds at most 31 or 32, with identical results filed under two different exercise arms and five of the 13 controls copied from other controls.",
+  "plain": "The file has at most 31 or 32 different people, not 39. Five of the 13 controls are exact copies of other controls. One person's results appear in both exercise arms. One starting record is used twice: in the exercise arm with fitness rising and in the control arm with it falling.",
+  "reader_note": "Do not pool this trial as 13 against 13 against 13. Treat its fitness result as unsettled and its handgrip result as unsupported.",
+  "reports": "In 39 people with abnormal blood fats, aerobic plus calisthenic exercise raised peak oxygen uptake (22.95 to 26.04) while controls fell (26.05 to 24.62), P<0.001. Handgrip strength also improved.",
+  "people": [
+   "39 people, 13 in each arm",
+   "at most 31 or 32; about 28 or 29 without the near-copies"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, rows 28 and 38, 29 and 39, 33 and 36, and 32, 35 and 40 (controls)",
+    "prints": "Nine controls.",
+    "conflict": "Four people. Every result, before and after, is the same."
+   },
+   {
+    "where": "Rows 4 and 12, 6 and 13 (combined exercise)",
+    "prints": "Four people.",
+    "conflict": "Two people. Every result is the same."
+   },
+   {
+    "where": "Row 14 (combined exercise) and row 19 (aerobic only)",
+    "prints": "Two people in different arms.",
+    "conflict": "Every result is the same. Only the arm differs."
+   },
+   {
+    "where": "Row 10 (combined exercise) and row 34 (control)",
+    "prints": "Two people.",
+    "conflict": "All starting values and all later blood and quality-of-life results agree. Later strength and exercise tests differ: peak oxygen uptake rises 5.8 in one and falls 5.2 in the other."
+   }
+  ],
+  "results": [
+   {
+    "what": "Peak oxygen uptake, difference between arms",
+    "published": "P<0.001",
+    "once": "The two checks differ. One keeps it (P=0.002). The other gets P=0.002 to 0.026 with 31 people, and 0.03 to 0.13 without people whose arm is in doubt, depending on the test."
+   },
+   {
+    "what": "Handgrip strength",
+    "published": "P=0.009",
+    "once": "P=0.12 (one check)"
+   },
+   {
+    "what": "Fall in peak oxygen uptake in controls",
+    "published": "Significant",
+    "once": "P=0.16 (one check)"
+   }
+  ],
+  "holds": "The rise in peak oxygen uptake with combined exercise points the same way, and holds in one check.",
+  "innocent": "One row for each person with before and after side by side, so repeat visits do not explain it. A paste slip would explain exact copies. It does not explain one starting record with two different outcomes in two arms.",
+  "not_settled": "Which arm the shared records belong to. The Methods say 33 people were included: whether that is a slip or the true number.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "No citations in Europe PMC or Crossref.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0326026",
+    "title": "Could calisthenic exercises improve maximal exercise capacity, peripheral muscle strength and quality of life in dyslipidemia?",
+    "journal": "PLOS One",
+    "year": "2025",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data. Use the sheet spss data.\n2. Select MFavgRMS1, MFavgMVIC1 and MF%MVIC1. Compare rows 2 to 7 with rows 11 to 16.\n3. Do the same for ESavgRMS1, ESavgMVIC1 and ES%MVIC1: rows 6 to 13 with rows 15 to 22.\n4. Compare Age and Weight in the same rows: they differ.",
+  "id": "ST-172",
+  "matters": 2,
+  "title": "Back muscle readings before treatment are other patients' readings",
+  "line": "In a trial of vibration for back pain, the 32 patients share 13 and 17 sets of 'before' readings for the two back muscles, so the reported gains start from other patients' numbers.",
+  "plain": "The 'before' readings of two back muscles are copied between patients and across both arms. Among 32 patients there are only 13 different sets for multifidus and 17 for erector spinae. The reported gains in these muscles start from the copied numbers. Pain and disability are not affected.",
+  "reader_note": "Do not use the back muscle activity results. The pain and disability results use other columns.",
+  "reports": "In 32 people with chronic low back pain, both vibration programmes improved pain, disability and back muscle activity over 8 weeks (muscle activity P<0.001).",
+  "people": [
+   "32 patients, 16 in each arm",
+   "32 patients, but 13 and 17 different sets of starting muscle readings"
+  ],
+  "proof": [
+   {
+    "where": "Multifidus before treatment (MFavgRMS1, MFavgMVIC1, MF%MVIC1), rows 2 to 7 against rows 11 to 16",
+    "prints": "Six different patients in each block.",
+    "conflict": "All three values are the same in the same order. Rows 18 to 27, in the other arm, repeat rows 2 to 11 in 9 of 10."
+   },
+   {
+    "where": "Erector spinae before treatment (ESavgRMS1, ESavgMVIC1, ES%MVIC1), rows 6 to 13 against rows 15 to 22",
+    "prints": "Eight different patients in each block.",
+    "conflict": "All three values are the same in the same order. Rows 20 to 25 repeat rows 2 to 7 as well."
+   },
+   {
+    "where": "Age, height, weight and pain in the same rows",
+    "prints": "Different.",
+    "conflict": "So these are different patients carrying the same muscle readings."
+   }
+  ],
+  "results": [
+   {
+    "what": "Multifidus activity, rise over time",
+    "published": "P<0.001",
+    "once": "Still significant if only the first holder of each set is used, but whose reading it is remains unknown."
+   },
+   {
+    "what": "Erector spinae activity, rise over time",
+    "published": "P<0.001",
+    "once": "The same"
+   },
+   {
+    "what": "Pain and disability",
+    "published": "Improved in both arms",
+    "once": "Not affected"
+   }
+  ],
+  "holds": "Pain, disability and lifting results use columns without this copying.",
+  "innocent": "A paste error confined to a few muscle columns would fit the file. Chance does not: three values agree together, in the same order, at fixed steps.",
+  "not_settled": "Whether the real starting readings exist elsewhere. The true size of the gain cannot be worked out from this file.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited once in Europe PMC and 4 times in Crossref. No review or guideline was found.",
+  "papers": [
+   {
+    "doi": "10.7717/peerj.18390",
+    "title": "Effects of progessive vs. constant protocol whole-body vibration on muscle activation, pain, disability and functional performance in non-specific chronic low back pain patients: a randomized clinical trial",
+    "journal": "PeerJ",
+    "year": "2024",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data. Use the sheet Data and ignore the column SNO.\n2. Compare rows 352 to 501 with rows 502 to 651, from column B on.\n3. Compare rows 2 to 144 with rows 145 to 287.",
+  "id": "ST-173",
+  "matters": 2,
+  "title": "1,300 newborns are about 720 to 740, copied in blocks of up to 150",
+  "line": "A study of 1,300 newborns holds between 716 and 741, with blocks of up to 150 babies pasted again in the same order, and its finding about girls goes.",
+  "plain": "The 1,300 newborns are 716 to 741. Whole blocks of babies, the longest 150, are repeated in the same order with new serial numbers. With each baby counted once, the finding that girls get fewer off-label drugs is no longer significant (P=0.03 becomes 0.12 to 0.22).",
+  "reader_note": "Do not pool this study as 1,300 babies. The share with an off-label drug, about three in four, holds.",
+  "reports": "Among 1,300 newborns in four hospitals in Pakistan, 1,016 (78.2%) had an off-label drug. Girls had fewer (odds ratio 0.72, P=0.026), and babies on 3 or more drugs had more (7.19).",
+  "people": [
+   "1,300 newborns",
+   "716 to 741 newborns"
+  ],
+  "proof": [
+   {
+    "where": "Sheet Data, rows 502 to 651 against rows 352 to 501",
+    "prints": "150 different babies.",
+    "conflict": "Identical in all 291 columns apart from the serial number SNO."
+   },
+   {
+    "where": "Rows 145 to 287 against rows 2 to 144",
+    "prints": "143 different babies.",
+    "conflict": "Identical in the same way."
+   },
+   {
+    "where": "Rows 957 to 1033 against 756 to 832, and rows 1231 to 1300 against 1071 to 1140",
+    "prints": "147 different babies.",
+    "conflict": "The same babies in the same order. 76 of 77 and 65 of 70 rows are identical; the rest differ in a few cells."
+   },
+   {
+    "where": "Serial number SNO",
+    "prints": "Runs from 1 to 1,300.",
+    "conflict": "It was numbered through the copies, so a check for repeated numbers finds nothing."
+   }
+  ],
+  "results": [
+   {
+    "what": "Babies with an off-label drug",
+    "published": "78.2%",
+    "once": "75.0% to 75.2%"
+   },
+   {
+    "what": "Off-label drugs, girls against boys",
+    "published": "OR 0.72 (0.54 to 0.96), P=0.026",
+    "once": "OR 0.76 to 0.79, P=0.12 to 0.22"
+   },
+   {
+    "what": "Unlicensed drugs, girls against boys",
+    "published": "OR 0.743, P=0.039",
+    "once": "Not significant, P=0.33 to 0.42"
+   },
+   {
+    "what": "Off-label drugs, 3 or more drugs",
+    "published": "OR 7.19",
+    "once": "OR about 8, still strong"
+   }
+  ],
+  "holds": "The share of babies given an off-label drug, and the link with the number of drugs.",
+  "innocent": "The file fits blocks pasted twice when data from the hospitals were put together. Each row holds all of one baby's drugs, so it is not one row per drug or visit. The hospital totals in the paper include the copies.",
+  "not_settled": "A few single matching rows may be different babies with the same short record. That is the gap between 716 and 741. How drugs were coded as unlicensed: the file has no key.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 15 times in Europe PMC and 16 in Crossref. A 2024 meta-analysis (10.3892/etm.2024.12701) enters it with 1,300 patients and 3,448 prescriptions. It says that leaving out any one study does not move its pooled figure.",
+  "papers": [
+   {
+    "doi": "10.1186/s12887-018-1211-y",
+    "title": "Drug utilization in neonatal setting of Pakistan: focus on unlicensed and off label drug prescribing",
+    "journal": "BMC Pediatrics",
+    "year": "2018",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data. There are 1,745 pupils in Sheet1.\n2. Compare rows 455 to 479 with rows 480 to 504 across all columns.\n3. Use Remove Duplicates on all columns: 1,517 pupils remain.\n4. Compare the grades (Performance) by HPSnoHPS before and after.",
+  "id": "ST-174",
+  "matters": 2,
+  "title": "Three schools were entered twice, and the result on grades disappears",
+  "line": "A study of 1,745 pupils entered three schools twice, and with the 228 copies removed the difference in school grades in its abstract is no longer significant.",
+  "plain": "The 1,745 pupils are 1,517. In three schools the pupils were entered twice, 228 extra rows, 199 of them in the health-promoting group. With each pupil counted once, the difference in grades goes from P=0.03 to P=0.16.",
+  "reader_note": "Do not cite this study for a difference in grades between health-promoting and other schools.",
+  "reports": "Among 1,745 pupils, grades were slightly lower in health-promoting schools (6.66 against 6.81, P=0.03), and so was self-efficacy. The paper concludes that the effect of these school programmes is limited.",
+  "people": [
+   "1,745 pupils, 981 and 764",
+   "1,517 pupils, 782 and 735"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, the school in rows 323 to 590",
+    "prints": "268 pupils.",
+    "conflict": "134 pupils, each entered twice. For example rows 480 to 504 equal rows 455 to 479."
+   },
+   {
+    "where": "The school in rows 1290 to 1418",
+    "prints": "129 pupils.",
+    "conflict": "64 pupils. Rows 1370 to 1382 equal rows 1357 to 1369."
+   },
+   {
+    "where": "The school in rows 1583 to 1640",
+    "prints": "58 pupils.",
+    "conflict": "29 pupils, each entered twice."
+   },
+   {
+    "where": "All 228 copied rows",
+    "prints": "228 different pupils.",
+    "conflict": "Identical in all 166 columns, including weight, height, grades and every answer. No other school has a repeated row."
+   }
+  ],
+  "results": [
+   {
+    "what": "Grades",
+    "published": "6.66 against 6.81, P=0.03",
+    "once": "6.70 against 6.81, P=0.16"
+   },
+   {
+    "what": "Eating vegetables",
+    "published": "P=0.005",
+    "once": "P=0.09"
+   },
+   {
+    "what": "Self-efficacy",
+    "published": "30.10 against 30.75, P=0.0019",
+    "once": "30.20 against 30.73, P=0.016"
+   },
+   {
+    "what": "Sugary drinks",
+    "published": "P=0.019",
+    "once": "P=0.030"
+   }
+  ],
+  "holds": "The differences in self-efficacy, sugary drinks and parents' education.",
+  "innocent": "The file fits a double entry or a double paste of whole classes. The questionnaire was filled in once by each pupil, so a second round does not explain it. The pupils were still counted twice.",
+  "not_settled": "The tests here and in the paper treat pupils of one school as unrelated, which makes P values too small. The file names 25 schools and the paper says 43.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 7 times in Europe PMC and 16 in Crossref, including reviews of health-promoting schools. How they use it was not checked.",
+  "papers": [
+   {
+    "doi": "10.7717/peerj.13041",
+    "title": "A comparative study of life skills, lifestyle habits and academic performance in health promoting and non-health promoting schools in the Autonomous Community of Aragon, Spain",
+    "journal": "PeerJ",
+    "year": "2022",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S1. The data are an SPSS file, which PSPP or jamovi can open. Export it to a spreadsheet with a row number.\n2. Put patients 1 to 33 beside patients 218 to 250 and mark the cells that differ: none to two in each row.\n3. Look at ClinicalOutcome, CreatinineClearance and Sex in those rows.",
+  "id": "ST-175",
+  "matters": 2,
+  "title": "73 of 250 stroke patients are copies, nine with a different outcome",
+  "line": "In a study of 250 stroke patients the last 73 are copies of earlier ones, and nine who died in the first copy were discharged in the second.",
+  "plain": "The last 73 of the 250 stroke patients repeat earlier ones, 43 of them with one to three fields changed. In nine, a patient who died in the first row is discharged in the copy. That leaves at most 177. The link between stomach acid drugs and death (P=0.041) goes (0.07 to 0.24).",
+  "reader_note": "Do not use the death rate of 51% or the P values as coming from 250 patients.",
+  "reports": "Among 250 stroke patients in Karachi, 51% died. Death was linked with stomach acid drugs (proton pump inhibitors, P=0.041), statins (P=0.003), drug interactions (P=0.045) and hospital infection (P<0.001).",
+  "people": [
+   "250 patients",
+   "at most 177; as few as about 138 to 147 if every near-identical record is one person"
+  ],
+  "proof": [
+   {
+    "where": "SPSS file, rows 218 to 250 against rows 1 to 33",
+    "prints": "33 different patients.",
+    "conflict": "The same patients in the same order. At least 132 of 134 columns agree in each pair, including the blood counts."
+   },
+   {
+    "where": "Rows 200 to 216 against 142 to 158, and rows 184 to 198 against 113 to 127",
+    "prints": "32 different patients.",
+    "conflict": "The same patients in the same order, at least 132 of 134 columns."
+   },
+   {
+    "where": "Outcome in the 73 copies",
+    "prints": "Died or discharged, one for each patient.",
+    "conflict": "In nine pairs the earlier row says died and the copy says discharged. Kidney function changes in 19, always from impaired to not impaired."
+   }
+  ],
+  "results": [
+   {
+    "what": "Deaths",
+    "published": "128 of 250 (51%)",
+    "once": "97 of 177 (55%)"
+   },
+   {
+    "what": "Stomach acid drugs and death",
+    "published": "P=0.041",
+    "once": "P=0.070 to 0.24"
+   },
+   {
+    "what": "Drug interactions and death",
+    "published": "P=0.045",
+    "once": "P=0.007"
+   },
+   {
+    "what": "Hospital infection and death",
+    "published": "P<0.001",
+    "once": "P<0.001"
+   }
+  ],
+  "holds": "The links of death with hospital infection and with drug interactions.",
+  "innocent": "Entering the same forms twice would explain blocks in the same order. It does not explain why the outcome and kidney function changed, each time in one direction. Readmission does not fit, because the outcome is death or discharge and the blood counts are the same.",
+  "not_settled": "The number of patients depends on the cut-off. It is 219 if only exact copies go, 177 if the 73 copied rows go, and about 138 to 147 if every group of records that differ in four or five fields is taken as one person. Many fields are yes or no, so some near matches may be real patients. The two checks also differ on the statin result: one gets it from the file, the other does not.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 5 times in Europe PMC and 7 in Crossref, including a 2024 meta-analysis of infection after stroke. Whether that pooled it was not checked.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0295208",
+    "title": "A prospective observational study of estimating drug related problems and clinical outcomes in subtypes of stroke patients",
+    "journal": "PLOS ONE",
+    "year": "2024",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S4 (a csv file).\n2. Put patient 183 under patient 1, 184 under 2 and 185 under 3. Compare weight, height, income and the answers.\n3. Delete the column S_N and sort by Baseline_weight, Hgt and Monthly_income to see the pairs together.",
+  "id": "ST-176",
+  "matters": 2,
+  "title": "The last 73 of 255 tuberculosis patients are copies of earlier ones",
+  "line": "A survey of 255 tuberculosis patients holds 182, and one of its risk factors for late care, being underweight, disappears.",
+  "plain": "The survey reports 255 tuberculosis patients. Rows 183 to 255 are all copies of earlier patients with new serial numbers, so there are 182. With each patient counted once, one of the five published factors, being underweight, disappears (odds ratio 1.74, P=0.045, becomes 1.29, P=0.43).",
+  "reader_note": "Do not cite this survey for underweight as a cause of delay. Use 182, not 255, as its size.",
+  "reports": "Of 255 patients with tuberculosis, 56.9% came late for care. Weight loss, fatigue, seeing an informal provider first and being underweight went with delay. Good knowledge went with less.",
+  "people": [
+   "255 patients",
+   "182 patients"
+  ],
+  "proof": [
+   {
+    "where": "Data file, patients 183 to 188 against 1 to 6, and 191 to 199 against 11 to 19 (not counting the header row)",
+    "prints": "15 different patients.",
+    "conflict": "The same patients in the same order. At least 179 of 184 answers agree."
+   },
+   {
+    "where": "Patients 200 to 207 against 24 to 31, 208 to 213 against 37 to 42, 214 to 219 against 63 to 68, and 220 to 228 against 76 to 84",
+    "prints": "29 different patients.",
+    "conflict": "Copies in the same way."
+   },
+   {
+    "where": "All 73 rows from 183 to 255",
+    "prints": "73 different patients.",
+    "conflict": "Each matches an earlier row on at least 179 of 184 answers, and about half on all 184. The next closest pair of patients in the file agrees on 152."
+   }
+  ],
+  "results": [
+   {
+    "what": "Patients with delay",
+    "published": "145 of 255 (56.9%)",
+    "once": "101 of 182 (55.5%)"
+   },
+   {
+    "what": "Underweight",
+    "published": "OR 1.74 (1.01 to 3.00)",
+    "once": "OR 1.29 (0.69 to 2.44), P=0.43"
+   },
+   {
+    "what": "Weight loss",
+    "published": "OR 2.53 (1.35 to 4.74)",
+    "once": "OR 2.12 (1.02 to 4.37)"
+   },
+   {
+    "what": "Fatigue",
+    "published": "OR 2.38 (1.36 to 4.17)",
+    "once": "OR 2.70 (1.41 to 5.19)"
+   },
+   {
+    "what": "Informal provider first",
+    "published": "OR 2.24 (1.29 to 3.86)",
+    "once": "OR 2.36 (1.24 to 4.50)"
+   },
+   {
+    "what": "Good knowledge",
+    "published": "OR 0.44 (0.26 to 0.76)",
+    "once": "OR 0.53 (0.28 to 1.00), P=0.05"
+   }
+  ],
+  "holds": "The share with delay, and the links with weight loss, fatigue and seeing an informal provider first.",
+  "innocent": "Typing in forms a second time to check them would leave copies like these with small differences. The file fits that. The copies have new serial numbers and were counted as patients.",
+  "not_settled": "Which copy is right where answers differ. The two checks count the exact copies differently, 33 and 36 of 73.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 15 to 17 times in Europe PMC and 19 in Crossref, including meta-analyses. Whether they pooled it was not checked.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0255327",
+    "title": "Patient delay and associated factors among tuberculosis patients in Gamo zone public health facilities, Southern Ethiopia: An institution-based cross-sectional study",
+    "journal": "PLoS ONE",
+    "year": "2021",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article. In the abstract read the sentence on postnatal visits.\n2. In Table 5 find the row Postnatal visit to a health facility and read which column has 79.6: Control.\n3. For the copies, open the SPSS file in the supplementary data. Put rows 17 to 30 beside rows 724 to 737 and compare Agemom and Wealth_index_score.",
+  "id": "ST-177",
+  "matters": 2,
+  "title": "The abstract reverses the postnatal visit result; 27 women are copies",
+  "line": "A trial of phone support for new mothers says it raised postnatal visits, but its own Table 5 shows the opposite, 54.8% with support against 79.6% without, and 27 of the 743 women are copies.",
+  "plain": "The abstract says postnatal visits were more frequent with the phone programme, 79.6% against 54.8%. The paper's Table 5 and the data file show the reverse: 79.6% is the control group. Separately, the last 27 of the 743 women repeat earlier women's household data. The care score result holds.",
+  "reader_note": "Do not cite this trial as showing that phone support raises postnatal visits. Its own table shows fewer.",
+  "reports": "In 743 women in Ethiopia, a mobile phone programme improved newborn care (P=0.007). The abstract says postnatal visits were more frequent with it, 79.6% against 54.8%.",
+  "people": [
+   "743 women, 376 with the programme and 367 without",
+   "716 women, or about 713 if three more repeated codes are removed"
+  ],
+  "proof": [
+   {
+    "where": "Table 5, row Postnatal visit to a health facility",
+    "prints": "Abstract: 79.6% in the intervention group and 54.8% in the control group.",
+    "conflict": "Table 5: control 292 (79.6%), intervention 206 (54.8%). 292 is 79.6% of the 367 controls and 206 is 54.8% of the 376 in the intervention group, so the columns are labelled correctly."
+   },
+   {
+    "where": "Data file, columns Study_Group and PNC",
+    "prints": "The same percentages.",
+    "conflict": "Control 292 of 367, intervention 206 of 376, as in Table 5."
+   },
+   {
+    "where": "Data file, rows 717 to 743 against rows 9 to 15, 17 to 30 and 562 to 567",
+    "prints": "27 different women.",
+    "conflict": "The same age, wealth score and trial arm in the same order, under new codes. Some answers on care differ."
+   }
+  ],
+  "results": [
+   {
+    "what": "Postnatal visits, intervention against control",
+    "published": "79.6% against 54.8% (abstract)",
+    "once": "54.8% against 79.6% in Table 5. Still lower with the programme when the copies are removed."
+   },
+   {
+    "what": "Newborn care score",
+    "published": "Effect 0.393, P=0.007 (structural model)",
+    "once": "That model was not rerun. A simple comparison goes from P=0.020 to P=0.028 to 0.030."
+   }
+  ],
+  "holds": "The newborn care score is still better with the programme.",
+  "innocent": "The two percentages were probably swapped when the text was written: the table and the file agree with each other. Women in one neighbourhood can look alike, but not 27 in the same order hundreds of rows later.",
+  "not_settled": "Whether the visit question was coded the wrong way round in both the file and the table. Whether the last 27 women are real women with the wrong household data. The structural model was not rerun.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 4 times in Europe PMC and 6 in Crossref, including one 2026 review.",
+  "papers": [
+   {
+    "doi": "10.1093/inthealth/ihae080",
+    "title": "The effect of an interactive mobile health intervention to improve community-based essential neonatal care practices among postpartum women in northeast Ethiopia: a cluster randomized controlled trial",
+    "journal": "International Health",
+    "year": "2025",
+    "role": "in question",
+    "matters": 2
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data. The patient number is in the first column.\n2. Put patients 111 to 122 beside patients 187 to 198.\n3. Compare height, and weight and BMI at each time point: identical.\n4. Then compare age, hospitalization expenses and length of stay: slightly different.",
+  "id": "ST-178",
+  "matters": 1,
+  "title": "31 of 209 cancer patients are earlier patients with the age changed",
+  "line": "In a study of 209 cancer patients, at least 31 are earlier patients again with the same weight at five time points and a slightly different age and hospital bill.",
+  "plain": "The last 31 of the 209 patients repeat earlier patients: the same height, and the same weight and BMI at all five time points. In 30 of them the age is changed by a year or two, and in most the hospital bill is changed too. That leaves 172 to 178 patients. The paper's conclusion holds.",
+  "reader_note": "Use 172 to 178, not 209, as the number of patients. The finding that the two nutrition scores disagree still stands.",
+  "reports": "In 209 patients having surgery for head and neck cancer, the nutrition score PG-SGA found more patients at risk than NRS2002, and the two agreed poorly (kappa 0.229 on admission).",
+  "people": [
+   "209 patients",
+   "172 to 178 patients"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, patients 187 to 198 against patients 111 to 122 (numbers in the first column)",
+    "prints": "12 different patients.",
+    "conflict": "Sex, height, and weight and BMI at five time points agree in all 12."
+   },
+   {
+    "where": "Patients 199 to 204 against 131 to 136, 205 to 209 against 105 to 109, 182 to 186 against 19 to 23, and 179 to 181 against 8 to 10",
+    "prints": "19 different patients.",
+    "conflict": "The same."
+   },
+   {
+    "where": "Age in the 31 copies",
+    "prints": "An age for each patient.",
+    "conflict": "Changed in 30 of 31, up in 19 and down in 11. The hospital bill is changed in 29 and the length of stay in 26."
+   }
+  ],
+  "results": [
+   {
+    "what": "At risk on admission, NRS2002",
+    "published": "18 (8.6%)",
+    "once": "15 (8.4%) of 178, or 13 of 172"
+   },
+   {
+    "what": "At risk on admission, PG-SGA",
+    "published": "77 (36.8%)",
+    "once": "68 (38.2%) of 178, or 64 of 172"
+   },
+   {
+    "what": "Agreement on admission (kappa)",
+    "published": "0.229",
+    "once": "0.203 or 0.183"
+   }
+  ],
+  "holds": "The conclusion that the two scores disagree and that PG-SGA finds more patients at risk.",
+  "innocent": "Readmission of the same patient does not fit: ages go down as well as up, and weights are the same to the half kilogram at five time points. Chance is ruled out by that agreement. We found no ordinary cause for the changed ages.",
+  "not_settled": "The number of copies: one check finds 31, the other 37, counting patient 178 and five more pairs elsewhere in the list. Which copy is the original.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited twice in Europe PMC and 9 times in Crossref, including two 2026 systematic reviews. Whether they pooled it was not checked.",
+  "papers": [
+   {
+    "doi": "10.1097/MD.0000000000040025",
+    "title": "Application of NRS2002 and PG-SGA in nutritional assessment for perioperative patients with head and neck squamous cell carcinoma: An observational study",
+    "journal": "Medicine",
+    "year": "2024",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download the data file (DataSheet_2.csv).\n2. Sort by subject_id and highlight repeated values: 4,406 rows.\n3. Compare each pair on los_hospital (the same) and on Atrialfibrillation and map_min (often different).",
+  "id": "ST-179",
+  "matters": 1,
+  "title": "17,874 sepsis patients are 15,671, with 2,203 counted twice",
+  "line": "A study setting blood pressure targets in sepsis counts 2,203 of its patients twice, and in 889 of them the two copies disagree on whether the patient had atrial fibrillation.",
+  "plain": "The 17,874 patients are 15,671. 2,203 hospital stays are in the file twice, and most have a different blood pressure in each copy. In 889 pairs the copies disagree on atrial fibrillation, and in 471 they fall in different blood pressure groups. The main pattern holds with each patient counted once.",
+  "reader_note": "Read this as 15,671 patients. The link between blood pressure and kidney injury holds in simple models. The adjusted models were not rerun.",
+  "reports": "In 17,874 patients with sepsis, a mean arterial pressure of 65 to 73 mmHg, or 70 to 80 with known hypertension, went with less acute kidney injury.",
+  "people": [
+   "17,874 patients",
+   "15,671 patients"
+  ],
+  "proof": [
+   {
+    "where": "Data file, column subject_id",
+    "prints": "17,874 patients.",
+    "conflict": "15,671 different patient numbers. 2,203 appear exactly twice."
+   },
+   {
+    "where": "Length of stay and death within the 2,203 pairs",
+    "prints": "Two patients each.",
+    "conflict": "Hospital stay agrees in 2,201 pairs and death in all, so each pair is one stay."
+   },
+   {
+    "where": "Atrial fibrillation and pressure group within the pairs",
+    "prints": "One value for each patient.",
+    "conflict": "The copies disagree on atrial fibrillation in 889 pairs and on the group of mean pressure in 471."
+   }
+  ],
+  "results": [
+   {
+    "what": "Acute kidney injury",
+    "published": "5,833 of 17,874",
+    "once": "4,931 of 15,671"
+   },
+   {
+    "what": "Kidney injury, higher against lower mean pressure (simple model)",
+    "published": "OR 0.58 (0.53 to 0.63), from all rows",
+    "once": "OR 0.61 (0.56 to 0.67)"
+   }
+  ],
+  "holds": "The direction and size of the link between mean pressure and kidney injury, in simple models.",
+  "innocent": "The file fits a join of database tables that returned two lines for one stay, for example with two blood pressure readings. That is an ordinary cause. The lines were still counted as patients.",
+  "not_settled": "The adjusted and weighted models were not rerun. Which of the two blood pressures is right for each repeated patient.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 16 times in Europe PMC and 19 in Crossref.",
+  "papers": [
+   {
+    "doi": "10.3389/fimmu.2022.1060612",
+    "title": "The blood pressure targets in sepsis patients with acute kidney injury: An observational cohort study of multiple ICUs",
+    "journal": "Frontiers in Immunology",
+    "year": "2022",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S1. Use Sheet2.\n2. Compare rows 585 to 598 with rows 662 to 675 on age, OP_side, BMI and fuperiod: the same.\n3. Compare CKD in the same rows.",
+  "id": "ST-180",
+  "matters": 1,
+  "title": "717 carotid operations are 631; the last 86 are second copies",
+  "line": "A study of 717 operations on the neck artery lists 86 of them twice, so 631 were done, and its rate of re-narrowing changes little.",
+  "plain": "The paper counts 717 operations in 660 patients. The last 86 rows of the file are second copies of earlier operations, which leaves 631 in 579 patients. The rate of re-narrowing goes from 2.8% to 3.2%, and the higher risk in women just holds (P=0.03 becomes 0.04).",
+  "reader_note": "Use 20 of 631 (3.2%), not 20 of 717, as the rate of re-narrowing.",
+  "reports": "After 717 operations on the carotid artery in 660 patients, the artery narrowed again in 20 (2.8%). Women had a higher risk (hazard ratio 3.01, P=0.03).",
+  "people": [
+   "717 operations in 660 patients",
+   "631 operations in 579 patients"
+  ],
+  "proof": [
+   {
+    "where": "Sheet2, rows 633 to 718",
+    "prints": "86 further operations.",
+    "conflict": "Copies of rows 94 to 108 and 561 to 632. Same sex, side, narrowing, BMI and follow-up time."
+   },
+   {
+    "where": "Chronic kidney disease (CKD) in the 86 pairs",
+    "prints": "One value for each patient.",
+    "conflict": "The two copies disagree in about 35 pairs."
+   },
+   {
+    "where": "Re-narrowing in the copied rows",
+    "prints": "None.",
+    "conflict": "So the copies add operations and no events, which makes the printed rate too low."
+   }
+  ],
+  "results": [
+   {
+    "what": "Re-narrowing",
+    "published": "20 of 717 (2.8%)",
+    "once": "20 of 631 (3.2%)"
+   },
+   {
+    "what": "Women against men",
+    "published": "HR 3.01 (1.09 to 8.35), P=0.03",
+    "once": "HR 2.88 (1.04 to 8.00), P=0.042 (one check)"
+   }
+  ],
+  "holds": "The low rate of re-narrowing, and the higher risk in women, on 20 events.",
+  "innocent": "Operations on both sides are ordinary and were allowed for: the copies are on the same side. A second paste of part of the list fits the file. The published totals include the copies.",
+  "not_settled": "Which value of kidney disease is right in the pairs that disagree. The full set of hazard ratios was not rerun.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 4 times in Europe PMC and 5 in Crossref.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0244544",
+    "title": "Duplex ultrasound findings and clinical outcomes of carotid restenosis after carotid endarterectomy",
+    "journal": "PLoS ONE",
+    "year": "2020",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data. Use Sheet1.\n2. Compare rows 2 to 17 with rows 18 to 33: every cell agrees.\n3. Count the rows with Training = 1 and Test = 1: 32, all from those two blocks.",
+  "id": "ST-181",
+  "matters": 1,
+  "title": "A CPR trial group of 32 people is 16 people entered twice",
+  "line": "In a CPR trial, the group that used the feedback device in both training and testing is 16 people entered twice, and the main result stands without the copies.",
+  "plain": "In this CPR trial the group that had the feedback device in both training and testing is reported as 32 people. It is 16 people entered twice, so the file holds 121 people, not 137. With each person counted once, the device used during the test still gives better compressions.",
+  "reader_note": "Do not pool the group with feedback at both stages as 32 people. The result for the device during the test holds.",
+  "reports": "Participants were randomised to use a feedback device during CPR training, during a simulated cardiac arrest, both or neither. The device during the simulated arrest gave better compressions.",
+  "people": [
+   "160 randomised; 137 in the file, 32 of them with feedback both times",
+   "121 people, 16 of them with feedback both times"
+  ],
+  "proof": [
+   {
+    "where": "Sheet1, rows 18 to 33 against rows 2 to 17",
+    "prints": "16 different people.",
+    "conflict": "Identical in all 14 columns, including height, weight and every compression measurement."
+   },
+   {
+    "where": "Group with Training = 1 and Test = 1",
+    "prints": "32 people.",
+    "conflict": "All 32 rows are these two blocks: 16 people. No other group has copies."
+   }
+  ],
+  "results": [
+   {
+    "what": "Depth, four groups",
+    "published": "P=0.011",
+    "once": "P=0.008 or 0.027, depending on the test"
+   },
+   {
+    "what": "Device during the test, compression quality",
+    "published": "Better",
+    "once": "Still better, with P between 0.0001 and 0.018"
+   }
+  ],
+  "holds": "The main result: compressions are better when the device is used during the simulated arrest. The averages of the copied group do not change, only its size.",
+  "innocent": "A double paste of one group fits the file. A training row and a test row for one person does not, because all 14 columns agree. The copies are counted in the reported group size of 32.",
+  "not_settled": "What happened to the 23 people between 160 randomised and 137 in the file. Some percentages for one group differ between the paper and the file (one check).",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 11 times in Europe PMC and 12 in Crossref. The 2025 resuscitation guidelines and consensus documents of the American Heart Association, ILCOR and the European Resuscitation Council cite it. How they use it was not checked.",
+  "papers": [
+   {
+    "doi": "10.1186/s13019-024-02669-z",
+    "title": "Comparison of the effects of using feedback devices for training or simulated cardiopulmonary arrest",
+    "journal": "Journal of Cardiothoracic Surgery",
+    "year": "2024",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S3 (SPSS format). PSPP or jamovi can open it.\n2. Put Wealth_index_score of rows 17 to 30 beside rows 745 to 758: identical.\n3. Compare EPPC_USE_POST in the same rows: it differs in some.",
+  "id": "ST-182",
+  "matters": 1,
+  "title": "The last 27 women in a contraception trial have earlier women's data",
+  "line": "In a contraception trial of 764 women, the last 27 carry the household details of 27 earlier women, 13 of them with a different outcome, and the main result stands without them.",
+  "plain": "The last 27 of the 764 women repeat 27 earlier women's household details and wealth score, in the same order under new codes. Their contraceptive use differs in 13 of the 27. The main result holds without them: about 51% used contraception with the phone programme and 38% without.",
+  "reader_note": "Read this trial as about 733 to 737 women. The effect on contraceptive use holds.",
+  "reports": "In 764 women after birth, a mobile phone programme raised the use of modern contraception from 38% to 51.6% (adjusted odds ratio 1.6).",
+  "people": [
+   "764 women, 383 with the programme and 381 without",
+   "733 to 737 women with their own data"
+  ],
+  "proof": [
+   {
+    "where": "Data file, rows 738 to 744 against 9 to 15, rows 745 to 758 against 17 to 30, and rows 759 to 764 against 574 to 579",
+    "prints": "27 different women.",
+    "conflict": "The same trial arm and wealth score in all 27, in the same order. Education and work agree too."
+   },
+   {
+    "where": "Contraceptive use in the same pairs",
+    "prints": "An outcome for each woman.",
+    "conflict": "It differs in 13 of 27. The cluster number differs in 14."
+   }
+  ],
+  "results": [
+   {
+    "what": "Contraceptive use",
+    "published": "51.6% against 38%",
+    "once": "51.1% to 51.4% against 38.1%"
+   },
+   {
+    "what": "Simple odds ratio",
+    "published": "1.72, from all rows",
+    "once": "1.70 to 1.72"
+   }
+  ],
+  "holds": "The main result, a higher use of contraception with the programme.",
+  "innocent": "Women in one neighbourhood can look alike, but not 27 in the same order hundreds of rows later. If household data were pasted onto the wrong women, the file would look like this.",
+  "not_settled": "Whether the last 27 are real women with the wrong household data, or copies with changed answers. One check also found four more codes used twice. The same pattern is in the data of a second report from this trial (10.1093/inthealth/ihae080).",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited twice.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0310124",
+    "title": "Effectiveness of an Interactive Mobile Health Intervention (IMHI) to enhance the adoption of modern contraceptive methods during the early postpartum period among women in Northeast Ethiopia: A cluster Randomized Controlled Trial (RCT)",
+    "journal": "PLOS ONE",
+    "year": "2024",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data workbook. Woman 1 is in row 2.\n2. Compare rows 3 and 139, then rows 7 and 117, on the interview columns: age, partner's age, ages at first period, sex and pregnancy.\n3. Then compare HPV status in the same rows.",
+  "id": "ST-183",
+  "matters": 1,
+  "title": "At least 21 of 500 women screened for HPV are repeats",
+  "line": "A survey of the cervical cancer virus HPV in 500 women includes between 21 and 39 repeats, some with a different HPV result in each copy, and the overall rate hardly moves.",
+  "plain": "Between 21 and 39 of the 500 women repeat another woman's whole interview under a new code. In some of the pairs the HPV result differs between the copies. The overall rate hardly moves: 37.2% becomes 37.3% to 37.6%.",
+  "reader_note": "The rate of 37% can be used, for about 461 to 479 women. Treat the counts of single HPV types with more care.",
+  "reports": "Among 500 women screened in Kumasi, Ghana, 37.2% had HPV. The paper lists how common each type is.",
+  "people": [
+   "500 women",
+   "about 461 to 479 women"
+  ],
+  "proof": [
+   {
+    "where": "Data file, women 353 to 359 against women 393 to 399 (not counting the header row)",
+    "prints": "14 different women.",
+    "conflict": "Five of the rows repeat the interview of a woman 40 rows earlier (one check)."
+   },
+   {
+    "where": "Women 1, 7 and 117; 2 and 138; 6 and 116; 401 and 407; 403 and 409",
+    "prints": "11 women.",
+    "conflict": "Five. Nearly all background answers agree, including ages at first period, sex and pregnancy."
+   },
+   {
+    "where": "HPV result in women 2 and 138, 6 and 116, 1 and 7",
+    "prints": "One result for each woman.",
+    "conflict": "Positive in one copy and negative in the other."
+   }
+  ],
+  "results": [
+   {
+    "what": "Women with HPV",
+    "published": "186 of 500 (37.2%)",
+    "once": "180 of 479 (37.6%) or 172 of 461 (37.3%)"
+   }
+  ],
+  "holds": "The overall rate of HPV.",
+  "innocent": "One woman sampled twice under two codes would explain the copies and the different test results. The paper counts 500 women, one for each code.",
+  "not_settled": "The number of repeats depends on how alike two interviews must be. One check finds 21 in 17 sets, the other 39 in 32 groups. The age-standardised rate and the rates of single types were not rerun.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 26 times in Europe PMC and 28 in Crossref, including systematic reviews of HPV. Whether they pooled it was not checked.",
+  "papers": [
+   {
+    "doi": "10.1177/10732748221094721",
+    "title": "Prevalence and Distribution of Vaccine-Preventable Genital Human Papillomavirus(HPV) Genotypes in Ghanaian Women Presenting for Screening",
+    "journal": "Cancer Control : Journal of the Moffitt Cancer Center",
+    "year": "2022",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download its data. Use the sheet Data. Patient 1 is in row 2.\n2. Compare row 134 with row 150, and row 141 with row 143: only the index differs.\n3. Compare row 170 with row 191 and read the last three columns.\n4. Compare rows 548 to 556 with rows 570 to 578.",
+  "id": "ST-184",
+  "matters": 1,
+  "title": "27 of 819 COVID patients are listed twice, one both alive and dead",
+  "line": "A COVID study of 819 patients lists 27 of them twice, at least one as a survivor in one row and dead in the other, and its main risk factors stand.",
+  "plain": "27 of the 819 patients are in the file twice, which leaves 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once.",
+  "reader_note": "Use 792 as the number of patients. The links of creatinine and kidney disease with death hold.",
+  "reports": "In 819 patients admitted with COVID-19 in Lebanon, high creatinine was linked with death (P=0.002), as were chronic kidney disease (P=0.001) and shortness of breath.",
+  "people": [
+   "819 patients",
+   "792 patients"
+  ],
+  "proof": [
+   {
+    "where": "Sheet Data, patients 133 and 149, 140 and 142, 151 and 165, 163 and 191, 193 and 221 (not counting the header row)",
+    "prints": "Ten patients.",
+    "conflict": "Five. Every column agrees except the index number."
+   },
+   {
+    "where": "Patients 569 to 577 against 547 to 555",
+    "prints": "Nine different patients.",
+    "conflict": "The same nine in the same order, with 2 to 12 columns that differ besides the index."
+   },
+   {
+    "where": "Patients 169 and 190",
+    "prints": "Two patients.",
+    "conflict": "The same blood results. One row says survived and the other says dead."
+   }
+  ],
+  "results": [
+   {
+    "what": "Creatinine and death",
+    "published": "P=0.002",
+    "once": "In a simplified model P=0.010 with all rows and P=0.024 once (one check)"
+   },
+   {
+    "what": "Kidney disease and death",
+    "published": "P=0.001",
+    "once": "OR 2.23 with all rows and 2.37 (1.43 to 3.92) once (one check)"
+   },
+   {
+    "what": "Deaths",
+    "published": "213 of 819 (26.0%)",
+    "once": "202 of 792 (25.5%) (one check)"
+   }
+  ],
+  "holds": "The main risk factors for death: creatinine, kidney disease, age and shortness of breath.",
+  "innocent": "Two people entering the same chart fits many of the pairs. That is an ordinary cause. Both rows were still counted as patients.",
+  "not_settled": "The paper's full model was not rerun. Which row of a pair is right where they disagree. One check found a second pair with a different outcome, patients 553 and 575.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited twice.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0275101",
+    "title": "Observational study of factors associated with morbidity and mortality from COVID-19 in Lebanon, 2020–2021",
+    "journal": "PLoS ONE",
+    "year": "2022",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S4. Use the sheet TIROIDI DEFIN. Patient 1 is in row 2.\n2. Compare rows 193 to 203 with rows 443 to 453 on weight, height, neck circumference and the scores.\n3. Compare rows 307 to 309 with rows 390 to 392 and read the column AGE.",
+  "id": "ST-185",
+  "matters": 1,
+  "title": "24 of 500 thyroid surgery patients are repeats, many with a new age",
+  "line": "A study of 500 consecutive thyroid surgery patients includes at least 24 repeats, some with the age changed by decades, and its main finding stands.",
+  "plain": "At least 24 of the 500 patients are copies of others, which leaves about 476. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds.",
+  "reader_note": "Read this as about 476 patients. Neck circumference as a predictor holds.",
+  "reports": "In 500 consecutive patients having thyroid surgery, 48 (9.6%) were hard to intubate. A neck of 40 cm or more was a strong predictor.",
+  "people": [
+   "500 patients",
+   "about 476 patients"
+  ],
+  "proof": [
+   {
+    "where": "Sheet TIROIDI DEFIN, patients 442 to 452 against 192 to 202 (not counting the header row)",
+    "prints": "11 different patients.",
+    "conflict": "The same 11 in the same order. Weight or height, and so BMI, differs in six."
+   },
+   {
+    "where": "Patients 389 to 391 against 306 to 308, and 396 and 397 against 313 and 314",
+    "prints": "Five different patients.",
+    "conflict": "The same neck size and scores. The age is changed in all five, by 4 to 32 years."
+   },
+   {
+    "where": "Single pairs, for example 231 and 345, 302 and 350, 365 and 404",
+    "prints": "Different patients.",
+    "conflict": "Repeats of one patient."
+   }
+  ],
+  "results": [
+   {
+    "what": "Difficult intubation",
+    "published": "48 of 500 (9.6%)",
+    "once": "48 of about 476 (10.1%)"
+   },
+   {
+    "what": "Neck of 40 cm or more, adjusted odds ratio",
+    "published": "6.68 (3.12 to 14.3)",
+    "once": "6.65 (3.10 to 14.29) (one check)"
+   },
+   {
+    "what": "Neck of 40 cm or more, simple odds ratio",
+    "published": "7.90, from all rows",
+    "once": "7.63 (one check)"
+   }
+  ],
+  "holds": "The main finding: neck circumference predicts difficult intubation.",
+  "innocent": "A second operation on the same patient could explain a few pairs. It does not explain a block of 11 in the same order, or an age 32 years lower.",
+  "not_settled": "The exact number of repeats: both checks find 24, but not all the same pairs. Which copy has the right age and weight.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 13 times in Europe PMC and 19 in Crossref, including the 2022 American Society of Anesthesiologists guideline on the difficult airway. How it is used there was not checked.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0212976",
+    "title": "Prediction of difficult tracheal intubations in thyroid surgery. Predictive value of neck circumference to thyromental distance ratio",
+    "journal": "PLoS ONE",
+    "year": "2019",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
+ },
+ {
+  "status": "confirmed",
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "ask": "",
+  "trials": [],
+  "scripts": [],
+  "lean": null,
+  "anonymous": false,
+  "sign_off": "1. Open the article and download S2 (SPSS format). PSPP or jamovi can open it. Export it to a spreadsheet with a row number.\n2. Copy the ages of patients 52 to 89 beside patients 1 to 38 and subtract: 38 zeros.\n3. Do the same for BMI: no zeros.",
+  "id": "ST-186",
+  "matters": 1,
+  "title": "38 of 89 dialysis patients carry other patients' ages",
+  "line": "In a dialysis trial, the last 38 of 89 patients have the ages of the first 38 in the same order, so its table of starting ages is not right, and the infection results do not use them.",
+  "plain": "Patients 52 to 89 have the same ages, to one decimal, and the same sex as patients 1 to 38, in the same order. Everything else about them differs. The table comparing the two arms at the start used these ages. The infection results do not use age or sex.",
+  "reader_note": "Do not rely on the comparison of age and sex between the arms. The infection results are not touched by this.",
+  "reports": "In 89 dialysis patients, daily chlorhexidine care of the catheter site reduced Staphylococcus aureus there: 5.0% against 22.9% at 6 months and 8.6% against 28.1% at 12 months. The arms were similar in age (54.2 against 54.7 years, P=0.852).",
+  "people": [
+   "89 patients",
+   "89 patients, but at most 51 with their own age"
+  ],
+  "proof": [
+   {
+    "where": "Data file, column age, rows 52 to 89 against rows 1 to 38",
+    "prints": "38 different patients.",
+    "conflict": "The same age, to one decimal, in 38 of 38."
+   },
+   {
+    "where": "Column sex, same rows (one check, seen again in the file)",
+    "prints": "38 different patients.",
+    "conflict": "The same in 38 of 38."
+   },
+   {
+    "where": "BMI and time on dialysis, same rows",
+    "prints": "Different.",
+    "conflict": "They agree in 0 of 38, so these are different patients carrying the wrong ages."
+   }
+  ],
+  "results": [
+   {
+    "what": "Age, control against intervention",
+    "published": "54.2 against 54.7, P=0.852",
+    "once": "The right ages cannot be recovered."
+   },
+   {
+    "what": "Staphylococcus aureus at 6 months",
+    "published": "22.9% against 5.0%",
+    "once": "Unchanged: does not use age or sex"
+   },
+   {
+    "what": "At 12 months",
+    "published": "28.1% against 8.6%, P=0.037",
+    "once": "Unchanged"
+   }
+  ],
+  "holds": "The infection results, which are the point of the trial.",
+  "innocent": "A paste of two columns onto the wrong rows fits the file. Repeated patients do not, because the other columns differ.",
+  "not_settled": "The true ages, and whether the arms were alike in age and sex. One check notes that a stricter test (Fisher) gives P=0.055 rather than 0.037 for the 12-month result. That has nothing to do with the copied ages.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 4 times in Europe PMC and 5 in Crossref, including one 2020 review.",
+  "papers": [
+   {
+    "doi": "10.1371/journal.pone.0184859",
+    "title": "Bacterial colonization patterns in daily chlorhexidine care at the exit site in peritoneal dialysis patients—A prospective, randomized controlled trial",
+    "journal": "PLoS ONE",
+    "year": "2017",
+    "role": "in question",
+    "matters": 1
+   }
+  ]
  }
 ]
