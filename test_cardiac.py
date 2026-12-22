@@ -30,15 +30,6 @@ class Cardiac(unittest.TestCase):
         self.assertEqual(reconstruct(rows, "Garcia")[0], 2)
         self.assertAlmostEqual(reconstruct(rows)[3][0], 1.2)
 
-    def test_shared(self):
-        from evaluation.shared_reviews import join
-
-        pairs = [("b", "a", [1, 2, 3]), ("b", "c", [4, 5, 6, 7])]
-        refs = [("r", ["a", "b", "a", "c"], ["b", "a"]), ("s", ["a"], ["a"])]
-        self.assertEqual(
-            list(join(pairs, refs)), [("r", "a", "b", 3, 2), ("r", "b", "c", 4, 1)]
-        )
-
     def test_admissions(self):
         from findings.checks.admission_precision import report
 

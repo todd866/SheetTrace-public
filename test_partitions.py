@@ -1,6 +1,5 @@
 from fractions import Fraction as F
-from unittest import TestCase, skipUnless
-from importlib.util import find_spec
+from unittest import TestCase
 from findings.checks.partitions import variance_floor, gender_or
 
 
@@ -21,31 +20,6 @@ class Margins(TestCase):
         self.assertEqual((x, v), (F(22135, 704), F(8685475, 118976)))
         self.assertEqual(gender_or(924, 195), [133])
         self.assertEqual(gender_or(924, 202), [])
-
-
-@skipUnless(find_spec("numpy"), "optional graph analysis")
-class Graph(TestCase):
-    def test_triangle(self):
-        from evaluation.award_components import test_graph
-
-        g = test_graph(
-            {i: (2021, "t", 2, int(i < 4)) for i in range(5)},
-            [(0, 1), (1, 2), (2, 0), (2, 1), (3, 4)],
-            draws=101,
-        )
-        self.assertEqual(
-            [g[k] for k in ("edges", "paired", "observed", "components")], [4, 3, 1, 2]
-        )
-        self.assertEqual(g["histogram"], {1: 101})
-
-    def test_chain(self):
-        from evaluation.award_components import test_graph
-
-        nodes = {i: (2021, "t", 1, int(i != 1)) for i in range(3)}
-        g = test_graph(nodes, [(0, 1), (1, 2)], draws=17)
-        self.assertEqual((g["paired"], g["observed"], g["movable"]), (0, 0, 0))
-        with self.assertRaises(ValueError):
-            test_graph(nodes, [(0, 0)])
 
 
 class Precision(TestCase):

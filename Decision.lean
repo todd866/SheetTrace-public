@@ -1,51 +1,5 @@
 import Std
 
-namespace SheetTrace
-
--- A measurement preserves a chosen action on the states of interest exactly
--- when every pair it merges has the same action. A default handles unused values.
-theorem decisionFactors {State Measurement Action : Type}
-    (measure : State → Measurement) (best : State → Action) (fallback : Action) :
-    (∃ rule : Measurement → Action, ∀ s, rule (measure s) = best s) ↔
-      (∀ s t, measure s = measure t → best s = best t) := by
-  classical
-  constructor
-  · rintro ⟨rule, ok⟩ s t eq
-    rw [← ok s, ← ok t, eq]
-  · intro same
-    let rule := fun y => if h : ∃ s, measure s = y then best (Classical.choose h) else fallback
-    refine ⟨rule, ?_⟩
-    intro s
-    have h : ∃ t, measure t = measure s := ⟨s, rfl⟩
-    simp only [rule, dite_eq_left h]
-    exact same _ _ (Classical.choose_spec h)
-
--- The treated favourable counts in a hypothetical subgroup and its complement.
--- The comparator split (81/101, 322/404) is identical in both constructions.
-def compatible (x y : Nat) : Prop :=
-  x ≤ 114 ∧ y ≤ 456 ∧ x+y = 463 ∧ 114+456 = 570 ∧
-  81 ≤ 101 ∧ 322 ≤ 404 ∧ 81+322 = 403 ∧ 101+404 = 505
-
-theorem oppositeContrasts :
-    compatible 96 367 ∧ compatible 86 377 ∧
-    96*101 > 81*114 ∧ 86*101 < 81*114 := by
-  unfold compatible
-  decide
-
--- Even with the subgroup denominators and comparator cells given, the treated
--- total cannot determine the sign of the subgroup's observed rate difference.
-theorem signNotIdentified :
-    ¬ ∃ rule : Nat → Bool, ∀ x y, compatible x y →
-      rule (x+y) = decide (x*101 > 81*114) := by
-  rintro ⟨rule, correct⟩
-  have h := correct 96 367 oppositeContrasts.1
-  have k := correct 86 377 oppositeContrasts.2.1
-  change rule 463 = true at h
-  change rule 463 = false at k
-  simp [h] at k
-
-end SheetTrace
-
 namespace SheetTrace.Rapid
 
 -- x and y count primary events among six and five people removed.
@@ -175,52 +129,6 @@ theorem earlyBound (earlyHigh earlyLow : Nat)
 
 end SheetTrace.Discharge
 
-namespace SheetTrace.Tests
-
--- A fixed deterministic rejection rule is itself a one-bit statistic.
-theorem oneBit {X : Type} (reject : X → Bool) :
-    ∃ encode : X → Bool, ∃ read : Bool → Bool, ∀ x, read (encode x) = reject x :=
-  ⟨reject, id, fun _ => rfl⟩
-
--- A common record suffices exactly when all the tests agree on every pair it merges.
-theorem family {X Q M : Type} (record : X → M) (test : Q → X → Bool) :
-    (∀ q, ∃ read : M → Bool, ∀ x, read (record x) = test q x) ↔
-    (∀ x y, record x = record y → ∀ q, test q x = test q y) := by
-  constructor
-  · intro all x y h q
-    exact (SheetTrace.decisionFactors record (test q) false).mp (all q) x y h
-  · intro same q
-    exact (SheetTrace.decisionFactors record (test q) false).mpr
-      (fun x y h => same x y h q)
-
--- If any coordinate may be queried later, exact answers recover the entire vector.
-theorem recoverBits {I M : Type} (record : (I → Bool) → M)
-    (ok : ∀ i : I, ∃ read : M → Bool, ∀ x, read (record x) = x i) :
-    ∃ recover : M → I → Bool, ∀ x, recover (record x) = x := by
-  classical
-  refine ⟨fun m i => Classical.choose (ok i) m, ?_⟩
-  intro x
-  funext i
-  exact Classical.choose_spec (ok i) x
-
--- More downstream computation cannot distinguish inputs with identical records.
-theorem collision {X M Y : Type} (record : X → M) (ai : M → Y)
-    (x y : X) (same : record x = record y) : ai (record x) = ai (record y) :=
-  congrArg ai same
-
-end SheetTrace.Tests
-
-namespace SheetTrace.Tests
-
--- Finite populations represented as lists with repetitions. Permutation of
--- measured values preserves the number of rejections of every fixed test.
-theorem equalMeasuredLaw {X M : Type} (m : X → M) (reject : M → Bool)
-    (a b : List X) (same : (a.map m).Perm (b.map m)) :
-    ((a.map m).filter reject).length = ((b.map m).filter reject).length :=
-  (same.filter reject).length_eq
-
-end SheetTrace.Tests
-
 namespace SheetTrace.Diary
 
 -- After clearing denominators in Welch's formula with 10 and 11 people.
@@ -336,22 +244,6 @@ end SheetTrace.Troponin
 
 namespace SheetTrace.Falsification
 
--- A fixed rejection region always admits a one-bit readout.
-theorem oneBit {X : Type} (reject : X → Prop) :
-    ∃ bit : X → Bool, ∀ x, bit x = true ↔ reject x := by
-  classical
-  exact ⟨fun x => decide (reject x), fun x => by simp⟩
-
--- If future tests can query every coordinate, a common summary preserving
--- all their verdicts must distinguish every input, even for infinite I.
-theorem allCoordinates {I M : Type} (summary : (I → Bool) → M)
-    (readout : I → M → Bool)
-    (exactRead : ∀ i x, readout i (summary x) = x i) :
-    Function.Injective summary := by
-  intro x y h
-  funext i
-  rw [← exactRead i x, ← exactRead i y, h]
-
 -- The displayed Perepu comparison and the source point in opposite directions.
 theorem perepu : 13 * 86 > 2 * 87 ∧ 13 * 86 < 18 * 87 := by decide
 
@@ -422,20 +314,6 @@ theorem membershipRanking {X : Type} (seen death : X → Bool)
   rw [agrees a ha, agrees b hb, da, db]
   decide
 end SheetTrace.ProfileOverlap
-
-namespace SheetTrace
-
--- Each individual challenge returns one bit. If a common record can answer
--- every coordinate challenge, it must distinguish every possible bit vector.
-theorem allChallenges {I Record : Type} (record : (I → Bool) → Record)
-    (answer : Record → I → Bool)
-    (correct : ∀ x i, answer (record x) i = x i) :
-    ∀ x y, record x = record y → x = y := by
-  intro x y h
-  funext i
-  rw [← correct x i, ← correct y i, h]
-
-end SheetTrace
 
 namespace SheetTrace.Cabins
 
