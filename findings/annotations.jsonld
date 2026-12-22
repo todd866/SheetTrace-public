@@ -1,2279 +1,1945 @@
 {
-  "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/annotations.jsonld",
-  "type": "AnnotationPage",
-  "items": [
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-001.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Ignoring serial numbers, 15 of 62 records repeat earlier patterns. The origin and number of distinct participants remain unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-001.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0251277"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-002.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two reports describe one trial. The later report's seven adverse event counts sum to four while the printed total is two. The correct count is unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-002.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1007/s12070-021-02616-7",
-        "https://doi.org/10.1007/s12070-022-03106-0"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-003.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two studies report matching control fractions for 13 symptoms and six daily PCR counts. A shared comparator is plausible. Participant overlap is unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-003.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7150/ijbs.76699",
-        "https://doi.org/10.1016/j.imr.2023.100950"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-004.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Five entries under p-value headings exceed one. The intended labels or values need clarification. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-004.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fpubh.2022.921953"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-005.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Latin and Cyrillic letters occur in the same words in five PDFs. The origin is unknown. This observation concerns search reliability only. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-005.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1002/iid3.517",
-        "https://doi.org/10.1016/j.amsu.2022.104026",
-        "https://doi.org/10.1016/j.amsu.2022.104105",
-        "https://doi.org/10.1016/j.amsu.2022.104748",
-        "https://doi.org/10.1177/10760296221131802"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-006.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two baseline totals disagree with the arm counts. Four pairs of rows have the same printed counts and differing p-values. The test comparison assumes equal denominators across rows. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-006.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1097/mjt.0000000000002118"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-007.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Baseline heart failure counts sum to 15 against 18 printed. Table 2 subgroup denominators support 18. A transcription error is plausible. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-007.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.chest.2022.05.009"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-008.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Day three lists seven overall and one in each arm. The original tabulation would clarify the five-person difference. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-008.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12879-023-08856-y"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-009.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Group death counts sum to 334 against 274 overall. Three mortality p-values match the preceding line under a Pearson check. A layout error is plausible. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-009.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1093/jacamr/dlaf262"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-010.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Four selected point estimates fall outside the paired 95% intervals after allowing for rounding. The original interval methods and intended entries are unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-010.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/jof9080838",
-        "https://doi.org/10.3390/v15051199",
-        "https://doi.org/10.1513/annalsats.202106-705oc",
-        "https://doi.org/10.1007/s12072-021-10181-y"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-011.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The filed plan sizes the trial on glucose and the paper on clinical events. Outcome priorities differ between the current registry and paper. The timing of any amendment is unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-011.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1038/s41598-021-04511-1"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-012.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Six ROC rows coincide across reports with different cohort sizes. Five predictive-value and accuracy triples each imply 150 deaths and 103 discharges under ordinary rounding. The analysis populations remain unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-012.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7759/cureus.57551",
-        "https://doi.org/10.7759/cureus.77602"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-013.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The review mixes trial averages and individual measurements. RAPID contributes 227 or 238 participants below the cutoff to the high group of 1,348. The trial table and figures reverse the subgroup sizes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-013.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1007/s10238-022-00876-3",
-        "https://doi.org/10.1136/bmj.n2400"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-014.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The review lists a 72-hour total as daily exposure and plots 35 events as intubations where the trial reports 11 ventilations. Omitting the trial changes the pooled odds ratio from 0.77 to 0.75. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-014.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12890-023-02442-3",
-        "https://doi.org/10.1136/bmj-2021-068585",
-        "https://doi.org/10.1007/s11739-023-03434-1"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-015.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two tables assign the same ventilation-free means to opposite arms. The registry agrees with Table 3. The last adjusted analysis includes 28 of 61 people. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-015.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1136/bmjopen-2023-076142"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-016.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The first report describes mortality curves for 120 patients. Exact binomial intervals fit 13 deaths and 47 survivors. Its Pearson table also fits 60 observations. The analysis populations remain unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-016.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.2144/fsoa-2022-0082",
-        "https://doi.org/10.3389/fimmu.2023.1145840"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-017.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Under conventional two-predictor ordinary least squares, the reported standardized slopes, R-squared and sample limit imply an absolute burnout t statistic at most 5.405. Table 4 prints 5.88 in magnitude. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-017.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1177/23779608261504114"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-018.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Table 1 reports diabetes in 26 patients. The matched parent records flag 304 for diabetes and 26 for malignancy. Six P/F centres labelled as medians agree with means. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-018.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0344866",
-        "https://doi.org/10.1371/journal.pone.0293476"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-019.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The archived JPEG files for Figure EV1 and Figure 3 are identical. The PDF and journal HTML show distinct experiments. This is a retrieval discrepancy. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-019.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1038/s44319-024-00216-4"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-020.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The historical risk threshold uses a discharge-relative bleeding risk. The cited trial counted from the first dose. The two windows can give different decisions under the same assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-020.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.chest.2020.05.559",
-        "https://doi.org/10.1055/s-0040-1705137",
-        "https://doi.org/10.1177/1076029619886022",
-        "https://doi.org/10.1007/s11239-011-0549-x",
-        "https://doi.org/10.1371/journal.pmed.1002797",
-        "https://doi.org/10.1182/bloodadvances.2021005945"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-021.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "With a decimal correction hypothesis, an independent-observation calculation reproduces the cough statistic. Identical daily distributions permit different participant-level intervals. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-021.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.31488/EJRM.121"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-022.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Zero reference strokes preclude two identified finite contrasts under an ordinary categorical Cox fit to the displayed events. Two other interval entries need reconciliation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-022.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fcvm.2022.978420"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-023.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A duration restriction removes 37 people and half the events. Identical arm marginals permit different outcomes among those who would continue on either assignment. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-023.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://clinicaltrials.gov/study/NCT04870606"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-024.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Among 96 severe or critical entries, 24 distinct metabolite profiles remain. Our random forest averaged 92.4% accuracy splitting rows and 50.5% holding profiles together. Original folds unknown. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-024.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0302977",
-        "https://doi.org/10.1371/journal.pone.0302977.s015",
-        "https://doi.org/10.1371/journal.pone.0302977.s020"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-025.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two subsets share 1,231 records. Ventilated patients were younger before weighting in both releases. Comparator availability changes with the precision of matching. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-025.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0293476",
-        "https://doi.org/10.1186/s12877-024-05411-5",
-        "https://doi.org/10.1371/journal.pone.0344866"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-026.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two 412-row blocks agree in 43 fields. Six comparisons cross p = 0.05 when retaining one row per pair. Respiratory failure counts in the workbook reverse the published direction. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-026.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1097/md.0000000000035553"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-027.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Mortality counts cross populations in one row and disagree with a trial in another. Two reports share one trial. The pooled odds ratio moves from 1.34 to 1.02 in a sensitivity analysis. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-027.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fcvm.2024.1381408"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A row with 57.8% of ventilation weight uses percentages as event counts. Its omission moves the fixed odds ratio from 0.42 to 0.91. The Methods specify random effects. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12871-026-03963-0"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Four reviews weight a Mexican component trial separately from its international parent. One also weights a journal summary alongside the original. All eight intervals retain their relation to 1. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s40001-022-00953-z",
-        "https://doi.org/10.3389/fmed.2023.1120837",
-        "https://doi.org/10.1186/s12879-023-08393-8",
-        "https://doi.org/10.1186/s12871-026-03963-0"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-030.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three reviews repeat an odds ratio and both confidence limits from the study cited in the same row. Each estimate falls below its lower limit. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-030.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/ijerph17176268",
-        "https://doi.org/10.1016/j.drugalcdep.2021.109150",
-        "https://doi.org/10.2147/ijgm.s381070",
-        "https://doi.org/10.1371/journal.pone.0299743",
-        "https://doi.org/10.3389/fpubh.2022.841906",
-        "https://doi.org/10.1097/md.0000000000034405"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-031.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three pairs of identical images have different captions in journal PDFs. One CT image illustrates both 6/25 and 11/25. The printed severity ranges also leave score 8 unassigned. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-031.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7759/cureus.24190",
-        "https://doi.org/10.1371/journal.pone.0282045",
-        "https://doi.org/10.2196/19091"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-032.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All 20 test deaths match training profiles on all 11 predictors. No test survivor matches. Training membership alone scores AUC 1.00. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-032.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7717/peerj.9945"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-033.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Under per-run binary scoring with ten equally weighted runs and at most 16% deaths in each, neither positive class fits all four metrics. The averaging convention remains unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-033.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fimmu.2026.1789048"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-034.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A two-cabin lottery contributes 13.2% to 27.3% of three analyses. In a separate trial two denominators give the same rounded risk ratio and different absolute differences. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-034.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fmed.2021.696976",
-        "https://doi.org/10.3389/fmed.2021.728055",
-        "https://doi.org/10.1016/j.medntd.2022.100139",
-        "https://doi.org/10.1016/j.heliyon.2024.e35081",
-        "https://doi.org/10.1371/journal.pone.0318892"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-035.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two panels assign a capsule trial’s counts to a granule trial. Relabelling leaves the pooled estimates unchanged. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-035.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.imr.2020.100644",
-        "https://doi.org/10.1016/j.phymed.2020.153242"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-036.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two treatment arms share 15 controls counted twice. Ten plotted mortality comparisons become eleven in the subgroup tables. Rounded estimates cannot identify the extra input. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-036.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0318892",
-        "https://doi.org/10.4014/jmb.2009.09029",
-        "https://doi.org/10.1016/j.phymed.2021.153612"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-037.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three cohorts supply 87.8% of the lower-dose mortality weight. Regrouping changes counts. Two hospital stay rows draw from the same trial. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-037.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fnut.2024.1441847",
-        "https://doi.org/10.3389/fnut.2022.979667",
-        "https://doi.org/10.1001/jama.2020.26848"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-038.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All six lower-dose ICU rows match the review’s mortality cells. Using its ICU counts and restoring a seventh row changes the dose comparison from Q = 13.04 to 5.01. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-038.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fnut.2024.1441847"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-039.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three coping means exceed stated limits. The reported total SD exceeds the sum of the component SDs. Three of 40 t statistics conflict with ordinary two-group calculations. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-039.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s40359-022-00920-7"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-040.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Each control denominator equals the source total plus the ICU events. Using source totals moves the risk ratio from 0.88 to 0.75. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-040.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1136/bmjopen-2024-091903"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-041.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two reports from the same Barcelona cohort appear in different design groups. Removing the preprint widens the ICU interval in the randomised subgroup. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-041.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/nu14102134",
-        "https://doi.org/10.2139/ssrn.3771318",
-        "https://doi.org/10.1210/clinem/dgab405"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three follow-ups of one trial account for 39.5% of the mortality weight. The deficiency or insufficiency subgroup interval spans 1 when any one visit is retained alone. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/nu16101402",
-        "https://doi.org/10.3390/nu16223794"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-043.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The day-60 review row counts 69 deaths. The trial reports 83 survivors among 125 observed. The 27 unaccounted outcomes can change the direction of the trial risk difference. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-043.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/nu16101402",
-        "https://doi.org/10.3390/nu15051234"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-044.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two control totals exceed the original comparison groups by exactly their death counts. Restoring those denominators moves the pooled odds ratio from 0.99 to 0.90. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-044.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7759/cureus.13124"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-045.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "In the first review only the retracted row moves the overall hazard ratio interval across 1 on deletion. Its highlighted subgroup still excludes 1. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-045.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s43044-021-00135-y",
-        "https://doi.org/10.1002/clc.23421",
-        "https://doi.org/10.1038/s41598-021-84678-9"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-046.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two studies report mortality hazard ratios below their lower confidence limits. Independent rounding cannot account for either gap. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-046.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/diagnostics13040600",
-        "https://doi.org/10.3390/cancers17101660"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-047.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Five adjusted hazard ratios and intervals recur, three under different predictors. With seven deaths none of the six later p values fits a conventional binary Cox Wald calculation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-047.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1007/s00277-021-04644-3",
-        "https://doi.org/10.1007/s12288-022-01558-6"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-048.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A ten-number row recurs across limb loss and mortality models. In the acute study, seven deaths in 23 and eight in 49 give Pearson p = .169 versus .04 printed. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-048.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.surg.2021.10.016",
-        "https://doi.org/10.1016/j.avsg.2022.04.006"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-049.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three pairs of estimates and the reference category shift by one dose between two national reports. An adjusted odds ratio of 0.72 changes sex labels. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-049.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/jcm12062242",
-        "https://doi.org/10.3389/fpubh.2025.1460324"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-050.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two reports describing 157 and 500 patients share 24 of 28 univariable odds ratios and both limits. The same printed severity statistic fits only the first displayed count table. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-050.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1155/2021/3440714",
-        "https://doi.org/10.3390/v14102149"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-051.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two reports of 576 consecutive admissions with the same dates, hospital and protocol each receive 0.9% weight. Omitting either changes the reconstructed pooled odds ratio by about 0.002. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-051.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12889-021-11051-w"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-052.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Four odds ratios and intervals recur across different predictors. With ordinary binary logistic Wald intervals, each requires more observations than the corresponding listed admissions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-052.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/ijerph18031174",
-        "https://doi.org/10.5498/wjp.v11.i11.1095"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-053.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All 34 sex comparisons exceed the precision available from 1,964 independent workers under ordinary model-based Wald assumptions, allowing for rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-053.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/nu15040912"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-054.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Six odds ratios and both limits match across two reports of 119 children. The later paper prints 8 of 119 as 67.22% and an IL-6 estimate above its upper limit. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-054.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.2147/IDR.S479580",
-        "https://doi.org/10.21037/tp-2025-480"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-055.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "At least 457 patients appear in both ventilation analyses. The review lists 94 women where the source counts imply 194 under binary coding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-055.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/jcm15166476",
-        "https://doi.org/10.1186/s13054-021-03710-6",
-        "https://doi.org/10.3389/fmed.2021.725265"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-056.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Repeat scans were selected by earlier abnormalities. Among returning patients abnormality fell from 100% to 78.8%. The full group trajectory remains unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-056.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/diagnostics14060621",
-        "https://doi.org/10.1186/s12931-022-02166-8",
-        "https://doi.org/10.1165/rcmb.2022-0474OC"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-057.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Both continuous AUCs reproduce. The information ordering of two binary test flags changes after accounting for screening status. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-057.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0283459"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-058.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The second 160 rows repeat the first 160 across all 48 fields. The full sample reproduces the reported group counts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-058.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7717/peerj.11584"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-059.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Across 66 fields the 346 rows contain 43 profiles. All six crude odds ratios reproduce using the full file. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-059.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0248758"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-060.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All 12 positive self-care records occur in six pairs after removing only the serial field. Estimated precision varies with the weighting assumption. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-060.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0234850"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-061.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two original confidence intervals imply a lower bound on Q above the published value under conventional inverse-variance assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-061.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pgph.0002137",
-        "https://doi.org/10.1186/s12913-021-06240-7",
-        "https://doi.org/10.1371/journal.pone.0234850"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-062.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Both files match byte for byte and reproduce caregiver counts. The clinician figure needs item denominators smaller than 30 under ordinary rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-062.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0253441",
-        "https://doi.org/10.1371/journal.pone.0262498"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-063.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A 37-row block repeats across 87 fields. Cardiovascular counts agree with Table 2 and conflict with Table 5. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-063.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0275131"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-064.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A block of 34 repeats. All 216 profiles after omitting three fields have even frequencies. Halving retains the group difference. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-064.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0286289"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-065.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "177 of 179 aligned pairs match across all 43 fields. Pair averaging changes precision. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-065.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0264916"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-066.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Vaccination counts agree. Baselines and a test statistic conflict. Only four rows have opposite-arm support on eight exact fields. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-066.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0282627"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-067.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Both plots reproduce the seven ICU risk ratios and weights. Mortality in the text has a different estimate. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-067.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1017/S0950268820002587"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-068.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The chart repeats. The supplement reproduces the pooled comparison, with only 189 of 1,599 pairs within collection groups. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-068.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0257016"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-069.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "One displayed PDF object occurs under captions specifying different comparisons. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-069.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.sjbs.2021.09.072"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-070.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The cohort reports 60 ICU admissions. The review uses 71 intubations. The mapping is unresolved and the row has the largest effect on Q. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-070.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1177/17534666231164536",
-        "https://doi.org/10.1007/s11739-023-03434-1"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-071.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two synthetic profile tables reproduce the five binary component margins and score performance with 9 versus 125 classification errors. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-071.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/diagnostics14222557"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-072.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Twelve totals disagree with their parts and nine estimates fall outside adjacent intervals after allowing for rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-072.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.5578/tt.202402929",
-        "https://doi.org/10.1177/17534666231164536",
-        "https://doi.org/10.3390/diagnostics14222557",
-        "https://doi.org/10.1007/s15010-021-01624-7",
-        "https://doi.org/10.3390/vaccines10101731",
-        "https://doi.org/10.3390/jcm12113821",
-        "https://doi.org/10.3390/ijerph18178924",
-        "https://doi.org/10.3390/pathogens11060652",
-        "https://doi.org/10.1002/hsr2.699",
-        "https://doi.org/10.3390/nu14061237",
-        "https://doi.org/10.3390/antibiotics11111519",
-        "https://doi.org/10.3390/v13030371",
-        "https://doi.org/10.3390/jcm10173784",
-        "https://doi.org/10.1111/ajt.17141",
-        "https://doi.org/10.3390/ijerph192114585"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-073.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two equivalent thresholds on an integer score have different reported performance. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-073.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/ijms27041770"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-074.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Seven thresholds imply disjoint admission rates under ordinary single-cohort ratios. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-074.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0261508"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-075.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Six panels repeat for the five-profile negative group in the PDF and publisher files. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-075.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.compbiomed.2021.104753"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-076.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The map repeats in one archived copy. Another copy contains the study design. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-076.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1136/bmjopen-2021-051284"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-077.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A repeated morale chart and a response denominator that only fits one block. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-077.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.oooo.2021.09.011"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-078.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two selection procedures share one displayed diagram. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-078.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1093/hmg/ddac007"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The assembled device repeats in place of a labelled sequence. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.ohx.2021.e00223"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The significant gravidity row is described as miscarriage history. A second study has two adjusted estimates outside their intervals. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1007/s00404-022-06838-0",
-        "https://doi.org/10.1186/s12890-023-02643-w"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three participants are mentioned for missing data. With observed binary outcomes fixed, the primary means require at least five participants overall and seven across disjoint protocol groups under common coding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.eclinm.2023.102383"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-082.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "With 107 deaths, eight confidence intervals are too narrow for ordinary binary Cox inverse-information Wald intervals. Five more exceed the bound if group death counts carry across tables. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-082.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1136/bmjopen-2021-049949"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-083.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The cohort has 557 deaths. The follow-up plot labels 1,549 events. Its male versus female interval requires at least 996 events under standard binary Cox information assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-083.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/covid5060076"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Losses counted as deaths account for 20.21 of 20.85 percentage points under the reported margins. The risk table rises from 92 to 96 and the abstract combines full rates with the matched plot p-value. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1002/jgh3.70142"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-085.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A male hazard interval needs at least 107 events under standard Cox information assumptions in a cohort with 28 deaths. The unadjusted NET p-value differs between text and table. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-085.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fimmu.2023.1122510"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-086.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The adjusted gender interval needs at least 296 deaths under standard binary Cox assumptions, against 50 reported. Both models show a reversal of age and gender precision. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-086.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.2147/IJGM.S313757"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-087.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three p-values exceed the limits from the corresponding intervals under a common log-Wald test. Two interval widths also exceed the information from 507 deaths under standard binary Cox assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-087.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.18632/aging.202456"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-088.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The 30-day and 90-day results from INSPIRATION enter three pooled comparisons separately. The two mortality rows carry 36.8% of the displayed weight. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-088.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fcvm.2024.1381408"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-089.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two follow-ups contribute 562 participant entries each to a 6,342-entry comparison. The pooled contrast includes intermediate-dose regimens. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-089.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.21037/jtd-24-744"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-090.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two reports of overlapping New York hip-fracture admissions receive separate weights. Figure 9 pairs nine confirmed deaths with the combined denominator of 31. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-090.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1007/s43465-021-00386-6"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-091.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A second estimate retains the same 59 controls and omits 22 injuries without documented recognition. Removing it leaves the pooled odds ratio at 1.37 after rounding. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-091.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fmed.2021.719472"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-092.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The sole COVID-19 vaccine comparison cites a 2018–19 influenza trial. The influenza subtotal also counts a shared control group twice. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-092.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1177/20552076261416313"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-093.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Seven age bands require a standard deviation of at least 8.54 years. The text gives 34 ± 3.9. Sex counts also vary by grouping. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-093.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1371/journal.pone.0260287"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-094.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Zinc recoveries exceed the user total from sex rows. Two minimum-edit reconciliations of vitamin D counts give opposite crude mortality contrasts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-094.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/nu14235029"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-095.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All participants are described as COVID-19 positive, yet two models compare positive and negative status. The reported coinfection age counts also sum to 796 for 763 people. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-095.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1093/ofid/ofaf039"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-096.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Six counts and six percentages also appear under different headings in a vaccine study. They fit the vaccine groups and exceed the infection groups by 63 and 160. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-096.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1093/ofid/ofaf039"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-097.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The disease-specific counts imply at least 341 deaths against 318 reported. Even assigning all 195 patients with both conditions to the overlap leaves 330 deaths. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-097.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.dsx.2021.05.005"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-098.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The oldest group contains 41 acute long COVID cases but 56 with two additional conditions. At least 214 people would need both duration labels to reconcile the comorbidity counts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-098.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fpubh.2023.1222868"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-099.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Under unweighted binary logistic regression, no common subset omitting fewer than 444 of 966 participants can yield the 11 checked univariate odds ratios. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-099.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.dsx.2021.05.021"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-100.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Fourteen rows recur under new group sizes. All 28 percentages disagree with the ICU denominators and fatigue is reported for 72 of 71 cases. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-100.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/jpm13020195"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-101.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The median allows at most 11 of 23 measurements at or above 62. The table reports 14. No split at the given group sizes yields the printed p-value under three standard tests. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-101.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7150/ijms.50039"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-102.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The Italian column is headed 920 but its sex counts total 944. One combined residence count is 88 for groups of 730 and 150. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-102.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fpsyg.2021.805790"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-103.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The control column lists lymphoma as 4/9 (55.6%) and leukemia as 5/9 (44.4%). The two percentages fit the opposite fractions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-103.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.ccell.2021.01.001"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-104.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The vaccination group lists male as 31% (33/48) and female as 69% (15/48). The two percentages fit the opposite fractions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-104.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1002/cti2.1369"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-105.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "In the propensity-score section, worsening is listed as 3/67 (6.0%) with HCQ/CQ and 4/67 (4.5%) without. The two percentages fit the opposite fractions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-105.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.ijid.2022.02.034"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-106.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Both the IBFD PIS and MGSTI score sections list 6/11 (45.5%) followed by 5/11 (54.5%) in the worsening column. The two percentages fit the opposite fractions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-106.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fimmu.2022.923017"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-107.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Period 2 lists yes as 1,091/1,332 (18.1%) and no as 241/1,332 (81.9%). The two percentages fit the opposite fractions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-107.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.idnow.2022.09.012"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-108.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The female row gives 21,875/49,197 (55.5%) and the male row gives 27,322/49,197 (44.5%). The two percentages fit the opposite fractions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-108.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.11606/s1518-8787.2022056004045"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-109.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Five rows recover the published percentages when the last column uses non-events as the second number. Three exact p-values also agree. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-109.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.105321"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-110.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The reported 22.93% implies 567 visits with 130 events. The surrounding rows allow at most 538. Direct division reverses the crude comparison. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-110.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1097/PR9.0000000000001336"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-111.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Both PCR groups account for 55 vaccinated participants out of 94. The overall column reports 80 of 94. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-111.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1136/bmjopen-2022-065568"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-112.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Hospitalised and non-hospitalised counts sum to 106 cases of pneumonia or pneumonitis. The overall column gives 125. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-112.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/S1470-2045(20)30314-4"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-113.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Subgroup counts total 640, consistent with the overall percentage. The printed total is 340. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-113.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1093/ehjopen/oeaf130"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The review reports ICU admission by condition under headings for condition prevalence by severity. Transposition preserves the odds ratio and Peto inputs. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.14740/jocmr4218"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-115.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two subgroup counts and the survival table support 54 deaths among 75 ventilated patients. The overall cell gives 31. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-115.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.heliyon.2024.e39044"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-116.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two published totals equal the complements of the subgroup counts. The reported tests fit both orientations. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-116.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/v13122445"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-117.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The total column gives ten of 45 values below four. The median requires at least 23 and the subgroups give 28. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-117.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fpubh.2022.925519"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-118.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The admission groups give eight cases of bilateral pneumonia. The overall cell gives 25. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-118.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/jcm14145136"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-119.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The two papers report identical diabetes fractions. The later p-value does not follow from the printed counts or any counts consistent with its percentages under three standard tests. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-119.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/microorganisms12112149"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-120.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two fields labelled 28 days report zero and two deaths among ten people. Only the survival outcome specifies plasma administration as time zero. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-120.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://clinicaltrials.gov/study/NCT04340050"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-121.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The diabetes total of 267 is the complement of the 106 cases in the outcome groups. The grouped counts recover the crude odds ratio and both limits. Solid cancer totals zero versus 29. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-121.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.4235/agmr.23.0071"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-122.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Five BMI entries total 150 for 74 people. Six counts run from 28 to 33 at 38.4% each. One of 13,400 bounded BMI allocations matches the printed Pearson p-value under stated assumptions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-122.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/v16121955"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-123.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "With the plotted proportions, tabulated sample sizes and specified random-effects method, a conservative lower bound exceeds 30% against the printed 18%. The actual analysis denominators need confirmation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-123.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/biomedicines13122859"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-124.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Across 11,663 rows, 57 columns reduce to three profiles plus systematic offsets. Which matrix was analysed remains unresolved. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-124.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fimmu.2021.789317"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-125.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Six clean counts and three raw counts reach 26.5 million. Reordering cannot reconcile the columns under common-unit subset counting. Same study as ST-124. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-125.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fimmu.2021.789317"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-126.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "One retention fraction reproduces all 43 clean counts to the nearest integer. A different fraction fits the first 33 rows of ST-125. Exploratory comparison. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-126.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fgene.2021.753839",
-        "https://doi.org/10.3389/fimmu.2021.789317"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-127.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All three totals reconcile, but 100 clean counts exceed raw counts. A permutation can restore nesting in many ways. Plant genetics comparator. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-127.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fgene.2021.741858"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-128.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Only 13 baseline positives are reported. The claimed 17 conversions and p = 0.0016 cannot be recovered from any complete-case paired table. ClinicalTrials.gov submission followed completion. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-128.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/froh.2026.1943222"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-129.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All four rows report p < 0.001. The smallest possible two-sided exact McNemar p-value across all four is 0.015625, assuming complete pairs. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-129.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.jcrc.2023.154291"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-130.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Five printed comparisons conflict with the paired margins under both stated and percentage-implied cohort sizes. Different subsets can reconcile some rows. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-130.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.jcv.2020.104577"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-131.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two second-column cells complete the first group. Unique alternative counts reproduce both crude odds ratios and Pearson p-values given fixed group sizes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-131.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1093/ofid/ofad532"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-132.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The counts give 0.87. Exchanging 767 and 333 in one column reproduces 4.61 and both confidence limits. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-132.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1002/emp2.13061"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-133.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The leukocytosis counts give 0.20 against 3.95. The text gives ICU admission the interval displayed for ventilation. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-133.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12866-026-05175-5"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-134.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Three categories add across arms but disagree across complementary severity groups. An earlier report of the same trial provides a comparison. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-134.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12955-026-02518-8"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-135.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "No common denominators reproduce the two unadjusted odds ratios with the displayed event counts. The four-component counts sum to 74 against 69. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-135.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.34172/jcvtr.33107"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-136.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The coronary disease row reports 378 overall against 68 across subgroups. None of 20 compatible denominator pairs gives the obesity p-value under ordinary chi-square analysis. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-136.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.jacadv.2023.100440"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-137.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The two death counts repeat the transfer counts and sum to 81 against 38 overall. Only 10 and 28 recover p = 0.218 under uncorrected Pearson testing. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-137.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fcvm.2022.950952"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-138.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The post-discharge subset contains 680 admission cases against 317 in the larger group. The published correction concerns authorship. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-138.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1016/j.lana.2022.100244"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-139.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The two kidney injury counts add to 21 against 153. The smaller group cannot absorb the 132 missing cases. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-139.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7759/cureus.41527"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-140.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two rows carrying 78.5% of the mortality analysis match admission laboratory counts. Zhou separately reports different chronic kidney disease counts. Excluding both widens the interval from 3.27–9.54 to 1.58–15.99. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-140.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.7759/cureus.14279"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "In each of two figures, Alpha D28 and Delta D28 controls share a microscopic field that also appears in an earlier Alpha panel. The correct assignment needs verification. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fimmu.2022.1025500",
-        "https://doi.org/10.3390/vaccines10030435"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-142.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "All four fields match across papers attributing the grid to different cell types. The December 2026 correction addresses Figure 6B. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-142.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12974-022-02514-x",
-        "https://doi.org/10.1186/s12868-022-00728-6"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-143.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The endpoint list changed. Of 30 symptom p-values, 28 match the smaller one-sided Fisher tail. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-143.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1097/MD.0000000000038289",
-        "https://doi.org/10.1186/s13063-020-04765-6"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-144.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Eight losses in one arm affect discharge comparisons differently. Four baseline p-values match the next binary row. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-144.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1155/2023/5734675"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-145.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The same microscopy field appears under different tissue labels within one study group. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-145.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3390/vaccines11111727"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-146.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The printed p-values and group counts imply opposite eligibility for diabetes and hypertension under the stated screening threshold. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-146.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1097/MD.0000000000029902"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-147.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The matched samples share 41 exact laboratory profiles across 19 columns. The studies use different comparators. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-147.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12879-025-10643-w",
-        "https://doi.org/10.3389/fendo.2025.1467303",
-        "https://doi.org/10.1038/s41598-025-34514-1"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-148.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "One denominator counts 185 specimens from 125 participant labels. Two reports share 64 exact antibody profiles and contribute separate rows in three pooled estimates. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-148.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s13643-024-02597-y",
-        "https://doi.org/10.1038/s41467-021-22034-1",
-        "https://doi.org/10.3389/fimmu.2021.708523"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-149.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The 50% positive predictive value above 20 in validation represents one progression among two people. Four of five progressions occurred at scores of 20 or below. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-149.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1007/s40121-021-00460-4"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-150.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "A 10% severe disease rate reproduces 13 predictive values and 12 intervals. The study observed 18 severe cases among 249 admissions. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-150.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1002/ams2.851"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-151.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Four rows disagree on the direction of prediction under a common binary table. Reversing test labels reproduces the ferritin and D-dimer predictive values. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-151.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.52225/narra.v5i2.1936"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-152.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "The lymphocyte predictive values match the opposite side of the cutoff. Both ratio rows match the direction shown. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-152.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12879-025-11726-4"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-153.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Two of sixteen performance percentages differ. NEWS negative predictive value changes from 89.2% to 49.2% and ISARIC-4C specificity from 55.9% to 5.9%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-153.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12877-023-03864-8",
-        "https://doi.org/10.1111/jgs.16956"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-154.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Specificity cannot increase when either positive test suffices on the same people. The printed percentages match false-positive rates reconstructed from 37 examinations. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-154.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1186/s12879-025-12483-0"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-155.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Fourteen references link to twelve works whose titles and first authors differ from those cited. A COVID mortality paper takes the place of a frailty study. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-155.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.1057/s41599-025-05304-x"
-      ]
-    },
-    {
-      "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-156.md#annotation",
-      "type": "Annotation",
-      "motivation": "commenting",
-      "body": {
-        "type": "TextualBody",
-        "value": "Twenty printed DOIs resolve to the preceding reference title. Fourteen of the entries form a consecutive run. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-156.md",
-        "format": "text/plain",
-        "language": "en"
-      },
-      "target": [
-        "https://doi.org/10.3389/fimmu.2023.1045009"
-      ]
-    }
-  ]
+ "@context": "http://www.w3.org/ns/anno.jsonld",
+ "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/annotations.jsonld",
+ "type": "AnnotationPage",
+ "items": [
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-001.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The posted data list 62 students, but the last 15 rows are exact copies of earlier rows. Tables 1 to 3 count the copies as students. Only 47 different records exist. Table 3 also swaps results between two rows. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-001.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0251277"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-002.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two papers report the same 189-patient povidone iodine trial. The later one counts four irritation cases by arm but totals two. Both print 18 of 27 as 33.3% (it is 66.7%). The 0.6% rinse p-value, 0.018, should be below 0.001. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-002.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1007/s12070-021-02616-7",
+    "https://doi.org/10.1007/s12070-022-03106-0"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-003.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two Shanghai trials of different herbal granules report the same 368 control patients. Neither says so. One calls them randomised, double blind, 15 g placebo twice daily. The other calls them not randomised, single blind, 20 g twice daily. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-003.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.imr.2023.100950",
+    "https://doi.org/10.7150/ijbs.76699"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-004.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Tables 3 and 4 print five p-values above 1, up to 1.33, and 11 odds ratios outside their own ranges. The results also disagree with the paper's patient counts, including its headline that prednisolone and remdesivir lowered ICU odds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-004.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fpubh.2022.921953"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-006.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract says adding famotidine gave less fatigue and nasal symptoms at day 14. Table 3 shows fatigue in 19 people with it and 15 without, and nasal symptoms in 7 and 7. Two Table 1 totals are also wrong. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-006.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1097/mjt.0000000000002118"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-007.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 says 18 patients had heart failure but the groups add up to 15 (9 and 6). Table 2 shows 9 and 9. The self-proning figure, 6 (3.8%), matches the cancer row and should be 9 (5.7%). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-007.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.chest.2022.05.009"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-008.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 shows seven patients discharged on day 3 but only one in each group. The placebo entry should be 6 (25%). The Discussion gives serious adverse events as 7 and 1 patients; the paper's supplement shows 5 and 2. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-008.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12879-023-08856-y"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-009.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 gives 274 hospital deaths among infected patients; the right number is 214 of 381 (56.2%). Several p-values are printed one line too high, so 14-day mortality looks significant (0.003). It is not (0.12). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-009.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1093/jacamr/dlaf262"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-010.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract says remdesivir plus antibodies beat single treatment in immunocompromised patients (hazard ratio 0.06). Table 4 compares it with no treatment. Against single treatment, Figure 5 shows p 0.119, with 9 combination patients. Three other entries are typing slips. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-010.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1007/s12072-021-10181-y",
+    "https://doi.org/10.1513/annalsats.202106-705oc",
+    "https://doi.org/10.3390/jof9080838",
+    "https://doi.org/10.3390/v15051199"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-011.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper names ventilation and death as primary outcomes. The registry, updated after the trial ended, lists glucose control, and the filed plan sized the trial on glucose. The paper does not mention the change. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-011.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1038/s41598-021-04511-1"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-012.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two Dubai intensive care papers share 120 identical laboratory figures for 253 and 257 patients, and the later one does not say so. The earlier one gives diabetes or prediabetes as 79% in its abstract and 60.5% in Table 1. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-012.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7759/cureus.57551",
+    "https://doi.org/10.7759/cureus.77602"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-013.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review's doubled death risk in low D-dimer patients (RR 2.05, 1.28 to 3.27) used 1,046 controls instead of 505; corrected 1.08 (0.68 to 1.71). Separately, the RAPID trial's Table 1 and Figure 2 give opposite D-dimer group sizes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-013.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1007/s10238-022-00876-3",
+    "https://doi.org/10.1136/bmj.n2400"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-014.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review counts 18/126 and 17/122 as intubations in the COVID-PRONE trial. Those are the trial's combined outcome; intubations were 6 and 5. It also lists 6 hours prone as daily, but the trial means 6 hours over three days. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-014.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12890-023-02442-3"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-015.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 2 gives mean ventilation-free days as 22.8 on placebo and 20.9 on LSALT. The text, Table 3 and the trial registry give the reverse, 20.9 and 22.8. The two arms are swapped in Table 2. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-015.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1136/bmjopen-2023-076142"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-016.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper says 120 patients with 26 deaths. Its statistics come from 60 patients with 13 deaths. Every group size in Tables 1 and 2 is exactly twice the number used for the means, p-values, correlations and mortality intervals. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-016.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.2144/fsoa-2022-0082",
+    "https://doi.org/10.3389/fimmu.2023.1145840"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-017.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract says burnout and shift work explain 33.2% of the variation in nurses' safety culture scores. The paper's own slopes and correlations give about 24%. The 33.2% cannot belong to this two-factor model. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-017.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1177/23779608261504114"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-018.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 prints diabetes in 26 of 1,724 patients (1.5%). The paper's own data file flags 304 (17.6%). The 26 printed are the patients flagged for cancer, so the row carries the wrong label. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-018.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0344866"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-019.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "On PubMed Central, Figure EV1 of this paper shows the wrong picture. It repeats Figure 3 above the EV1 caption. The journal page and the PDF are correct. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-019.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1038/s44319-024-00216-4"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-020.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 2020 CHEST guideline uses a major bleeding risk of 0.7% 'at 35 days after discharge'. Its source counted bleeds from the first in-hospital dose. The guideline's 1.8% clot-risk threshold rests on this figure. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-020.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.chest.2020.05.559"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-021.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The trial's p-values count every daily score or swab as a separate person. The cough result (p = 0.0435) uses 294 scores from 21 people. Counted by person, p is above 0.05. The viral load result has the same fault. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-021.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.31488/ejrm.121"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-022.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 prints no strokes on standard dose and 5 and 4 on higher doses, yet gives stroke hazard ratios of 0.91 and 0.92. With no strokes in the comparison group the ratio cannot be near one. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-022.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fcvm.2022.978420"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-024.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The data file lists 295 people but only 152 different sets of metabolite values. The 96 severe and critical patients share 24. Keeping identical copies together drops the 92% accuracy for severe against critical to about 50%, a coin toss. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-024.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0302977"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-025.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The Results say ventilated patients were older before weighting. The paper's own data and Figure 1 show they were younger: mean age 64.5 against 68.7 years, median 66 against 70. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-025.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12877-024-05411-5",
+    "https://doi.org/10.1371/journal.pone.0344866"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-026.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The data file's 826 rows hold only 206 different patient records, each repeated four or five times and counted as separate patients. The abstract says respiratory failure was commoner in men. The numbers show women: 26.5% against 19.3%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-026.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1097/md.0000000000035553"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-027.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 3C pairs one study's deaths with another group's denominators, prints 2 deaths where a trial reported 18, and counts one trial twice. Corrected, the intermediate-dose mortality odds ratio falls from 1.34 to about 1.02. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-027.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fcvm.2024.1381408"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review enters one study's percentages as patient counts, for ventilation (27% and 56%) and for deaths (28% and 64%). Corrected and pooled as its Methods promise, the ventilation benefit is no longer significant: 0.67 (0.39 to 1.15), not 0.42. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12871-026-03963-0"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Four reviews of awake proning count the same 430 Mexican patients twice, once in the international trial they belonged to and once on their own. One review also counts the COVI-PRONE trial twice. No conclusion changes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12871-026-03963-0",
+    "https://doi.org/10.1186/s12879-023-08393-8",
+    "https://doi.org/10.1186/s40001-022-00953-z",
+    "https://doi.org/10.3389/fmed.2023.1120837"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-030.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Three studies print an odds ratio that lies outside its own confidence interval, and three reviews copied it. The Gulu authors' preprint shows the right lower limit: 0.027, not 0.270. The other two look like copying slips. No conclusion changes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-030.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.drugalcdep.2021.109150",
+    "https://doi.org/10.1097/md.0000000000034405",
+    "https://doi.org/10.1371/journal.pone.0299743",
+    "https://doi.org/10.2147/ijgm.s381070",
+    "https://doi.org/10.3389/fpubh.2022.841906",
+    "https://doi.org/10.3390/ijerph17176268"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-031.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Three papers print the same image twice under different captions: a CT scan labelled both 6/25 and 11/25, a stroke outcome graph, and an intensive care survey chart. In each paper one intended figure is missing. The text results stand. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-031.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0282045",
+    "https://doi.org/10.2196/19091",
+    "https://doi.org/10.7759/cureus.24190"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-032.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "All 20 deaths in the test set are copies of patients used to train the model, because deaths were duplicated before the data were split. So its AUC of 100% means nothing. Tested fairly, it finds about half the deaths. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-032.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7717/peerj.9945"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-033.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper says its model was tested on untouched patients, of whom 15.5% died. Its own tables and decision curve show test sets in which half had died. So its printed precision and calibration do not apply to real patients. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-033.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2026.1789048"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-034.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Reviews count one trial as 408 separately randomised patients. A single lottery decided which of two hospital cabins got Huashibaidu (5/204 against 16/204 worsened). The 2024 review ranks the drug best for preventing severe disease on this trial. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-034.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.heliyon.2024.e35081",
+    "https://doi.org/10.1016/j.medntd.2022.100139",
+    "https://doi.org/10.1371/journal.pone.0318892",
+    "https://doi.org/10.3389/fmed.2021.696976",
+    "https://doi.org/10.3389/fmed.2021.728055"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-035.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 3 swaps the names of its two trials in the chest CT and worsening panels. The 142-per-arm capsule trial shows 21/147 against 35/148 worsened. Its own report gives 3/142 against 6/142. Pooled results do not change. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-035.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.imr.2020.100644"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-036.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 2c plots ten mortality comparisons but Table S7 counts eleven. Table S7 fits only if one trial (22/57 against 41/54 deaths) is entered twice. One 563-patient cohort and one group of 15 controls are also entered twice. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-036.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0318892"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-037.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review says deficient patients benefit more, but its own test shows no difference (0.73 in both groups, P = 1.00). Three rows of Figure 6 carry other trials' numbers. The abstract's hospital-stay result is one study's row. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-037.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fnut.2024.1441847"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-038.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract says low-dose vitamin D cut intensive care admissions (risk ratio 0.31). That number was calculated from deaths. With the review's own admission counts it is 0.35 (0.18 to 0.69), with more disagreement between studies. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-038.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fnut.2024.1441847"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-039.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Three mean coping scores in Table 3 exceed the maximum the Methods allow (36.37 on a 0 to 36 scale, 24.53 and 24.80 on a 0 to 24 scale). Two follow-up columns for positive coping are identical. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-039.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s40359-022-00920-7"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-040.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 2's ICU panel gives four control groups that are too large: each is the true number plus its ICU admissions (49, 63, 67, 27 instead of 44, 53, 58, 22). The pooled risk ratio should be 0.75, not 0.88. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-040.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1136/bmjopen-2024-091903"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-041.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review counts one Barcelona cohort twice: as a randomised trial, from a removed preprint, and as an observational study. Without the preprint, the randomised ICU result is 0.37 (0.09 to 1.58), not 0.36 (0.14 to 0.89). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-041.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/nu14102134"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "One French trial's deaths at 14 and 28 days are both counted in Figure 5B, with 89.6% of the weight. Counted once at day 28, the abstract's result is 0.62 (0.34 to 1.10), not 0.56 (0.34 to 0.91). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/nu16101402",
+    "https://doi.org/10.3390/nu16223794"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-043.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review counts 69 deaths by day 60 in a Croatian trial. The trial's percentages give 42 deaths among 125 patients with known outcomes. The other 27, whose outcome was unknown, were counted as dead. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-043.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/nu15051234",
+    "https://doi.org/10.3390/nu16101402"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-044.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 2 adds the deaths to two control totals: 19/546 should be 19/527, and 56/303 should be 56/247. Corrected, the pooled odds ratio moves from 0.99 to about 0.90, still not significant. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-044.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7759/cureus.13124"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-045.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Three reviews pool a study retracted on 4 June 2020. Without it, one loses its significant mortality benefit (hazard ratio 0.55 becomes 0.78, 0.59 to 1.02), and another loses its only evidence of lower mortality in the general population. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-045.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1002/clc.23421",
+    "https://doi.org/10.1038/s41598-021-84678-9",
+    "https://doi.org/10.1186/s43044-021-00135-y"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-046.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In two liver papers from the same university department, one mortality hazard ratio sits below its own 95% interval: 1.463 (1.672 to 2.765) and 1.466 (1.679 to 2.815). Most other rows also conflict with their intervals or p values. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-046.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/cancers17101660",
+    "https://doi.org/10.3390/diagnostics13040600"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-047.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "A 26-person study prints eight hazard ratios identical to an earlier 242-person study from the same hospital, four of them for different predictors. With only seven deaths, its adjusted intervals are too narrow to be right. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-047.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1007/s00277-021-04644-3",
+    "https://doi.org/10.1007/s12288-022-01558-6"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-048.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The acute limb ischaemia abstract reports more 30-day deaths with COVID-19 (30.4% versus 16.7%, P = .04). The counts, 7/23 and 8/49, give P = .17 to .29. Regression tables here and in a sister paper contradict themselves. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-048.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.avsg.2022.04.006",
+    "https://doi.org/10.1016/j.surg.2021.10.016"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-049.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two papers on the same Saudi long COVID survey print the same vaccine results one dose apart. For delayed recovery, one dose has an odds ratio of 1.75 in one and 0.60 in the other. Sex labels also switch. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-049.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fpubh.2025.1460324",
+    "https://doi.org/10.3390/jcm12062242"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-050.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "A 2022 Pakistan study of 500 patients prints 24 of 28 risk-of-death odds ratios, with limits, identical to a 2021 Wuhan study of 157. Most test statistics in its patient table also match the Wuhan table. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-050.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/v14102149"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-051.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "This heart disease meta-analysis counts one Spanish hospital group of 576 patients twice, as two studies with 0.9% weight each. Removing either one leaves the pooled odds ratio at about 1.41. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-051.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12889-021-11051-w"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-052.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "A Bologna psychiatric ward study prints four odds ratios that match a Geneva study exactly, under different labels (being unmarried in Geneva, male sex in Bologna). They fit Geneva's 1,281 patients, not Bologna's 259 and 346. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-052.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.5498/wjp.v11.i11.1095"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-053.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In a study of 1,964 workers, odds ratios for men against women do not match the paper's own percentages. High visceral fat affects 23.7% of men and 3.7% of women, an odds ratio near 8. Table 5 prints 1.2. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-053.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/nu15040912"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-054.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two papers report the same 119 children. The 2024 paper prints false positive rates as specificity: 22.5% in its abstract should be 77.5%. The 2025 paper swaps the lymphocyte groups and prints an IL-6 odds ratio outside its interval. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-054.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.21037/tp-2025-480",
+    "https://doi.org/10.2147/idr.s479580"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-058.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The shared data hold 160 people listed twice, reported as 320. The paper also swaps two headings: the odds ratios called adjusted, quoted in the abstract, are the unadjusted ones. After adjustment several are no longer significant. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-058.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7717/peerj.11584"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-059.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The shared data are about 25 questionnaires repeated in the same order about 14 times, reported as 346 staff. The printed percentages show it too: all sit near multiples of 4%. The significance tests are not valid. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-059.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0248758"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-060.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Almost every record in the shared data appears twice, so 1,139 respondents are really about 570. The average scores barely change. The abstract's claim that lower income raises anxiety is also the wrong way round, and not significant without copies. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-060.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0234850"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-061.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review entered standard deviations as variances, and 0.1 where none was reported. That makes its EQ-5D interval (0.66 to 1.13) and I² of 0% wrong. Its WHOQOL mean of 53% mixes scales and counts 72.56% women as a score. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-061.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pgph.0002137"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-062.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two papers share one data file. It holds caregivers' answers, so the clinicians' data are missing. The file also contradicts the caregiver paper: 54% said a clinic was available, not unavailable, and 49% disagreed that video could replace clinic visits. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-062.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0253441",
+    "https://doi.org/10.1371/journal.pone.0262498"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-063.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The data file holds about 45 different patients, each entered up to 11 times, reported as 261 deaths. In 19 of them the same record is both an early and a late death. The published risk factors cannot stand. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-063.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0275131"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-064.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The whole data file is 22 runs of rows, each followed at once by its own copy. So the 874 women are at most 437. The hesitancy differences between groups remain, but every F value is about twice too large. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-064.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0286289"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-065.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The survey reports 358 staff, but the second half of its data file repeats the first: 177 of 179 row pairs match in all 43 fields. All 23 counts in Table 1 are even, as doubling would give. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-065.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0264916"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-066.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 does not match the posted data. Breastfeeding women are 33 versus 46 in the table but 13 versus 66 in the file. The abstract's t value (-4.116) is also wrong: Table 2 gives -5.71. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-066.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0282627"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-067.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 12 is captioned as deaths but shows the ICU admission plot from Figure 11: the same seven studies, counts and result (risk ratio 2.99). The death result in the text, 4.89, comes from twelve studies and holds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-067.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1017/s0950268820002587"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-068.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 4 is a copy of Figure 2's chart, though the posted data support its caption. Figure 5's direction is reversed against Figures 6 and 7, so the claim that antibody-positive plasma inhibits ACE2 does not hold. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-068.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0257016"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-069.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figures 3 and 10 are the same picture. A residue label in it, LYS 335, exists in the protein of Figure 10 but not in the protein of Figure 3, whose chain stops at residue 174. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-069.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.sjbs.2021.09.072"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-070.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review enters 39/114 and 32/422 intubations for one cohort. That cohort reports no intubations and only 60 ICU admissions. Its 39 counts deaths or ICU admissions; the matching count in the other group is 124. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-070.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1007/s11739-023-03434-1"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-072.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Twenty-one table cells in 15 papers either do not add up or fall outside their own confidence interval. All are misprints. The intended value can be worked out for most of them. None changes a paper's main conclusion. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-072.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1002/hsr2.699",
+    "https://doi.org/10.1007/s15010-021-01624-7",
+    "https://doi.org/10.1111/ajt.17141",
+    "https://doi.org/10.1177/17534666231164536",
+    "https://doi.org/10.3390/antibiotics11111519",
+    "https://doi.org/10.3390/diagnostics14222557",
+    "https://doi.org/10.3390/ijerph18178924",
+    "https://doi.org/10.3390/ijerph192114585",
+    "https://doi.org/10.3390/jcm10173784",
+    "https://doi.org/10.3390/jcm12113821",
+    "https://doi.org/10.3390/nu14061237",
+    "https://doi.org/10.3390/pathogens11060652",
+    "https://doi.org/10.3390/v13030371",
+    "https://doi.org/10.3390/vaccines10101731",
+    "https://doi.org/10.5578/tt.202402929"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-073.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 8's predictive values are computed as if 54 percent of patients had severe disease; 73 percent did. The paper's own counts at the chosen cutoff give 90 percent positive and 49 percent negative, not 79 and 70. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-073.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/ijms27041770"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-074.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Every row of Table 7 counts the patients half a point below the threshold twice, as flagged and as not flagged. At the recommended threshold of 6 the figures are 69.4 and 80.3 percent, not 71.1 and 76.2. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-074.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0261508"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-075.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figures 4 and 5 are the same image. Figure 5 is captioned as the five profiles of patients who tested negative but shows the six profiles of those who tested positive. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-075.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.compbiomed.2021.104753"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract pairs whole-cohort rates (56.1% vs 35.3%) with p = 0.026, which belongs to the matched survival curve. Those rates count patients lost to follow-up as dead. Recorded deaths were 45/180 (25.0%) and 38/156 (24.4%). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1002/jgh3.70142"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-085.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 gives a death hazard ratio for men of 1.10 (0.75 to 1.59). Only 28 patients died, 14 of them men. An interval that narrow needs at least 107 deaths. With 28 it would be about 0.52 to 2.31. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-085.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2023.1122510"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-086.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The adjusted age and gender rows are swapped in Tables 5 and 6. The paper's own Figure 1 gives age 0.98 (0.95 to 1.00) and gender 1.89 (0.75 to 4.78). Table 6 prints the reverse. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-086.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.2147/ijgm.s313757"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-087.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Every interval in Table 3 is labelled 95% but is one standard error wide, about half the proper width. Diabetes prints 1.27 (1.06 to 1.51) with p = 0.18. The 95% interval is about 0.90 to 1.80. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-087.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.18632/aging.202456"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-088.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 3 of this review counts the INSPIRATION trial twice, once at 30 days and once at 90 days, with 562 patients each time. The overall results barely change. One significant bleeding result in intensive care does not survive. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-088.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fcvm.2024.1381408"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-089.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "One ICU trial (INSPIRATION, 562 patients) is entered twice in the dose comparison, as its 30-day and 90-day reports. The 6,342 patients are therefore 5,780, from 12 trials, not 13. The pooled results hardly change. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-089.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.21037/jtd-24-744"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-090.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two reports of one New York hip fracture cohort (31 patients with COVID-19) are pooled as separate studies. Counted once, the odds ratio for 30-day death is about 5.97, not 6.09. The conclusion stands. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-090.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1007/s43465-021-00386-6"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-091.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Three patient groups are each pooled twice: Mount Sinai (preprint and journal version), Northwell in New York, and one Wuhan ICU. That repeats about 8,800 of 42,779 patients. The odds ratio for men moves from 1.37 to 1.44. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-091.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fmed.2021.719472"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-092.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review says reminders did not raise COVID-19 vaccination. Its only study for that claim is a flu vaccine trial run from October 2018 to March 2019, before COVID-19 existed. The review has no COVID-19 vaccine evidence. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-092.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1177/20552076261416313"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-093.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 4, the main result, contradicts itself: in five of 19 rows the interval and p-value disagree, and one odds ratio lies outside its interval. Infections are 195 in the abstract and 202 in the text. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-093.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0260287"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-094.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract's main odds ratio, 0.006 for taking vitamins C, D and zinc, lies outside its own interval (0.03 to 0.11). In ten of 44 rows of Tables 4 and 5 the interval and p-value contradict each other. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-094.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/nu14235029"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-095.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper says all 2,458 participants had COVID-19, 1,278 had dengue and 763 had both. If all had COVID-19, 1,278 had both. The 31% co-infection rate and the odds ratios for COVID-19 status cannot be right. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-095.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1093/ofid/ofaf039"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-096.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In the dengue paper's Table 1, six entries on access to care equal those in a vaccine study and fit that study's groups, not its own. Thirteen of 18 age counts also match it or differ by exact hundreds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-096.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1093/ofid/ofaf039"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-097.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper reports 288 deaths with heart disease, 237 with diabetes and 184 with both. That needs 341 deaths, but only 318 people died. At age 20 to 29 it lists 53 deaths among 7 heart patients. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-097.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.dsx.2021.05.005"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-098.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper counts 532 people with diabetes and heart disease, yet 746 of them with long COVID (359 acute, 387 chronic). The abstract puts 95% of deaths in people with all three conditions. Table 3 gives 40% (235 of 585). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-098.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fpubh.2023.1222868"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-099.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 gives 37 deaths in 86 patients aged 60 or over and 64 in 880 younger: crude odds ratio 9.6. Table 4b prints 5.43. In 18 rows of Table 4b the interval spans 1 but P is under .05. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-099.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.dsx.2021.05.021"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-100.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The 2023 ICU paper's Table 2 repeats 14 symptom and treatment rows from a 2022 paper, P values included. They fit the 2022 groups (83 and 236 patients), not the ICU groups (71 and 213). Fatigue reads 72 of 71. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-100.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/jpm13020195"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-101.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 says 14 of 23 patients who died had interleukin-8 at or above 62 (39.1%). 14 of 23 is 60.9%, and the median printed above it, 54.2, allows at most 11. The percentage fits 9 of 23. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-101.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7150/ijms.50039"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-102.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 heads the Italian column 920, but its sex rows add to 944 and the abstract says 939. Worse, the Italian marital rows are shifted: 65% single and 5% married should be about 28% and 65%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-102.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fpsyg.2021.805790"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-103.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In Table 1, four of nine blood-cancer controls with lymphoma is printed as 55.6% and five of nine with leukemia as 44.4%. The two percentages are swapped. The counts are right: the subtype rows add up to them. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-103.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.ccell.2021.01.001"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-104.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 5 prints the vaccination group as 31% male (33/48) and 69% female (15/48). 33 of 48 is 69%. The counts or the percentages are swapped, and the paper does not show which. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-104.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1002/cti2.1369"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-105.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3, matched patients: worsening is printed as 3 of 67 (6.0%) with hydroxychloroquine or chloroquine and 4 of 67 (4.5%) without. 3 of 67 is 4.5% and 4 of 67 is 6.0%. One pair is swapped. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-105.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.ijid.2022.02.034"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-106.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 swaps two pairs of percentages for the 11 patients who worsened: 6 of 11 is printed as 45.5%, 5 of 11 as 54.5%. The counts are right. Separately, the printed ages give P near 0.02, not 0.87. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-106.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2022.923017"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-107.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 prints dyspnea or wheezing in the Alpha period as 1,091 of 1,332 (18.1%). The count is swapped: the supplement gives 241 (18.1%). In the same table, the Delta contact counts are copies of the age-group counts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-107.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.idnow.2022.09.012"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-108.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 prints women as 21,875 of 49,197 (55.5%) and men as 27,322 (44.5%). The percentages are swapped: 21,875 is 44.5%. The Results text says most patients were men (55.6%), so the counts are right. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-108.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.11606/s1518-8787.2022056004045"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-109.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In Table 1, five rows of the last column print events over non-events instead of events over all patients. Deaths read 58/377 (13.3%), but the total is 435. The percentages are right. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-109.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.105321"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-110.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "For patients starting with moderate or severe pain, Table 2 prints mild-pain telemedicine visits as 130/437 (22.93%). 130/437 is 29.75%, above the 28.00% in person, not below. The total that gives 22.93%, 567, does not fit the other rows. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-110.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1097/pr9.0000000000001336"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-111.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 gives two or more vaccine doses in 80 of 94 patients, but only 19 of 32 with COVID-19 and 36 of 62 without: 55, not 80. The text implies 21 and 59, which do add to 80. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-111.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1136/bmjopen-2022-065568"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-112.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 2 gives pneumonia or pneumonitis in 125 of 157 patients (80%), but in 90 of 127 in hospital and 16 of 30 outside, which adds to 106 (68%). The paper does not show which is right. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-112.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/s1470-2045(20)30314-4"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-113.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 prints 340 of 4,071 patients with a past heart attack (15.7%). 340 is 8.4%. The two groups, 21 and 619, add to 640, and Table 4 of the same paper prints 640. One digit is wrong. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-113.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1093/ehjopen/oeaf130"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In a meta-analysis letter, the row for the 1,590-patient cohort is in the wrong direction. Under 'severe patients' it prints 38/269 (14.1%) for hypertension. That is ICU admission among people with hypertension. Hypertension among severe patients was 88/254 (34.6%). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-114.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.14740/jocmr4218"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-115.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 5-2 gives 30-day mortality on invasive ventilation as 31/75 (41.3%). The two groups on the same line had 25 and 29 deaths, which is 54/75 (72.0%). The immunocompromised rate is also misprinted: 25/31 is 80.6%, not 75.8%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-115.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.heliyon.2024.e39044"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-116.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 says 25 of 86 patients had methemoglobin of 1% or more. The outcome groups on that line give 61 of 86. Carboxyhemoglobin has the same slip (20 printed, 66 counted). The totals count those below the cut-off. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-116.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/v13122445"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-117.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The Total column of Table 3 says 10 of 45 patients had C-reactive protein below 4 mg/L and 35 had 4 or more. The groups add to 28 and 17. The printed 10 and 35 are the group sizes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-117.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fpubh.2022.925519"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-118.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 2 prints bilateral pneumonia in 25 of 249 pregnant women with COVID-19 (10.0%). The same row has 0 of 217 women not admitted and 8 of 32 admitted, so the total is 8 of 249 (3.2%). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-118.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/jcm14145136"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-119.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two papers on the same Pretoria patients print the same diabetes counts with different errors. 2023: 48/122 is given as 45.9% (it is 39.3%). 2024: 6/37 is given as 19% (it is 16%) with P 0.003 (it is 0.009). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-119.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/microorganisms12112149"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-120.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "A registry record of a ten-patient plasma study gives no deaths at 28 days in one field and two in another. The trial's paper shows both deaths came after day 28, so the second label is wrong. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-120.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://clinicaltrials.gov/study/NCT04340050"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-121.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper says 71.4% of its patients had diabetes (267 of 374), in Table 1 and the text. The four outcome groups in the same table add to 106, which is 28.4%. The printed 267 counts those without diabetes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-121.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.4235/agmr.23.0071"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-122.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In Table 1, six rows in a row of the persistent Long COVID column print 28, 29, 30, 31, 32 and 33, each as 38.4%. The five BMI rows add to 150 people in a group of 74. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-122.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/v16121955"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-123.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "This meta-analysis reports that 18.0% of COVID-19 survivors have Long COVID. Its own numbers point to about 35%. Leaving out any one study gives 34.6% to 36.9%, and pooling the 14 plotted studies by its stated method gives 35%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-123.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/biomedicines13122859"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-129.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 gives p < 0.001 for all four infection comparisons in 56 matched pairs, using McNemar's test. The printed counts cannot give that. The smallest possible value is 0.0156 (CMV, 1 against 8). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-129.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.jcrc.2023.154291"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-130.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 2 calls the fall in muscle pain (114 to 48) not significant, and the falls in taste loss (41 to 38) and smell loss (45 to 41) significant. The counts say the opposite. Its heading '251' should be 189. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-130.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.jcv.2020.104577"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-131.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 2 has two wrong cells. 'Without steatosis' on TAF should be 106 (42.6 %), not 111 (46.4 %), and on an integrase inhibitor 187 (75.1 %), not 64 (26.8 %). The printed odds ratios and conclusion are right. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-131.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1093/ofid/ofad532"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-132.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 has two counts exchanged. It shows 789 of 1133 patients in intensive care within 48 hours. The printed odds ratio of 4.61 fits 355, not 789. The printed counts would give 0.87, the opposite direction. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-132.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1002/emp2.13061"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-133.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 shows leukocytosis in 111 of 136 controls (81.6 %). That is the number without it. The odds ratio of 3.95 needs 25 (18.4 %). The text also gives ICU admission the wrong interval (0.91-5.14 instead of 1.89-9.13). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-133.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12866-026-05175-5"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-134.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In three rows of the baseline table the two subgroups do not add up to the whole trial, by one person each. Solid tumour is 19 overall but 0 + 20 by subgroup. No result uses these rows. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-134.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12955-026-02518-8"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-135.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract gives unadjusted odds ratios of 5.78 (death), 2.33 and 2.58 (combined events) after a history of severe COVID-19. The paper's own counts give 23.9, 18.8 and 20.0. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-135.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.34172/jcvtr.33107"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-136.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 gives coronary artery disease as 378 of 448 (84 %) overall, but 33 men (15 %) and 35 women (15 %). The overall figure should be 68 (15 %). 378 looks like the number without the disease. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-136.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.jacadv.2023.100440"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-137.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 gives 25 deaths before and 56 during the pandemic, but only 38 overall. The 25 and 56 are copied from the row above (transfers). The text repeats the wrong rates, 14.7 % and 18.1 %. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-137.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fcvm.2022.950952"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-138.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 gives breathlessness in 1115 of 1589 patients, but only 317 discharged patients and 81 who died. Those two numbers are copied from the muscle pain row above. They make breathlessness look less common in patients who died. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-138.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.lana.2022.100244"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-139.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 5 gives acute kidney injury in 153 of 501 patients, but 0 without and 21 with cardiac injury. The 0 and 21 are copied from the next row, cardiogenic shock. The true split is not printed anywhere. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-139.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7759/cureus.41527"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-140.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review says 85 of 443 people who died of COVID-19 (19 %) had chronic kidney disease. Of those, 74 were counted from blood test categories (high urea or creatinine on admission). Counting diagnosed kidney disease gives about 4 %. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-140.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7759/cureus.14279"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two control pictures show the wrong group: 'Delta' is the Alpha control and 'Beta day 10' is a 28-day control. In Figures 3 and 4, seven columns of data points are the same, or nearly, in different groups or dates. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-141.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2022.1025500"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-142.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Two 2022 papers print the same four microscope pictures to show the virus infecting their cells. One calls them brain blood vessel cells, the other neuroblastoma cells. In at least one paper the pictures show the wrong cells. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-142.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12868-022-00728-6",
+    "https://doi.org/10.1186/s12974-022-02514-x"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-143.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 5 gives one-sided Fisher p-values without saying so: 28 of 30 match one tail, none matches the two-sided test. No result crosses .05 when redone. Seven day 7 symptom rows also print 100% in both groups. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-143.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1097/md.0000000000038289"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-144.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 1 prints four baseline p-values one row too early. Diabetes should read .887, hypertension .479, dyslipidemia .292 and cardiovascular disease .611. Fatigue at discharge is .0005, not .0001. No result crosses .05. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-144.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1155/2023/5734675"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-145.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 4 prints the same micrograph twice. Panel c (ciliated epithelium) and panel f (olfactory epithelium) are one image, so the olfactory epithelium of the injected control group is not shown. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-145.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/vaccines11111727"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-146.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper says hypertension was the one comorbidity that differed between virus-positive and virus-negative patients (P = .034). That p-value belongs to diabetes. Hypertension gives .115, yet it is the comorbidity in the abstract's adjusted model. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-146.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1097/md.0000000000029902"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-148.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The review says its denominators are people tested, but several count blood samples. Figure 2 lists 2,906 people from a study of 1,000. Two included studies also share at least 51 patients. Re-running it leaves the conclusions unchanged. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-148.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s13643-024-02597-y"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-150.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 4 gives a positive predictive value of 36.7% for NEWS 7 or more. In this cohort it is 13 of 45, or 28.9%. The table silently assumes 10% severe disease; the cohort had 7.2%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-150.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1002/ams2.851"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-151.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 3 prints reversed predictive values for four of six blood markers (ferritin PPV 2.23%, should be 29.6%). The survival curves and hazard ratios also appear to count everyone who left hospital, not only the 216 deaths. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-151.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.52225/narra.v5i2.1936"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-152.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 2 prints the lymphocyte predictive values for the wrong side of the cutoff. For a count of 0.7 or less the PPV should be 42.3%, not 14.8%, and the NPV 85.2%, not 57.7%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-152.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12879-025-11726-4"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-153.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Table 4 prints two figures that differ from the study it cites (NEWS NPV 49.2% for 89.2%, ISARIC-4C specificity 5.9% for 55.9%). It also gives its own score's false-positive rate, 78.6%, as specificity. The true specificity is 21.4%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-153.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12877-023-03864-8"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-154.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Every specificity in Tables 3 and 4 is really the false-positive rate. The abstract's headline, 100% sensitivity with 68% specificity when either test is positive, should read 32% specificity. The rule sends more healthy people for examination, not fewer. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-154.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1186/s12879-025-12483-0"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-155.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Crossref and OpenAlex link 14 of this review's 281 references to the wrong papers. The journal's own page links them correctly. Seven printed page numbers have the issue number stuck on (23(1):38 became 23:138), which misled the matching. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-155.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1057/s41599-025-05304-x"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-156.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Twenty-one references in this review carry the wrong DOI. Twenty (158 to 162, 164 and 166 to 179) show the DOI of the reference before. Reference 157 shows the DOI of reference 105. Titles and page numbers are right. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-156.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2023.1045009"
+   ]
+  }
+ ]
 }

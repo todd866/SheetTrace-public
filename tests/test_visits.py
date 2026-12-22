@@ -50,7 +50,7 @@ class VisitTests(unittest.TestCase):
         import json
         from pathlib import Path
         from evaluation.visits import counts
-        records=json.loads((Path(__file__).parent/'evaluation/visit_counts.json').read_text())
+        records=json.loads((Path(__file__).parents[1]/'evaluation/visit_counts.json').read_text())
         self.assertEqual(counts(records.values()),dict(all=40,same=26,opposite=10,tie=4,any_flip=17,
                           with_sd=27,margin_flip=1,with_se=4,changed=1))
         self.assertEqual(records['NCT04824365']['result_number'],1)

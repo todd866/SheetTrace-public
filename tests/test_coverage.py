@@ -2,7 +2,7 @@ import unittest, json
 from fractions import Fraction
 from pathlib import Path
 from evaluation.coverage import compare, outcome, summarize
-from findings import feed
+from findings import build
 
 
 class Coverage(unittest.TestCase):
@@ -37,8 +37,8 @@ class Coverage(unittest.TestCase):
     def test_ledger(self):
         d = json.loads(
             Path(__file__)
-            .with_name("evaluation")
-            .joinpath("coverage_counts.json")
+            .parents[1]
+            .joinpath("evaluation", "coverage_counts.json")
             .read_text()
         )
         for label, expected in d["results"].items():
@@ -50,7 +50,7 @@ class Coverage(unittest.TestCase):
             self.assertEqual(summarize(pairs), expected)
 
     def test_registry_target(self):
-        entries = json.loads(feed.render()["annotations.jsonld"])["items"]
+        entries = json.loads(build.feeds(build.load())["annotations.jsonld"])["items"]
         self.assertTrue(all(r["target"] for r in entries))
         self.assertIn(
             ["https://clinicaltrials.gov/study/NCT04870606"],
