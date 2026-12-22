@@ -10294,7 +10294,7 @@
   "matters": 2,
   "title": "228 chest drain patients are 114, and the drainage times conflict",
   "line": "A chest drain trial counts 114 patients twice, and its headline, 36 hours of drainage against 51, uses hours exactly 10 lower than the file's own days column gives, in every row of the new-tube arm.",
-  "plain": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0, P=0.18.",
+  "plain": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0 in whole hours (46.9 against 51.5 with the fractions), P=0.18.",
   "reader_note": "Do not cite this trial for shorter drainage with the multi-pore tube, or pool its 228 patients, until the drainage times are explained.",
   "reports": "In 228 randomised patients, a chest tube with more side holes shortened drainage after lung surgery (36.41 against 51.02 hours, P<0.01), drained more fluid and gave less pleural effusion.",
   "people": [
@@ -10310,7 +10310,7 @@
    {
     "where": "Columns drainage duration (hours) and drainage days",
     "prints": "New tube 36.4 hours, control 51.0.",
-    "conflict": "Days times 24, in whole hours, minus the hours column: exactly 10 in 116 of 116 new-tube rows, 0 in 110 of 112 control rows and 1 in the other two."
+    "conflict": "Days times 24, cut down to whole hours, minus the hours column: exactly 10 in 116 of 116 new-tube rows and 0 in 110 of 112 control rows. The other two differ by 1 or by 0, depending on rounding."
    },
    {
     "where": "The paper's sample size sum",
@@ -10694,7 +10694,7 @@
   "matters": 2,
   "title": "Three trial groups have the same 18 heights, and BMI does not fit",
   "line": "In a trial of 72 women, three of the four groups have the same 18 heights in the same order, and nobody's BMI fits her own height and weight.",
-  "plain": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight, age, body fat and diet all rise from the first row to the last, so a row does not look like one woman.",
+  "plain": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight and body fat never fall from the first row to the last, and age, waist and diet rise in nearly every row, so a row does not look like one woman.",
   "reader_note": "Do not use the BMI results. Do not rely on the other results until rows that belong to real women are posted.",
   "reports": "In 72 college women with overweight, 12 weeks of high-intensity resistance training reduced body fat more than low-intensity training (P=0.035) or no training (P=0.026), and changed what the women ate.",
   "people": [
@@ -10715,7 +10715,7 @@
    {
     "where": "Height, weight, age, body fat, waist, energy and carbohydrate, rows of one group in order",
     "prints": "18 women with their own values.",
-    "conflict": "All of them rise together, step by step, from the first row to the last in every group, and fitness (VO2max) falls. One check found this, and a further look at the file found the same. Sorting by one column cannot do that to all the others."
+    "conflict": "Height, weight, energy and body fat never fall from one row to the next in any group. Age, waist and carbohydrate fall once or twice in some groups and rise otherwise. Fitness (VO2max) never rises. One check found this, and two further looks at the file found the same. Sorting by one column cannot do that to all the others."
    }
   ],
   "results": [
@@ -11904,42 +11904,42 @@
   "sign_off": "1. Open the article and download its data workbook. Woman 1 is in row 2.\n2. Compare rows 3 and 139, then rows 7 and 117, on the interview columns: age, partner's age, ages at first period, sex and pregnancy.\n3. Then compare HPV status in the same rows.",
   "id": "ST-183",
   "matters": 1,
-  "title": "At least 21 of 500 women screened for HPV are repeats",
-  "line": "A survey of the cervical cancer virus HPV in 500 women includes between 21 and 39 repeats, some with a different HPV result in each copy, and the overall rate hardly moves.",
-  "plain": "Between 21 and 39 of the 500 women repeat another woman's whole interview under a new code. In some of the pairs the HPV result differs between the copies. The overall rate hardly moves: 37.2% becomes 37.3% to 37.6%.",
+  "title": "Between 9 and 39 of 500 women screened for HPV are repeats",
+  "line": "A survey of the cervical cancer virus HPV in 500 women repeats 9 interviews exactly under new codes and about 12 to 30 more nearly so, and the overall rate hardly moves.",
+  "plain": "Nine of the 500 women repeat another woman's interview exactly under a new code. Others repeat one with a few answers changed: 21 to 39 repeats in all, depending on how alike two interviews must be. The overall rate hardly moves: 37.2% becomes 37.3% to 39.3%.",
   "reader_note": "The rate of 37% can be used, for about 461 to 479 women. Treat the counts of single HPV types with more care.",
   "reports": "Among 500 women screened in Kumasi, Ghana, 37.2% had HPV. The paper lists how common each type is.",
   "people": [
    "500 women",
-   "about 461 to 479 women"
+   "about 461 to 491 women"
   ],
   "proof": [
    {
     "where": "Data file, women 353 to 359 against women 393 to 399 (not counting the header row)",
     "prints": "14 different women.",
-    "conflict": "Five of the rows repeat the interview of a woman 40 rows earlier (one check)."
+    "conflict": "Rows of the second block repeat the interview of a woman 40 rows earlier: three on 72 or more of 78 fields, the rest less closely."
    },
    {
     "where": "Women 1, 7 and 117; 2 and 138; 6 and 116; 401 and 407; 403 and 409",
     "prints": "11 women.",
-    "conflict": "Five. Nearly all background answers agree, including ages at first period, sex and pregnancy."
+    "conflict": "Pairs that agree on most background answers, including ages at first period, sex and pregnancy. Some of these are near-repeats, and two women could be this alike."
    },
    {
     "where": "HPV result in women 2 and 138, 6 and 116, 1 and 7",
     "prints": "One result for each woman.",
-    "conflict": "Positive in one copy and negative in the other."
+    "conflict": "Positive in one and negative in the other. These pairs agree on 68 or 69 of 78 fields, so they are the least certain repeats."
    }
   ],
   "results": [
    {
     "what": "Women with HPV",
     "published": "186 of 500 (37.2%)",
-    "once": "180 of 479 (37.6%) or 172 of 461 (37.3%)"
+    "once": "186 of 491 (37.9%) without exact repeats; 180 of 479 (37.6%), 172 of 461 (37.3%) or 182 of 463 (39.3%) by looser rules"
    }
   ],
   "holds": "The overall rate of HPV.",
   "innocent": "One woman sampled twice under two codes would explain the copies and the different test results. The paper counts 500 women, one for each code.",
-  "not_settled": "The number of repeats depends on how alike two interviews must be. One check finds 21 in 17 sets, the other 39 in 32 groups. The age-standardised rate and the rates of single types were not rerun.",
+  "not_settled": "The number of repeats depends on how alike two interviews must be. One check finds 21 in 17 sets, the second 39 in 32 groups, and a third 9 exact and 37 with 70 of 78 fields alike. One woman sampled twice under two codes would explain some of them. The age-standardised rate and the rates of single types were not rerun.",
   "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
   "who_relies": "Cited 26 times in Europe PMC and 28 in Crossref, including systematic reviews of HPV. Whether they pooled it was not checked.",
   "papers": [
@@ -11965,14 +11965,14 @@
   "sign_off": "1. Open the article and download its data. Use the sheet Data. Patient 1 is in row 2.\n2. Compare row 134 with row 150, and row 141 with row 143: only the index differs.\n3. Compare row 170 with row 191 and read the last three columns.\n4. Compare rows 548 to 556 with rows 570 to 578.",
   "id": "ST-184",
   "matters": 1,
-  "title": "27 of 819 COVID patients are listed twice, one both alive and dead",
-  "line": "A COVID study of 819 patients lists 27 of them twice, at least one as a survivor in one row and dead in the other, and its main risk factors stand.",
-  "plain": "27 of the 819 patients are in the file twice, which leaves 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once.",
+  "title": "About 27 of 819 COVID patients are listed twice, one both alive and dead",
+  "line": "A COVID study of 819 patients lists 5 of them twice exactly and about 22 more with a few fields changed, at least one as a survivor in one row and dead in the other, and its main risk factors stand.",
+  "plain": "About 27 of the 819 patients are in the file twice, 5 of them exactly and the rest with a few fields changed, which leaves about 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once.",
   "reader_note": "Use 792 as the number of patients. The links of creatinine and kidney disease with death hold.",
   "reports": "In 819 patients admitted with COVID-19 in Lebanon, high creatinine was linked with death (P=0.002), as were chronic kidney disease (P=0.001) and shortness of breath.",
   "people": [
    "819 patients",
-   "792 patients"
+   "about 791 to 793 patients"
   ],
   "proof": [
    {
@@ -12005,7 +12005,7 @@
    {
     "what": "Deaths",
     "published": "213 of 819 (26.0%)",
-    "once": "202 of 792 (25.5%) (one check)"
+    "once": "202 of 792 (25.5%), or 203 of 791 (25.7%) in a third check"
    }
   ],
   "holds": "The main risk factors for death: creatinine, kidney disease, age and shortness of breath.",
@@ -12036,14 +12036,14 @@
   "sign_off": "1. Open the article and download S4. Use the sheet TIROIDI DEFIN. Patient 1 is in row 2.\n2. Compare rows 193 to 203 with rows 443 to 453 on weight, height, neck circumference and the scores.\n3. Compare rows 307 to 309 with rows 390 to 392 and read the column AGE.",
   "id": "ST-185",
   "matters": 1,
-  "title": "24 of 500 thyroid surgery patients are repeats, many with a new age",
-  "line": "A study of 500 consecutive thyroid surgery patients includes at least 24 repeats, some with the age changed by decades, and its main finding stands.",
-  "plain": "At least 24 of the 500 patients are copies of others, which leaves about 476. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds.",
+  "title": "21 to 24 of 500 thyroid surgery patients are repeats, many with a new age",
+  "line": "A study of 500 consecutive thyroid surgery patients includes 21 to 24 repeats, some with the age changed by decades, and its main finding stands.",
+  "plain": "Between 21 and 24 of the 500 patients are copies of others, 6 of them exact, which leaves 476 to 479. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds.",
   "reader_note": "Read this as about 476 patients. Neck circumference as a predictor holds.",
   "reports": "In 500 consecutive patients having thyroid surgery, 48 (9.6%) were hard to intubate. A neck of 40 cm or more was a strong predictor.",
   "people": [
    "500 patients",
-   "about 476 patients"
+   "about 476 to 479 patients"
   ],
   "proof": [
    {
@@ -12066,7 +12066,7 @@
    {
     "what": "Difficult intubation",
     "published": "48 of 500 (9.6%)",
-    "once": "48 of about 476 (10.1%)"
+    "once": "48 of 476 to 479 (10.0% to 10.1%)"
    },
    {
     "what": "Neck of 40 cm or more, adjusted odds ratio",
@@ -12081,7 +12081,7 @@
   ],
   "holds": "The main finding: neck circumference predicts difficult intubation.",
   "innocent": "A second operation on the same patient could explain a few pairs. It does not explain a block of 11 in the same order, or an age 32 years lower.",
-  "not_settled": "The exact number of repeats: both checks find 24, but not all the same pairs. Which copy has the right age and weight.",
+  "not_settled": "The exact number of repeats: two checks find 24, but not all the same pairs, and a third finds 21 with 20 of 22 fields alike. Which copy has the right age and weight.",
   "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
   "who_relies": "Cited 13 times in Europe PMC and 19 in Crossref, including the 2022 American Society of Anesthesiologists guideline on the difficult airway. How it is used there was not checked.",
   "papers": [

@@ -95,7 +95,7 @@ def about(r, p):
 
 def who(r):
     if is_case(r):
-        return "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot."
+        return "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in."
     text = "Found by one AI system (OpenAI's Codex) and checked against the source by another (Anthropic's Claude)."
     if r["refuted_check"]:
         text += " A further Claude check then tried to refute it, and it held." if holds(r) else " A further Claude check agreed that the paper is not at fault."
