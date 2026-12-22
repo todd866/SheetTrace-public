@@ -18,8 +18,8 @@ Worst first, by how completely the paper falls. Each page gives the rows and col
 
 <!-- data -->
 1. A paper saying zinc protects against the lung disease COPD used the answer to a thyroid question as COPD, zinc in single foods as blood zinc, and 4,274 people as 67,502. [ST-157](findings/ST-157.md)
-2. In a trial of bowel preparation before surgery, the 72 control patients' blood results are the other arm's results with a fixed number added to each column. [ST-158](findings/ST-158.md)
-3. In a study of a blood test for stroke, all 31 healthy controls are altered copies of stroke or mini-stroke patients in the same file, so there is no healthy group to compare with. [ST-159](findings/ST-159.md)
+2. In a trial of bowel preparation before surgery, the 72 control patients' blood results are the other arm's results shifted by a fixed number: exactly in four columns, and in most rows of nine more. [ST-158](findings/ST-158.md)
+3. In a study of a blood test for stroke, all 31 healthy controls are copies of stroke or mini-stroke patients in the same file with some values changed, so there is no healthy group to compare with. [ST-159](findings/ST-159.md)
 4. A study of 45 women in three posture groups holds 22: one group of 15 is three women, another is five, and with each woman counted once no result is left. [ST-160](findings/ST-160.md)
 5. A chest drain trial counts 114 patients twice, and its headline, 36 hours of drainage against 51, uses hours exactly 10 lower than the file's own days column gives, in every row of the new-tube arm. [ST-161](findings/ST-161.md)
 6. A statin trial in prostate cancer analyses 70 men who are 35 men entered twice, so its 18 deaths are 9 and most of its differences between the arms go. [ST-162](findings/ST-162.md)
