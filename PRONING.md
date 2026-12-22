@@ -6,7 +6,7 @@ The [WHO COVID-19 guideline of June 2025](https://iris.who.int/handle/10665/3819
 
 ## Where 2.8 comes from
 
-The trials compared proning with no proning. 2.8 is the middle value of the hours that patients achieved in them. The [2022 review](https://doi.org/10.1136/bmj-2022-071966) by the team that prepared WHO's evidence prints the same figure, with half of the trials between 2.2 and 5. We get both from the 12 trials in its Table 1 that allow a daily figure.
+The trials compared encouraging patients to lie prone with usual care, in which some patients also lay prone. 2.8 is the middle value of the hours that patients achieved in them. The [2022 review](https://doi.org/10.1136/bmj-2022-071966) by the team that prepared WHO's evidence prints the same figure, with half of the trials between 2.2 and 5. We get both from 12 trials in its Table 1, using one trial's own daily figure (2.5 hours) in place of its three-day total.
 
 - Each trial counts once, whatever its size. A 13-patient trial counts as much as a 430-patient one. Weighted by patients, the middle value is 4.2 hours.
 - The review says that no trial with a set target reached it. The figure shows what patients put up with, not what works best.

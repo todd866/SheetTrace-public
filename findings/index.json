@@ -387,7 +387,7 @@
   ],
   "ask": "To Viruses: please correct the abstract. The hazard ratio of 0.06 is against no therapy, and Figure 5 gives p = 0.119 for combination against monotherapy. Please also check the range printed with 0.06 and the group size of 11 (should be 9) in the Figure 5 caption.",
   "known_already": "No. Crossref and Europe PMC list no correction for any of the four papers. The Annals ATS paper has published letters, which we did not read. PubPeer could not be opened from here.",
-  "who_relies": "Two reviews repeat the combination claim. BMC Infectious Diseases 2025 (10.1186/s12879-025-11012-3) says combination was 'even more effective' and cites this paper for less progression than with monotherapy. Infectious Diseases and Therapy 2025 (10.1007/s40121-025-01231-1) cites '11% vs. 38%' as a benefit of combination.",
+  "who_relies": "Two later papers repeat the combination claim. BMC Infectious Diseases 2025 (10.1186/s12879-025-11012-3) says combination was 'even more effective' and cites this paper for less progression than with monotherapy. Infectious Diseases and Therapy 2025 (10.1007/s40121-025-01231-1) cites '11% vs. 38%' as a benefit of combination.",
   "checked": "22 December 2026",
   "dois": [
    "10.1007/s12072-021-10181-y",
@@ -1834,13 +1834,13 @@
   "title": "One vitamin D trial is counted twice in the pooled COVID death result",
   "status": "confirmed_reworded",
   "matters": 3,
-  "plain": "One French trial's deaths at 14 and 28 days are both counted in Figure 5B, with 89.6% of the weight. Counted once at day 28, the abstract's result is 0.62 (0.34 to 1.10), not 0.56 (0.34 to 0.91).",
+  "plain": "One French trial's deaths at 14 and 28 days are both counted in Figure 5B, with 89.6% of the weight. Counted once at day 28, the abstract's result is 0.61 (0.34 to 1.10), not 0.56 (0.34 to 0.91). Counted once at day 14, it is 0.40 (0.18 to 0.88).",
   "reader_note": "Do not cite this review as evidence that vitamin D cuts COVID deaths. The French trial itself saw no clear benefit at 28 days.",
   "proof": [
    {
     "where": "10.3390/nu16101402, Figure 5B, rows 2 and 3, and the abstract ('mortality associated with COVID-19', RR 0.56, p = 0.02)",
     "prints": "At day 14: 6/121 v 14/122. At day 28: 14/118 v 21/121. Weights 28.3% and 61.3%",
-    "conflict": "These are the same patients. Everyone dead at day 14 is dead at day 28, so about 20 deaths are counted twice. Keeping day 28 gives 0.62 (0.34 to 1.10), P = 0.10. Keeping day 14 gives 0.40 (0.18 to 0.88). The result depends on which visit is kept."
+    "conflict": "These are the same patients. Everyone dead at day 14 is dead at day 28, so about 20 deaths are counted twice. Keeping day 28 gives 0.61 (0.34 to 1.10), P = 0.10. Keeping day 14 gives 0.40 (0.18 to 0.88). The result depends on which visit is kept."
    },
    {
     "where": "The French trial, 10.1371/journal.pmed.1003999, S1 Appendix Table C, and abstract",
@@ -3540,6 +3540,85 @@
   "location": "Figures 2 and 21, PDF pages 4 and 17",
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md",
   "calculation": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/figure_sources.py",
+  "review": "two AI systems, no person yet",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-080",
+  "title": "?",
+  "status": "confirmed",
+  "matters": 1,
+  "plain": "The Results say significantly more stillbirths had three or more miscarriages. Table 1's miscarriage rows have no such category; the significant row is three or more pregnancies. The same table inverts one odds ratio.",
+  "reader_note": "Read that sentence as three or more pregnancies. In Table 1 the unspecified miscarriage row should read 0.69, not 1.44. Lockdown conclusions are unaffected.",
+  "proof": [
+   {
+    "where": "Results, first lockdown paragraph (PDF page 3), two consecutive sentences",
+    "prints": "'With regard to maternal age and number of previous miscarriages, no difference could be demonstrated compared to the corresponding study period of 2010-2019 during the first lockdown. There were significantly more cases with stillbirths with three or more miscarriages.'",
+    "conflict": "The two sentences contradict each other. Table 1 splits previous miscarriages into 0, 1, 2 or more, and not specified. There is no category of three or more, and the 2 or more row is 0 in both periods with p 1.00. The only row with 'three or more' that is significant is gravidity, the number of pregnancies: 19 of 65 against 64 of 440, odds ratio 2.42 (1.26 to 4.53), p 0.006. We recomputed it from the counts: odds ratio 2.427, two-sided Fisher p 0.00625. So the second sentence names miscarriages where the table means pregnancies."
+   },
+   {
+    "where": "Table 1 (PDF page 3), previous miscarriages, row 'Not specified', against the gravidity row for 0",
+    "prints": "Not specified: 20 (30.8) and 172 (39.1), odds ratio 1.44 (0.37 to 1.25), p 0.22. Gravidity 0: 20 (30.8) and 172 (39.1), odds ratio 0.69 (0.37 to 1.25), p 0.22.",
+    "conflict": "An odds ratio of 1.44 lies outside its own interval of 0.37 to 1.25. The two rows have identical counts, interval and p value. From the counts the odds ratio is 0.693, which is what the gravidity row prints, and 1.44 is its reciprocal, so the point estimate alone has been inverted. Our recomputation gives odds ratio 0.693 and Fisher p 0.2196."
+   },
+   {
+    "where": "Table 1 and the article's framing",
+    "prints": "The table is headed 'Characteristics of the study population with stillbirth in the first lockdown compared to the corresponding period from 2010 to 2019', with 65 and 440 stillbirths as the two denominators.",
+    "conflict": "Every odds ratio in the table compares characteristics among stillbirths between two periods. None of them gives the risk of stillbirth for a woman with a given history, which is how such a row is easily read. The paper's own conclusion rests on the adjusted trend analysis of all births, which these rows do not touch."
+   }
+  ],
+  "ask": "In Table 1, the not specified row for previous miscarriages prints an odds ratio of 1.44 outside its own interval of 0.37 to 1.25; from the counts it is 0.69. Please also correct the Results sentence about three or more miscarriages, which the table supports only for gravidity, three or more pregnancies.",
+  "known_already": "No. For both papers Crossref and Europe PMC list no correction or comment, and we found no published report.",
+  "who_relies": "Not checked in detail. The stillbirth paper has 5 citations in Europe PMC and 4 in Crossref; the affected sentence is not in its abstract, and the word miscarriage appears only four times in the whole article, never in the Discussion, so the claim is not carried further inside the paper.",
+  "checked": "22 December 2026",
+  "dois": [
+   "10.1007/s00404-022-06838-0",
+   "10.1186/s12890-023-02643-w"
+  ],
+  "sources": [],
+  "trials": [],
+  "location": "Table 1 and Results, page 3 and Table 2, page 5 respectively",
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md",
+  "calculation": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/periods.py",
+  "review": "two AI systems, no person yet",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-081",
+  "title": "?",
+  "status": "confirmed_reworded",
+  "matters": 2,
+  "plain": "Methods say missing data were imputed for 3 of 233 participants. Table 2's imputed event counts rise 2.85 and 1.86 above the observed counts, which needs at least 5 participants, and 18 counting the discharge endpoint.",
+  "reader_note": "Treat the 1.3 percent missing data figure with care. The imputed counts in Table 2A imply at least 5, and up to 18, participants without a day 28 outcome.",
+  "proof": [
+   {
+    "where": "Methods, statistical analysis paragraph (PDF page 5), against Table 2 sections A and B (PDF page 9)",
+    "prints": "Methods: 'with placebo-based multiple imputation for missing data (3 [1.3%] subjects)'. Table 2B, observed: 17 (13.5%) and 26 (24.3%) patients with a first negative event. Table 2A, after imputation: 19.85 (15.8%) and 27.86 (26.0%). Footnote b: 'The first negative event rates and the first positive event rates are the averages of treatment arm estimates from the imputed complete data sets.'",
+    "conflict": "Both sections use the same denominators, 126 and 107, and the printed percentages match those denominators exactly, so section A is a mean count of participants. Filling in a missing outcome can add at most one event per participant in each completed data set, and averaging over data sets keeps that ceiling. The rise of 2.85 therefore needs at least 3 participants in the BIO101 arm and the rise of 1.86 at least 2 in the placebo arm, 5 in all, against the 3 the Methods report for the whole trial."
+   },
+   {
+    "where": "Table 2, the key secondary endpoint rows",
+    "prints": "Discharged from hospital due to improvement: observed 93 (73.8%) and 71 (66.4%); after imputation 100.94 (80.1%) and 75.91 (70.9%).",
+    "conflict": "Those rises, 7.94 and 4.91, need at least 8 and 5 participants, 13 in all. If the two endpoints were completed together as mutually exclusive first events with observed events kept, each participant can add at most one to the sum of the two rises, so the arm totals of 10.79 and 6.77 need at least 11 and 7, which is 18 participants, about 8 percent of the trial."
+   },
+   {
+    "where": "Supplementary Figure S2, panels A, B and C (file mmc4.pdf)",
+    "prints": "Observed negative events by protocol version: BIO101 7 of 67 and 10 of 59, placebo 11 of 59 and 15 of 48. After imputation: 8.51 (12.7%), 11.34 (19.22%), 12.12 (20.54%), 15.74 (32.79%).",
+    "conflict": "These confirm the reading and tighten the count. Each imputed figure matches its own subgroup denominator, the observed counts add to Table 2B exactly (7 plus 10 is 17, 11 plus 15 is 26) and the imputed ones add to Table 2A exactly (8.51 plus 11.34 is 19.85, 12.12 plus 15.74 is 27.86). A participant sits in one protocol group only, so rounding up within each group gives at least 2, 2, 2 and 1 participants, which is 7 for the primary endpoint alone."
+   }
+  ],
+  "ask": "Please state how many participants in each arm had a missing day 28 outcome that was imputed in the primary and key secondary analyses. The Methods give 3 of 233, but the imputed counts in Table 2A exceed the observed counts by 2.85 and 1.86, which requires at least 5 participants, and by 7.94 and 4.91 for discharge.",
+  "known_already": "No. Crossref and Europe PMC list no correction, comment or letter for the article, and we found no published report. The trial is NCT04472728.",
+  "who_relies": "Not checked. The article has 23 citations in Europe PMC and 25 in Crossref. The primary endpoint is borderline, with an adjusted difference of minus 11.4 percent (minus 22.4 to minus 0.4) and p 0.0426, so how much of it rests on imputed outcomes bears on how a reader weighs it.",
+  "checked": "22 December 2026",
+  "dois": [
+   "10.1016/j.eclinm.2023.102383"
+  ],
+  "sources": [],
+  "trials": [],
+  "location": "Methods page 5, Table 2 page 9 and Supplementary Figure S2",
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md",
+  "calculation": "https://github.com/todd866/SheetTrace-public/blob/main/findings/checks/cova.py",
   "review": "two AI systems, no person yet",
   "cause": "unknown"
  },

@@ -578,7 +578,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "One French trial's deaths at 14 and 28 days are both counted in Figure 5B, with 89.6% of the weight. Counted once at day 28, the abstract's result is 0.62 (0.34 to 1.10), not 0.56 (0.34 to 0.91). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md",
+    "value": "One French trial's deaths at 14 and 28 days are both counted in Figure 5B, with 89.6% of the weight. Counted once at day 28, the abstract's result is 0.61 (0.34 to 1.10), not 0.56 (0.34 to 0.91). Counted once at day 14, it is 0.40 (0.18 to 0.88). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-042.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -1070,6 +1070,35 @@
    },
    "target": [
     "https://doi.org/10.1016/j.ohx.2021.e00223"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The Results say significantly more stillbirths had three or more miscarriages. Table 1's miscarriage rows have no such category; the significant row is three or more pregnancies. The same table inverts one odds ratio. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1007/s00404-022-06838-0",
+    "https://doi.org/10.1186/s12890-023-02643-w"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Methods say missing data were imputed for 3 of 233 participants. Table 2's imputed event counts rise 2.85 and 1.86 above the observed counts, which needs at least 5 participants, and 18 counting the discharge endpoint. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-081.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.eclinm.2023.102383"
    ]
   },
   {
