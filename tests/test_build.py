@@ -20,10 +20,17 @@ class PublicPages(unittest.TestCase):
             self.assertIn(r["status"], build.STATUS, r["id"])
             self.assertIn(r["matters"], (0, 1, 2, 3), r["id"])
             self.assertTrue(r["title"] and r["plain"] and r["sign_off"], r["id"])
-            self.assertTrue(r["papers"] or r["trials"], r["id"])
-            self.assertTrue((build.HERE / "checks" / r["check"]).is_file(), r["id"])
+            self.assertTrue(r["papers"] or r["trials"] or (r["anonymous"] and not build.holds(r)), r["id"])
+            for x in r["scripts"]:
+                self.assertTrue((build.HERE / "checks" / x["file"]).is_file(), r["id"])
+            if r["lean"]:
+                self.assertIn(r["lean"]["covers"], build.proof(r["lean"]), r["id"])
             if build.holds(r):
                 self.assertTrue(r["proof"] and r["reader_note"], r["id"])
+
+    def test_every_proof_is_used_by_a_page(self):
+        used = {r["lean"]["file"] for r in self.rows if r["lean"]}
+        self.assertEqual(used, {p.name for p in (build.ROOT / "lean").glob("*.lean")})
 
     def test_only_what_holds_is_exported(self):
         out = {r["id"] for r in self.rows if not build.holds(r)}
@@ -37,9 +44,17 @@ class PublicPages(unittest.TestCase):
         for r in self.rows:
             if build.holds(r):
                 self.assertTrue(build.cited(r) or r["trials"], r["id"])
-                target = next(n["target"] for n in notes if r["id"] + ".md" in n["id"])
+                target = [t for n in notes if r["id"] + ".md" in n["id"] for t in n["target"]]
                 for p in r["papers"]:
                     self.assertEqual("https://doi.org/" + p["doi"] in target, p["role"] == "in question", r["id"])
+
+    def test_a_paper_with_a_smaller_part_is_not_blamed_for_the_whole(self):
+        notes = build.json.loads(build.feeds(self.rows)["annotations.jsonld"])["items"]
+        text = {(n["id"].split("/")[-1].split(".")[0], t): n["body"]["value"] for n in notes for t in n["target"]}
+        for r in self.rows:
+            for p in build.cited(r) if build.holds(r) else []:
+                if p["matters"] < r["matters"]:
+                    self.assertTrue(text[r["id"], "https://doi.org/" + p["doi"]].startswith("This paper's part: "), r["id"])
 
     def test_registry_records_target_their_trial(self):
         notes = build.json.loads(build.feeds(self.rows)["annotations.jsonld"])["items"]

@@ -1,9 +1,8 @@
 from fractions import Fraction as F
-from itertools import product
 from unittest import TestCase
 from findings.checks.integer_score import TABLE, matrices, area_range
-from findings.checks.prevalence import UTAH, disjoint, envelope, utah_bounds
-from findings.checks.score_space import SCORE, analyse
+from findings.checks.score_space import analyse
+from findings.checks.threshold_counts import area, count, rates
 
 
 class Thresholds(TestCase):
@@ -13,16 +12,12 @@ class Thresholds(TestCase):
         self.assertEqual(area_range(),(F('0.794'),F('0.80175'),F('0.8095')))
         self.assertFalse(any(219==tp+tn for _,tp,tn,_ in matrices(TABLE['5.5'],accuracy=False)))
 
-    def test_prevalence(self):
-        self.assertEqual([i for i,a,b in disjoint(UTAH)],[3,4,5,6,7,10,11])
-        self.assertLess(utah_bounds(UTAH[0])[1],utah_bounds(UTAH[3])[0])
-        for row in SCORE:
-            a,b = envelope(row)
-            self.assertTrue(a<=F(204,472)<=b)
-        for x,y,z,w in product(range(1,6),repeat=4):
-            rates = (x/(x+y),z/(z+w),x/(x+w),z/(z+y))
-            a,b = envelope(['%.1f%%'%(r*100) for r in rates])
-            self.assertTrue(a<=F(x+y,x+y+z+w)<=b)
+    def test_half_a_point_below(self):
+        patients = [(5, 0), (5.5, 1), (5.5, 0), (6, 1), (7, 0)]
+        self.assertEqual(count(patients, 6, 6), (1, 1, 1, 2))
+        self.assertEqual(count(patients, 5.5, 6), (2, 2, 1, 2))  # the two patients with 5.5 are on both sides
+        self.assertEqual(rates(1, 1, 1, 3), [50, 75, 50, 75, 100 / 3])
+        self.assertEqual(area(patients), 3.5 / 6)
 
     def test_cube(self):
         data = analyse(certificate=True)

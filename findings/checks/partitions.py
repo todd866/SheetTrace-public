@@ -76,18 +76,6 @@ def rows(root, index):
     ]
 
 
-def gender_or(males, infected):
-    """Positive cells only, unweighted counts, 1.91 to nearest 0.01."""
-    result = []
-    for a in range(1, min(males, infected)):
-        b = males - a
-        c = infected - a
-        d = 1690 - males - c
-        if d > 0 and 381 * b * c <= 200 * a * d <= 383 * b * c:
-            result.append(a)
-    return result
-
-
 def prevention(root):
     t = rows(root, 1)
 
@@ -108,19 +96,13 @@ def prevention(root):
     }
     counts = [int(re.search(r"(\d+) of ", r[3])[1]) for r in t[3:10]]
     endpoints = [0, 10, 20, 30, 40, 50, 60, None]
-    centre, v = variance_floor(zip(counts, endpoints, endpoints[1:]))
-    p = rows(root, 3)
-    unequal = sum(
-        F(a) != F(b) for i in (13, 15, 17, 19) for a, b in zip(p[i][-4:], p[i + 1][-4:])
-    )
+    middle = sum(n * (e + 5) for n, e in zip(counts, endpoints)) / sum(counts)
     return dict(
         margins=parts,
         counts=counts,
-        centre=str(centre),
-        variance=str(v),
-        sd=sqrt(v),
-        different=unequal,
-        compatible={str(n): gender_or(parts["overall"][0], n) for n in (195, 202)},
+        sd=sqrt(variance_floor(zip(counts, endpoints, endpoints[1:]))[1]),
+        middle=middle,
+        middle_sd=sqrt(sum(n * (e + 5 - middle) ** 2 for n, e in zip(counts, endpoints)) / sum(counts)),
     )
 
 
@@ -155,8 +137,17 @@ def vitamins(root):
 
 
 if __name__ == "__main__":
-    import json
-
-    print(
-        json.dumps([prevention(source("PMC8608304")), vitamins(source("PMC9737649"))])
-    )
+    x = prevention(source("PMC8608304"))
+    print("ST-093, Table 1. Men and women in each section:")
+    for name, (men, women, people) in x["margins"].items():
+        print(f"  {name}: {men} men and {women} women, {people:,} people")
+    print("ST-093, Table 1. People in the age bands:", *x["counts"])
+    print(f"  standard deviation: at least {x['sd']:.1f} years")
+    print(f"  with everyone at the middle of a band: mean {x['middle']:.0f}, standard deviation {x['middle_sd']:.0f}")
+    x = vitamins(source("PMC9737649"))
+    for name, c in (("vitamin D", 2), ("zinc", 4)):
+        print(f"ST-094, Table 2. {name}, takers / others:")
+        print(f"  deaths {x['death'][c]} / {x['death'][c + 1]}, recoveries {x['recovery'][c]} / {x['recovery'][c + 1]}")
+        for section, sums in x["margins"].items():
+            print(f"  {section} rows added: {sums[c]} / {sums[c + 1]}")
+    print(f"ST-094, Table 2. Same number of takers for vitamin C and vitamin D in {x['yes_equal']} of {x['rows']} rows")

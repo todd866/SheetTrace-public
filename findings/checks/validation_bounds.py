@@ -1,12 +1,10 @@
-"""Exact bounds for the specified ten-run interpretation of ST-033."""
+"""ST-033. Can averaging ten test sets with about 15.5% deaths give the RandomOverSampler row of Table 2? No, by exact bounds."""
 
 from fractions import Fraction as Q
 from hashlib import sha256
 from io import BytesIO
-from math import ceil, floor
 from urllib.request import urlopen
 from zipfile import ZipFile
-import json
 from defusedxml.ElementTree import fromstring
 
 BASE = "https://pmc-oa-opendata.s3.amazonaws.com/PMC13243428.1/"
@@ -19,10 +17,6 @@ def fetch(name, digest):
     if sha256(data).hexdigest() != digest:
         raise ValueError("Source changed: " + name)
     return data
-
-
-def possible_count(n, mean):
-    return ceil(n * (mean - EPS)) <= floor(n * (mean + EPS))
 
 
 def bounds(a, p, r, f):
@@ -73,17 +67,11 @@ def main():
     ]:
         raise ValueError("Unexpected table")
     a, p, r, f = map(Q, row[2:6])
-    print(
-        json.dumps(
-            dict(
-                counts=counts,
-                errors={k: float(v) for k, v in bounds(a, p, r, f).items()},
-                harmonic_of_means=float(2 * p * r / (p + r)),
-                fixed_size_479_possible=possible_count(4790, a),
-            ),
-            indent=2,
-        )
-    )
+    b = {k: f"{float(v):.2%}" for k, v in bounds(a, p, r, f).items()}
+    print(f"{counts[0]} deaths in {sum(counts):,} patients ({counts[0] / sum(counts):.1%})")
+    print(f"Table 2, RandomOverSampler: accuracy {row[2]}, so {float(1 - a):.2%} of the predictions were wrong")
+    print("ten test sets with at most 16% deaths and the printed precision, recall and F1: at most", b["death_max"], "wrong")
+    print("the same if those three are for survivors, at least 84% of each test set: at least", b["survival_min"], "wrong")
 
 
 if __name__ == "__main__":

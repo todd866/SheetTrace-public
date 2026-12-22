@@ -1,25 +1,14 @@
 from unittest import TestCase
-from findings.checks.paired_surveys import bounds, t_range
+
+from findings.checks.paired_surveys import runs
 
 
-class Support(TestCase):
-    def test_extremes(self):
-        self.assertEqual(bounds([(3, 2, 3, 1)]),
-                         dict(shared=6, lower=1/3, upper=1/3))
-        self.assertEqual(bounds([(205, 162, 0, 0), (0, 0, 220, 4)]),
-                         dict(shared=0, lower=-47/425, upper=378/425))
+class Runs(TestCase):
+    def test_each_run_is_followed_by_its_copy(self):
+        self.assertEqual(runs([1, 2, 3, 1, 2, 3, 4, 4, 5, 6, 5, 6]), [(0, 3), (6, 1), (8, 2)])
+        self.assertEqual(runs([7, 7, 7, 7]), [(0, 2)])
 
-    def test_unequal_shared_strata(self):
-        cells = [(3, 2, 1, 1), (1, 0, 0, 0), (0, 0, 2, 1)]
-        r = bounds(cells)
-        self.assertAlmostEqual(r['lower'], (-4/3-2)/7)
-        self.assertAlmostEqual(r['upper']-r['lower'], 3/7)
-
-    def test_reject_inconsistent(self):
-        for cells in ([], [(0, 0, 0, 0)], [(2, 3, 0, 0)], [(0, 0, 1, -1)]):
+    def test_a_row_without_a_copy_is_not_passed_over(self):
+        for rows in ([1, 2, 1, 2, 3], [1, 2, 3, 1, 3, 2]):
             with self.assertRaises(ValueError):
-                bounds(cells)
-
-    def test_summary(self):
-        a, b = t_range()
-        self.assertTrue(4.116 < a < 5.734 < b)
+                runs(rows)

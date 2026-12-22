@@ -1,19 +1,19 @@
 import unittest
-from findings.checks.metabolites import nearest, summary
+from findings.checks.metabolites import copies, counts
 
 
 class ProfileTests(unittest.TestCase):
-    def test_conflicts(self):
+    def test_copies(self):
         rows = [("A", (0,)), ("A", (0,)), ("B", (0,)), ("B", (1,))]
-        r = summary(rows)
-        self.assertEqual((r["profiles"], r["mixed"], r["maximum_correct"]), (2, 1, 3))
-        self.assertAlmostEqual(r["expected_twin"], 3 * 0.99 / 4)
+        self.assertEqual(copies(rows), {(0,): {"A": 2, "B": 1}, (1,): {"B": 1}})
 
-    def test_holdout(self):
-        rows = [("A", (0,))] * 2 + [("B", (1,))] * 2
-        self.assertEqual(nearest(rows, False)["accuracy"], 1)
-        self.assertEqual(nearest(rows, True)["accuracy"], 0)
+    def test_counts(self):
+        def person(label, metabolites, blood):
+            return label, (metabolites,) * 50 + (blood,) * 17
 
-    def test_tied_vote(self):
-        rows = [("A", (0,)), ("A", (1,)), ("B", (2,))]
-        self.assertEqual(nearest(rows, True)["accuracy"], 0.5)
+        people, *_, ill, blood, scaled, once = counts([
+            person("Control", 1, 0), person("Non-severe", 2, 0), person("Non-severe", 2, 1), person("Severe", 3, 0), person("Critical", 3, 0),
+        ])
+        self.assertEqual(people, "5 people, 3 different sets of metabolite values")
+        self.assertTrue(ill.endswith("1 sets in 2 people, each at least 2 times, 1 under both labels"))
+        self.assertTrue(blood.endswith("2 sets of blood results, 1 of the 1 metabolite sets come with more than one"))

@@ -1,6 +1,5 @@
 import unittest
 from findings.checks.repeated_followup import report, MORT
-from findings.checks.survival_counts import bounds
 
 
 class Followup(unittest.TestCase):
@@ -17,13 +16,3 @@ class Followup(unittest.TestCase):
         for day in ("14", "28", "60"):
             self.assertEqual(r[day]["nominal"], 645)
             self.assertGreater(r[day]["estimate"][2], 1)
-
-    def test_counts(self):
-        b = bounds()
-        self.assertEqual(MORT[-1], (75 - 45, 75, 77 - 38, 77))
-        self.assertEqual(b["observed"], (16, 61, 26, 64))
-        self.assertEqual(b["missing"], (14, 13))
-        self.assertEqual(b["completions"], 210)
-        self.assertAlmostEqual(b["difference"][0], 16/75 - 39/77)
-        self.assertAlmostEqual(b["difference"][1], 30/75 - 26/77)
-        self.assertEqual(b["below_one"], 113)

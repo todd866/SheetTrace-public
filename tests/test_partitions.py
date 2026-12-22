@@ -1,6 +1,6 @@
 from fractions import Fraction as F
 from unittest import TestCase
-from findings.checks.partitions import variance_floor, gender_or
+from findings.checks.partitions import variance_floor
 
 
 class Margins(TestCase):
@@ -18,8 +18,6 @@ class Margins(TestCase):
         edges = [0, 10, 20, 30, 40, 50, 60, None]
         x, v = variance_floor(zip(counts, edges, edges[1:]))
         self.assertEqual((x, v), (F(22135, 704), F(8685475, 118976)))
-        self.assertEqual(gender_or(924, 195), [133])
-        self.assertEqual(gender_or(924, 202), [])
 
 
 class Precision(TestCase):

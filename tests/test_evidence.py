@@ -16,10 +16,6 @@ class EvidenceTests(unittest.TestCase):
 
 class DecisionTests(unittest.TestCase):
     def test_time_origin(self):
-        from fractions import Fraction as F
-        from findings.checks.discharge import early_bounds, net, post, threshold
+        from findings.checks.discharge import RATES, early_bounds, threshold
         self.assertEqual(early_bounds(), (8,11))
-        self.assertEqual([post(d) for d in (5,10)], [9,3])
-        self.assertLess(net(F(1,100),F(post(5),1827)),0)
-        self.assertGreater(net(F(1,100),F(post(10),1827)),0)
-        self.assertEqual(net(threshold(F(12,1827)),F(12,1827)),0)
+        self.assertEqual([round(float(100*threshold(r)),1) for r in RATES.values()], [1.9,1.8,.4,.8])

@@ -1,5 +1,5 @@
 import unittest
-from findings.checks import raas, raas_influence as impact, retracted_weight as risk
+from findings.checks import raas, raas_influence as impact
 
 
 class RAAS(unittest.TestCase):
@@ -30,6 +30,3 @@ class RAAS(unittest.TestCase):
         )
         self.assertEqual(impact.fit(impact.SUBGROUP)["weights"][0], 76.5)
         self.assertEqual(round(impact.fit(impact.HR)["q"], 2), 63.90)
-        r = risk.report()
-        self.assertEqual(r["printed"]["totals"], [229, 2332, 650, 6743])
-        self.assertEqual([round(x, 2) for x in r["Mehra"]["rr_ci"]], [0.93, 0.64, 1.36])

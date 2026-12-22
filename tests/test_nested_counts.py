@@ -1,6 +1,6 @@
 import unittest
 from fractions import Fraction
-from findings.checks.nested_counts import alloc, matches, loss_grid, common_subsets
+from findings.checks.nested_counts import alloc, matches, loss_grid
 
 
 # Independent inversion. Choose positive exposed cells and all deaths.
@@ -41,14 +41,3 @@ class Cohorts(unittest.TestCase):
                 self.assertEqual(
                     loss_grid(17, 9, [("g", m, t)], 16)["g"], inverted(17, 9, m, t)
                 )
-
-    def test_subset(self):
-        rare = [("TB", 9, "1.45"), ("cancer", 11, "1.20"), ("asthma", 21, "1.51")]
-        extra = [("liver", 39, "1.34"), ("kidney", 40, "1.39")]
-        trace = common_subsets(966, 101, rare + extra)
-        self.assertEqual(trace[0][1:], (255, (357, 0)))
-        self.assertEqual(trace[-1][1:], (179, (444, 0)))
-        candidates = set.intersection(
-            *(inverted(966, 101, m, t) for _, m, t in rare + extra)
-        )
-        self.assertEqual((len(candidates), min(candidates)), (179, (444, 0)))

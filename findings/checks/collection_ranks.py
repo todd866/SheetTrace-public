@@ -1,64 +1,59 @@
-"""ST-068. Pooled and collection-stratified checks of published scores."""
-from collections import Counter
-from math import comb, prod
-from statistics import mean
+"""ST-068. S1 Table: which sign means inhibition of ACE2 (table rows 1 and 2), and ACE2 activity by antibody (table row 4).
+
+python findings/checks/collection_ranks.py
+
+Needs openpyxl and SciPy. Fetches S1 Table from PubMed Central, checks that it is the file we read, and prints only counts and
+summary numbers.
+"""
+
+from hashlib import sha256
+from io import BytesIO
+from statistics import mean, median, quantiles
+from urllib.request import urlopen
+
+URL = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8415618.1/pone.0257016.s001.xlsx"
+DIGEST = "817c9eecc91edbfedb3638b808232af193e37dbfd08be903444b48d0a219c112"
 
 
-def u2(g):
-    return sum(2*(a>b)+(a==b) for a,p in g if p for b,q in g if not q)
-
-
-def reference(g):
-    """Counts for twice U under uniform status permutations within a group."""
-    m = sum(p for _,p in g)
-    counts = [Counter() for _ in range(m+1)]
-    counts[0][0] = 1
-    for x,_ in g:
-        rank2 = 1 + sum(2*(y<x)+(y==x) for y,_ in g)
-        for i in range(m,0,-1):
-            for r,n in counts[i-1].items():
-                counts[i][r+rank2] += n
-    return {r-m*(m+1):v for r,v in counts[m].items()}
-
-
-def conditional(groups):
-    null = Counter({0:1})
-    pairs = 0
-    for g in groups:
-        m = sum(p for _,p in g)
-        pairs += m*(len(g)-m)
-        tmp = Counter()
-        for u,c in reference(g).items():
-            for old,n in null.items():
-                tmp[old+u] += c*n
-        null = tmp
-    actual = sum(u2(g) for g in groups)
-    total = prod(comb(len(g),sum(p for _,p in g)) for g in groups)
-    if total != sum(null.values()):
-        raise ValueError('permutation count')
-    extreme = sum(v for k,v in null.items() if abs(k-pairs)>=abs(actual-pairs))
-    return dict(pairs=pairs, u=actual/2, extreme=extreme, assignments=total, p=extreme/total)
-
-
-def check(data):
-    from hashlib import sha256
-    from io import BytesIO
+def fetch():
     import openpyxl
+
+    with urlopen(URL, timeout=60) as reply:
+        data = reply.read()
+    if sha256(data).hexdigest() != DIGEST:
+        raise ValueError("The shared file has changed")
+    return list(openpyxl.load_workbook(BytesIO(data), read_only=True, data_only=True).active.values)
+
+
+def results(rows):
     from scipy.stats import mannwhitneyu
-    if sha256(data).hexdigest()!='817c9eecc91edbfedb3638b808232af193e37dbfd08be903444b48d0a219c112':
-        raise ValueError('changed source')
-    s = openpyxl.load_workbook(BytesIO(data),read_only=True,data_only=True).active
-    rows = list(s.values)[2:]
-    groups = [[(r[i+3],r[i+4]>.1106) for r in rows if r[i] is not None] for i in range(0,24,6)]
-    a,b = [[x for g in groups for x,y in g if y==p] for p in (True,False)]
-    test = mannwhitneyu(a,b,method='asymptotic',alternative='two-sided')
-    return dict(collection_means=[mean(x for x,p in g) for g in groups],
-                status_means=[mean(a),mean(b)], sizes=[len(a),len(b)],
-                pairs=len(a)*len(b), u=float(test.statistic), p=float(test.pvalue),
-                within=conditional(groups))
+
+    # Four groups side by side, inpatients first, each with sample number, ACE2 protein, 'ACE2 Inhibitor assay (%)',
+    # ACE2 activity, ACE2 antibody and RBD antibody.
+    samples = [(r[i + 2], r[i + 3], r[i + 4] > 0.1106, i == 0) for i in range(0, 24, 6) for r in rows[2:] if r[i] is not None]
+    ward = [s[0] for s in samples if s[3]]
+
+    def split(column, everyone):
+        """Values with antibody and without, and the Mann-Whitney P."""
+        a, b = ([s[column] for s in samples if s[2] == positive and (everyone or not s[3])] for positive in (True, False))
+        return a, b, mannwhitneyu(a, b).pvalue
+
+    a, b, _ = split(0, True)
+    yield "inhibitor assay, highest and lowest", f"{max(a):.0f}% with antibody, {max(b):.0f}% without, lowest of all {min(a + b):.0f}%"
+    yield "inhibitor assay, inpatients below zero", f"{sum(x < 0 for x in ward)} of {len(ward)}, mean {mean(ward):.0f}%"
+    for who, everyone in (("everyone", True), (f"without the {len(ward)} inpatients", False)):
+        a, b, p = split(0, everyone)
+        yield f"inhibitor assay, medians, {who}", f"{median(a):.1f} with antibody and {median(b):.1f} without, p {p:.2f}"
+    a, b, p = split(1, True)
+    for what, x in (("with", a), ("without", b)):
+        low, middle, high = quantiles(x, n=4)  # at (n + 1)/4, which gives the printed quartiles
+        yield f"ACE2 activity {what} antibody, median (IQR)", f"{middle:.0f} ({low:.0f} to {high:.0f}) in {len(x)} patients"
+    yield "p of that difference", f"{p:.4f}"
+    a, b, p = split(1, False)
+    result = f"{median(a):.0f} with antibody and {median(b):.0f} without, p {p:.2f}"
+    yield f"ACE2 activity, medians, without the {len(ward)} inpatients", result
 
 
-if __name__ == '__main__':
-    from urllib.request import urlopen
-    with urlopen('https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0257016.s001',timeout=35) as f:
-        print(check(f.read()))
+if __name__ == "__main__":
+    for what, result in results(fetch()):
+        print(f"{what}: {result}")

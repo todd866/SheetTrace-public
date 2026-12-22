@@ -24,10 +24,12 @@ GROUPS = [
     (1, "Wrong numbers, but the conclusion stands"),
     (0, "Real, but nothing changes for a reader"),
 ]
+OWN = {0: "a slip that changes nothing", 1: "wrong numbers, but its conclusion stands", 2: "changes a main result of this paper"}
 STATUS = {
     "confirmed": "holds",
     "confirmed_reworded": "holds, and this page was corrected",
     "not_an_error": "not an error in the paper",
+    "archive_copy": "the paper is right, but the copy at PubMed Central is not",
     "explained": "withdrawn: there is an ordinary explanation",
     "wrong": "withdrawn: our mistake",
     "cannot_check": "not confirmed: the source could not be reached",
@@ -54,6 +56,12 @@ def cell(text):
     return re.sub(r"\s+", " ", str(text)).replace("|", "\\|").strip()
 
 
+def related(r, rows):
+    """Other findings about the same papers."""
+    mine = {p["doi"] for p in cited(r)}
+    return [x for x in rows if x["id"] != r["id"] and mine & {p["doi"] for p in cited(x)}]
+
+
 def paper_line(p):
     bits = [f"[{p['title'].rstrip('.')}](https://doi.org/{p['doi']})" if p.get("title") else f"[{p['doi']}](https://doi.org/{p['doi']})"]
     if p.get("journal"):
@@ -61,13 +69,50 @@ def paper_line(p):
     return ". ".join(bits)
 
 
-def page(r):
+def own(r, p):
+    """What a paper's own part in the finding is, when that is less than the whole."""
+    if p["role"] == "source" or not holds(r):
+        return ""
+    return p.get("note") or (OWN[p["matters"]] if p["matters"] < r["matters"] else "")
+
+
+def about(r, p):
+    """The finding as told next to one paper: a paper with a smaller part is not blamed for the whole."""
+    return (f"This paper's part: {own(r, p)}. The whole finding: " if own(r, p) else "") + r["plain"]
+
+
+def who(r):
+    text = "Found by one AI system (OpenAI's Codex) and checked against the source by another (Anthropic's Claude)."
+    if r["refuted_check"]:
+        text += " A further Claude check then tried to refute it, and it held." if holds(r) else " A further Claude check agreed that the paper is not at fault."
+    return text + " No person has checked it yet."
+
+
+def line(r, name):
+    """Where a finding's own function starts, for the file that holds many of them."""
+    if name != "main_numbers.py":
+        return ""
+    code = (HERE / "checks" / name).read_text(encoding="utf8").splitlines()
+    return f"#L{code.index('def st' + r['id'][3:] + '():') + 1}"
+
+
+def proof(x):
+    """Link to the theorem itself, with what it proves."""
+    code = (ROOT / "lean" / x["file"]).read_text(encoding="utf8").splitlines()
+    n = next(i for i, text in enumerate(code, 1) if re.match(rf"theorem {re.escape(x['theorem'])}\b", text))
+    return f"[Machine-checked proof](../lean/{x['file']}#L{n}) ({x['covers']})"
+
+
+def page(r, rows):
     out = [f"# {r['id']} · {r['title']}", ""]
     level = dict(GROUPS)[r["matters"]]
     out.append(f"**Second check, {r['checked']}: {STATUS[r['status']]}.**" + (f" {level}." if holds(r) else ""))
     out.append("")
-    for p in sorted(r["papers"], key=lambda p: p["role"] == "source"):
-        out.append("- " + ("Source used for comparison, not in question: " if p["role"] == "source" else "") + paper_line(p))
+    for p in sorted(r["papers"], key=lambda p: (p["role"] == "source", -p.get("matters", 0))):
+        out.append(
+            "- " + ("Source used for comparison, not in question: " if p["role"] == "source" else "") + paper_line(p)
+            + (f" ({own(r, p)})" if own(r, p) else "")
+        )
     for t in r.get("trials", []):
         out.append(f"- Trial record [{t}](https://clinicaltrials.gov/study/{t})")
     out += ["", "## What is wrong" if holds(r) else "## What we found", "", r["plain"], ""]
@@ -84,13 +129,30 @@ def page(r):
     out += ["## Corrections and use", ""]
     out.append(f"- Already corrected or reported: {r['known_already']}")
     out.append(f"- Used elsewhere: {r['who_relies']}")
+    out += [f"- Another finding about the same paper: [{x['id']}]({x['id']}.md), {x['title']}" for x in related(r, rows)]
     out += ["", "## Check it yourself", "", r["sign_off"], ""]
-    out.append(
-        f"[Calculation]({'checks/' + r['check']}) · [First write-up, 21 December 2026]({FIRST}{r['id']}.md)"
-        " · [Report a mistake in this page](" + REPO + "/issues/new)"
-    )
-    out += ["", "*Checked twice, by two different AI systems. Not yet by a person. The cause is not known and nothing here implies intent.*", ""]
+    links = [f"[Calculation](checks/{x['file']}{line(r, x['file'])})" + (f" ({x['covers']})" if x["covers"] else "") for x in r["scripts"]]
+    links += [proof(r["lean"])] if r["lean"] else []
+    links += [] if r["anonymous"] else [f"[First write-up, 21 December 2026, replaced by this page]({FIRST}{r['id']}.md)"]
+    links.append(f"[Report a mistake in this page]({REPO}/issues/new)")
+    out.append(" · ".join(links))
+    out += ["", "*" + who(r) + " The cause is not known and nothing here implies intent.*", ""]
     return "\n".join(out)
+
+
+def summary(rows):
+    n = lambda *names: sum(r["status"] in names for r in rows)
+    held = n(*HOLDS)
+    text = f"{len(rows)} findings were checked again. {held} hold, though {n('confirmed_reworded')} of our own pages needed a correction."
+    for count, words in (
+        (n("not_an_error"), "turned out not to be errors in the paper"),
+        (n("archive_copy"), "concern only the copy at PubMed Central, not the paper"),
+        (n("explained", "wrong"), "were withdrawn"),
+        (n("cannot_check"), "could not be confirmed"),
+    ):
+        if count:
+            text += f" {count} {words}."
+    return text
 
 
 def listing(rows):
@@ -98,10 +160,7 @@ def listing(rows):
     out = [
         "# All findings, in order of consequence",
         "",
-        f"{len(good)} hold after a second check. {sum(r['status'] == 'not_an_error' for r in rows)} turned out not to be errors in the"
-        f" paper, {sum(r['status'] in ('explained', 'wrong') for r in rows)} were withdrawn and"
-        f" {sum(r['status'] == 'cannot_check' for r in rows)} could not be confirmed."
-        " Counts say nothing about how common such errors are, because the papers were not a random sample.",
+        summary(rows) + " These counts say nothing about how common such errors are, because the papers were not a random sample.",
         "",
     ]
     for level, name in GROUPS:
@@ -111,6 +170,7 @@ def listing(rows):
             out += [f"| [{r['id']}]({r['id']}.md) | **{cell(r['title'])}.** {cell(r['plain'])} | {cell(r['reader_note'])} |" for r in some]
             out.append("")
     for name, keep in (
+        ("The paper is right, but the copy at PubMed Central is not", ("archive_copy",)),
         ("Not errors: limits, sensitivity checks and worked examples", ("not_an_error",)),
         ("Withdrawn", ("explained", "wrong")),
         ("Not confirmed", ("cannot_check",)),
@@ -131,16 +191,17 @@ def top(rows):
 
 
 def public(r):
-    keys = "id title status matters plain reader_note proof ask known_already who_relies checked".split()
+    keys = "id title status matters plain reader_note proof innocent known_already who_relies sign_off checked".split()
     d = {k: r[k] for k in keys}
     d.update(
+        would_settle=r["ask"],
         dois=[p["doi"] for p in cited(r)],
+        matters_by_doi={p["doi"]: p["matters"] for p in cited(r)},
         sources=[p["doi"] for p in r["papers"] if p["role"] == "source"],
         trials=r.get("trials", []),
-        location=r["location"],
         url=BASE + r["id"] + ".md",
-        calculation=BASE + "checks/" + r["check"],
-        review="two AI systems, no person yet",
+        calculation=[dict(url=BASE + "checks/" + x["file"], covers=x["covers"] or "the main numbers") for x in r["scripts"]],
+        review=who(r),
         cause="unknown",
     )
     return d
@@ -159,18 +220,21 @@ def feeds(rows):
             table.writerow(
                 dict(
                     doi=p["doi"], finding_url=url, title=p.get("title", ""), journal=p.get("journal", ""), year=p.get("year", ""),
-                    severity=r["matters"], review="two AI systems, no person yet", reviewed_on=r["checked"], source="SheetTrace",
-                    added="2026-12-21", repo_url=REPO, finding=r["plain"], card_markdown=f"[{r['id']}]({url}) · {r['title']}. {r['plain']}",
+                    severity=p["matters"], review="two AI systems, no person yet", reviewed_on=r["checked"], source="SheetTrace",
+                    added="2026-12-21", repo_url=REPO, finding=about(r, p), card_markdown=f"[{r['id']}]({url}) · {r['title']}. {about(r, p)}",
                 )
             )
-        notes.append(
-            dict(
-                id=url + "#annotation", type="Annotation", motivation="commenting",
-                body=dict(type="TextualBody", value=r["plain"] + " " + url, format="text/plain", language="en"),
-                target=["https://doi.org/" + p["doi"] for p in cited(r)]
-                + ["https://clinicaltrials.gov/study/" + t for t in r.get("trials", [])],
+        targets = {}
+        for p in cited(r):
+            targets.setdefault(about(r, p), []).append("https://doi.org/" + p["doi"])
+        targets.setdefault(r["plain"], []).extend("https://clinicaltrials.gov/study/" + t for t in r.get("trials", []))
+        for n, (text, papers) in enumerate((t, x) for t, x in targets.items() if x):
+            notes.append(
+                dict(
+                    id=url + "#annotation" + (f"-{n + 1}" if n else ""), type="Annotation", motivation="commenting",
+                    body=dict(type="TextualBody", value=text + " " + url, format="text/plain", language="en"), target=papers,
+                )
             )
-        )
     annotations = {"@context": "http://www.w3.org/ns/anno.jsonld", "id": BASE + "annotations.jsonld", "type": "AnnotationPage", "items": notes}
     return {
         "index.json": json.dumps([public(r) for r in rows], indent=1, ensure_ascii=False) + "\n",
@@ -184,14 +248,9 @@ def render():
     files = {HERE / name: text for name, text in feeds(rows).items()}
     files[HERE / "README.md"] = listing(rows)
     for r in rows:
-        files[HERE / (r["id"] + ".md")] = page(r)
+        files[HERE / (r["id"] + ".md")] = page(r, rows)
     front = (ROOT / "README.md").read_text(encoding="utf8")
-    counts = dict(
-        total=len(rows), holds=sum(map(holds, rows)), changed=sum(r["status"] == "confirmed_reworded" for r in rows),
-        out=sum(not holds(r) for r in rows),
-    )
-    line = "{total} observations were checked again. {holds} hold ({changed} of those pages needed a correction). {out} were withdrawn, not errors after all, or could not be confirmed.".format(**counts)
-    for tag, body in (("top", top(rows)), ("counts", line)):
+    for tag, body in (("top", top(rows)), ("counts", summary(rows))):
         front = re.sub(rf"(<!-- {tag} -->\n).*?(<!-- /{tag} -->)", lambda m: m[1] + body + "\n" + m[2], front, flags=re.S)
     files[ROOT / "README.md"] = front
     return files

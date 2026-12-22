@@ -1,64 +1,72 @@
-"""ST-125. Compare public copies and output aggregate counts only."""
-import io
-import json
-import subprocess
-import sys
-from decimal import Decimal as D
+"""ST-125. Supplementary Table 1: read counts of the last 54 samples against those of the first 33.
+
+python findings/checks/count_break.py
+
+Needs openpyxl. Fetches the table from PubMed Central, checks that it is the file we read, and prints only counts. Rows are
+rows of data, so row 1 is row 3 of the spreadsheet.
+"""
+
+from decimal import Decimal
 from hashlib import sha256
+from io import BytesIO
 from pathlib import Path
+import sys
+from urllib.request import urlopen
 
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from evaluation.count_capacity import capacity
 
+URL = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8714803.1/Table_1.xlsx"
 DIGEST = "c1daaa83a6cfbc3b437551da617c104ab49df9b9f5070034f3a0aeeb73d739a6"
 
 
-def fetch(url):
-    b = subprocess.check_output(
-        ["curl", "-fsSL", "--max-time", "60", "--max-filesize", "16000", url]
-    )
-    if sha256(b).hexdigest() != DIGEST:
-        raise ValueError("Recheck source version")
-    return b
-
-
-def summary(rows):
-    return dict(
-        n=len(rows),
-        clean_above_raw=sum(c > r for r, c, m, p in rows),
-        mapped_above_clean=sum(m > c for r, c, m, p in rows),
-        either=sum(c > r or m > c for r, c, m, p in rows),
-        fractional_raw=sum(r % 1 != 0 for r, c, m, p in rows),
-        clean_98=sum(abs(c - D(".98") * r) <= D(".5") for r, c, m, p in rows),
-        mapped_product=sum(abs(m - p * c) <= D(".5") for r, c, m, p in rows),
-        rate_compatible=sum(abs(m / c - p) <= D(".005") for r, c, m, p in rows),
-        **capacity([x[0] for x in rows], [x[1] for x in rows], 26500000),
-    )
-
-
-def audit():
+def fetch():
+    """Raw, clean and uniquely mapped reads of the 87 samples."""
     import openpyxl
 
-    b = fetch("https://pmc-oa-opendata.s3.amazonaws.com/PMC8714803.1/Table_1.xlsx")
-    if b != fetch("https://ndownloader.figshare.com/files/31794077"):
-        raise ValueError("Different copies")
-    book = openpyxl.load_workbook(io.BytesIO(b), read_only=True, keep_links=False)
-    try:
-        lines = list(book.active.values)
-    finally:
-        book.close()
-    if lines[1][2:6] != ("Raw Reads", "Clean Reads", "Uniquely Mapped Reads",
-                          "Uniquely Mapped Reads (%)"):
-        raise ValueError("Unexpected columns")
-    rows = [tuple(D(str(v)) for v in row[2:6]) for row in lines[2:] if any(row)]
-    if len(rows) != 87:
-        raise ValueError("Recheck table")
-    early = {x[1] for x in rows[:33]}
-    return dict(digest=DIGEST, first=summary(rows[:33]), last=summary(rows[33:]),
-                all_rows=summary(rows), first_distinct_clean=len(early),
-                later_clean_seen=sum(x[1] in early for x in rows[33:]))
+    with urlopen(URL, timeout=60) as reply:
+        data = reply.read()
+    if sha256(data).hexdigest() != DIGEST:
+        raise ValueError("The shared file has changed")
+    sheet = openpyxl.load_workbook(BytesIO(data), read_only=True, data_only=True).active
+    rows = sheet.iter_rows(min_row=3, max_row=89, min_col=3, max_col=5, values_only=True)
+    return [[Decimal(str(x)) for x in r] for r in rows]
+
+
+def copies(first, last):
+    """Runs of rows of the first list, start and end, that the second list repeats in order."""
+    found, before = [], None
+    for x in last:
+        row = first.index(x) + 1 if x in first else None
+        if row and before and row == before + 1:
+            found[-1][1] = row
+        elif row:
+            found.append([row, row])
+        before = row
+    return found
+
+
+def results(rows):
+    (raw, clean, mapped), (raw2, clean2, mapped2) = (list(zip(*part)) for part in (rows[:33], rows[33:]))
+    yield "rows", f"{len(raw)} first and {len(raw2)} last"
+    yield "different clean counts in the first 33 rows", len(set(clean))
+    for name, first, last in (("clean", clean, clean2), ("raw", raw, raw2)):
+        found = copies(first, last)
+        n, where = sum(b - a + 1 for a, b in found), ", ".join(f"{a} to {b}" for a, b in found)
+        yield f"{name} counts of the last 54 rows copied from the first 33", f"{n}, from rows {where}, in this order"
+    odd = [x for x in raw2 if x % 1]
+    steps = {f"{a - b:,.2f}" for a, b in zip(odd, odd[1:]) if a > b}
+    result = f"{len(odd)}, {len(set(odd))} different ones, each step down is {' or '.join(steps)}"
+    yield "raw counts of the last 54 rows with decimals", result
+    for name, a, b, a2, b2 in (("clean than raw", clean, raw, clean2, raw2), ("mapped than clean", mapped, clean, mapped2, clean2)):
+        first, last = (sum(x > y for x, y in zip(*pair)) for pair in ((a, b), (a2, b2)))
+        yield f"rows with more {name} reads", f"{last} of the last 54, {first} of the first 33"
+    yield "clean over raw reads, highest", f"{max(c / r for c, r in zip(clean2, raw2)):.2f}"
+    least = capacity(raw + raw2, clean + clean2, 0)["minimum_excess"]
+    yield "rows with more clean than raw reads, however the two columns of all 87 rows are paired", f"at least {least}"
 
 
 if __name__ == "__main__":
-    print(json.dumps(audit(), indent=2))
+    for what, result in results(fetch()):
+        print(f"{what}: {result}")

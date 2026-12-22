@@ -17,7 +17,8 @@ class PediatricTables(unittest.TestCase):
     def test_overlap(self):
         from findings.checks.pediatric_overlap import report as compare
 
-        self.assertEqual(compare(), {
-            "equal": 6, "cough_or": 0.292, "cough_auc": 0.353,
-            "aki_percent": 6.72, "il6_gap_thousandths": 12,
-        })
+        self.assertEqual(compare(), [
+            "both papers: 7 univariate odds ratios with identical limits",
+            "2025 paper, IL-6: odds ratio 1.034, its own upper limit 1.022",
+            "2025 paper, kidney injury: 8 of 119 is 6.72%",
+        ])

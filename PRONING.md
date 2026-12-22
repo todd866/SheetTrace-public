@@ -31,4 +31,4 @@ The trial was run in 12 hospitals in China and could not be blinded. The other t
 
 This is a note on the evidence, not treatment advice. [ST-014](findings/ST-014.md) covers a review whose four-hour threshold has a different problem.
 
-[Calculation](findings/checks/target.py). Checked on 22 December 2026.
+[Calculation](findings/checks/target.py). Checked by AI on 22 December 2026, not yet by a person.

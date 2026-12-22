@@ -1,64 +1,69 @@
-"""ST-063. Aggregate checks on the public ICU supplement. Requires pyreadstat, pandas, NumPy, SciPy."""
+"""ST-063. How many different patient records the shared file of 261 deaths holds (table rows 1 to 4).
+
+python findings/checks/icu_profiles.py
+
+Needs pyreadstat and pandas. Fetches S1 data from PubMed Central, checks that it is the file we read, and prints only counts.
+"""
+
 from hashlib import sha256
-import json
-import tempfile
-import urllib.request
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.request import urlopen
 
-HASH = '3d5226e0354404e6400dd537222bc3baaec3c8eb8f27bbc17ffe7ba9e723cdfa'
-URL = 'https://pmc-oa-opendata.s3.amazonaws.com/PMC9514640.1/pone.0275131.s001.sav'
-PREDICTORS = """Agecatanew triagescore complicationofCOVID19 pronepostion hxofpreviousadmission
-DM hypertension cardiovasculardisease asthma delayICUadmission vasopressoruse PRcata
-SPO2cata cr.cata platelatecata ALTCATANEW Hgbcata Na_basecata RBScata""".split()
+FILE = "PMC9514640.1/pone.0275131.s001.sav"
+DIGEST = "3d5226e0354404e6400dd537222bc3baaec3c8eb8f27bbc17ffe7ba9e723cdfa"
 
 
-def analyse(d):
-    import numpy as np
-    from scipy.special import expit
-    from scipy.stats import norm
-
-    group = d.groupby(list(d.columns), sort=False, dropna=False).ngroup().to_numpy()
-    counts = np.bincount(group)
-    matches = group[200:] == group[:-200]
-    out = dict(rows=len(d), fields=len(d.columns), distinct=len(counts),
-               equal_at_200=int(matches.sum()), prefix=int(np.logical_and.accumulate(matches).sum()),
-               distinct_in_prefix=int(len(set(group[:37]))),
-               collision_bits=float(-np.log2(np.sum((counts / len(d))**2))))
-    for label, data in [('all', d), ('one_per_pattern', d.drop_duplicates())]:
-        a = data[['early_mortality'] + PREDICTORS].to_numpy(dtype=float)
-        if set(np.unique(a)) != {0, 1}:
-            raise ValueError('expected binary variables')
-        y = a[:, 0].copy()
-        x = a.copy()
-        x[:, 0] = 1
-        b = np.zeros(x.shape[1])
-        for _ in range(100):
-            p = expit(x @ b)
-            info = x.T @ (x * (p * (1-p))[:, None])
-            delta = np.linalg.solve(info, x.T @ (y-p))
-            b += delta
-            if np.max(abs(delta)) < 1e-11:
-                break
-        else:
-            raise ValueError('fit did not converge')
-        j = PREDICTORS.index('cardiovasculardisease') + 1
-        se = np.sqrt(np.linalg.inv(info)[j,j])
-        out[label] = dict(early=int(y.sum()), late=int(len(y)-y.sum()),
-                          cardiac_late_early=[int(x[y == v,j].sum()) for v in (0,1)],
-                          design_rank=int(np.linalg.matrix_rank(x)),
-                          cardiac_or=float(np.exp(b[j])),
-                          wald95=np.exp(b[j]+np.array([-1,1])*1.96*se).tolist(),
-                          p=float(2*norm.sf(abs(b[j]/se))))
-    return out
-
-
-if __name__ == '__main__':
+def fetch():
     import pyreadstat
-    with urllib.request.urlopen(URL, timeout=40) as response:
-        content = response.read()
-    if sha256(content).hexdigest() != HASH:
-        raise ValueError('supplement changed')
-    with tempfile.NamedTemporaryFile(suffix='.sav') as f:
-        f.write(content)
-        f.flush()
-        frame, _ = pyreadstat.read_sav(f.name, disable_datetime_conversion=True)
-        print(json.dumps(analyse(frame), indent=2))
+
+    with urlopen("https://pmc-oa-opendata.s3.amazonaws.com/" + FILE, timeout=60) as reply:
+        data = reply.read()
+    if sha256(data).hexdigest() != DIGEST:
+        raise ValueError("The shared file has changed")
+    with TemporaryDirectory() as folder:
+        path = Path(folder) / "shared.sav"
+        path.write_bytes(data)
+        return pyreadstat.read_sav(str(path), disable_datetime_conversion=True)[0]
+
+
+def alike(d):
+    """One number per row, the same for rows that are equal in every field, blanks included."""
+    return d.groupby(list(d.columns), dropna=False, sort=False).ngroup().to_numpy()
+
+
+def results(d):
+    import numpy as np
+    import pandas as pd
+
+    yield "rows and fields", f"{len(d)} and {len(d.columns)}"
+    yield "rows with an exact copy elsewhere, in all fields", d.duplicated(keep=False).sum()
+    whole = alike(d)
+    for a, b, n in ((1, 201, 37), (78, 238, 22)):
+        same = (whole[a - 1 : a - 1 + n] == whole[b - 1 : b - 1 + n]).sum()
+        yield f"rows {b} to {b + n - 1} equal to rows {a} to {a + n - 1}, in the same order", f"{same} of {n}"
+
+    blood = d.iloc[:, 46:56]  # fields 401 to 410, white cells to glucose
+    record = alike(blood)
+    yield "blood results at admission that are missing", blood.isna().sum().sum()
+    yield "different combinations of the ten results", len(set(record))
+    yield "rows with the commonest combination", np.bincount(record).max()
+    codes = np.column_stack([pd.factorize(d[c])[0] for c in d])
+    apart = (codes[:, None] != codes[None, :]).sum(axis=2)
+    one = record[:, None] == record[None, :]
+    yield "fields that differ between rows with one combination, at most", apart[one].max()
+    yield "fields that differ between rows with different combinations, at least", apart[~one].min()
+
+    early, groups = d.early_mortality == "1", d.groupby(record)
+    yield "early and late deaths", f"{early.sum()} and {(~early).sum()}"
+    for name, field in (("both early and late deaths", "early_mortality"), ("more than one age", "age")):
+        yield f"combinations with {name}", (groups[field].nunique() > 1).sum()
+    for name, field in (("cardiovascular disease", "cardiovasculardisease"), ("asthma", "asthma")):
+        ill = d[field] == "1"
+        result = f"{(ill & early).sum()} early and {(ill & ~early).sum()} late deaths, {len(set(record[ill]))} combinations"
+        yield name, result
+
+
+if __name__ == "__main__":
+    for what, result in results(fetch()):
+        print(f"{what}: {result}")

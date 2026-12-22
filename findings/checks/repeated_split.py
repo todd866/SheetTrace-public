@@ -1,7 +1,7 @@
-"""ST-137 to ST-139. Preserve totals, compare repeated cells and other endpoints."""
+"""ST-137 to ST-139. A row repeats the counts of its neighbour. Which counts fit its own total and p-value? Downloads the papers."""
 from pathlib import Path
 import sys
-from scipy.stats import fisher_exact
+from scipy.stats import chi2_contingency
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from findings.checks.one_group import source,table,clean
@@ -11,10 +11,10 @@ from evaluation.repeated_split import pearson,candidates,bounds
 def verify(m,n,t,p,lo,hi,expected):
     low,high=bounds(m,n,t,p)
     assert lo<=low<=high<=hi
-    result=candidates(m,n,t,p)
-    assert result==[expected]
+    assert candidates(m,n,t,p)==[expected]
     assert not candidates(m,n,t,p,True)
-    print(t,"determinant interval",low,high,"compatible split",expected,pearson(m,n,*expected))
+    a,b=expected
+    print(f"  of all ways to divide {t}, only {a} ({100*a/m:.1f}%) and {b} ({100*b/n:.1f}%) give p {pearson(m,n,a,b):.3f}")
 
 
 def milan():
@@ -25,8 +25,12 @@ def milan():
     assert t[17]==["Transfer from other hospitals","81 (16.9%)","25 (14.7%)","56 (18.1%)","0.340"]
     assert t[18]==["Intra-hospital deaths","38 (7.9%)",*t[17][2:4],"0.218"]
     assert "in-hospital deaths (18.1 vs. 14.7%, p = 0.218)" in clean(r)
-    assert round(pearson(170,309,25,56),3)==.340
+    print(f"ST-137, deaths: the printed 25 and 56 give p {pearson(170,309,25,56):.3f}, that of the transfer row")
     verify(170,309,38,218,1668,1672,(10,28))
+
+
+def odds(alive,died):
+    return died*(1160-alive)/((429-died)*alive)
 
 
 def brazil():
@@ -41,8 +45,9 @@ def brazil():
     assert t[43]==["Shortness of breath or difficulty breathinga","1115 (70.2)",*t[42][2:4],"0.084"]
     assert u[0][1]=="All (n = 972)" and u[42][1:4]==["680 (70.0)","635 (70.0)","45 (69.2)"]
     assert "From 1108 participants who were discharged, 972" in clean(r)
-    assert pearson(1160,429,317,81)<.001
+    print(f"ST-138, breathlessness: the printed 317 and 81 give p {pearson(1160,429,317,81):.4f}, odds ratio for death {odds(317,81):.2f}")
     verify(1160,429,1115,84,22194,22267,(800,315))
+    print(f"  odds ratio for death with these {odds(800,315):.2f}")
 
 
 def kidney():
@@ -53,10 +58,9 @@ def kidney():
     assert t[4]==["Acute kidney injury","153 (30.5)","0 (0)","21 (5.3)","<0.001"]
     assert t[5]==["Cardiogenic shock","21 (4.2)",*t[4][2:4],"0.001"]
     assert t[15][1:4]==["163 (32.5)","12 (11.4)","151 (38.1)"]
-    ps=[pearson(105,396,0,21,c) for c in (False,True)]
-    ps.append(fisher_exact([[0,105],[21,375]]).pvalue)
-    assert min(ps)>.0015
-    print("Identical splits, Pearson, corrected, Fisher",ps)
+    print(f"ST-139, kidney injury: 0 and 21 leave out {153-21} of the 153 patients. At least {153-105} with cardiac injury must have had it")
+    shock=chi2_contingency([[0,105],[21,375]],correction=False,lambda_="log-likelihood").pvalue
+    print(f"  0 of 105 against 21 of 396: p {shock:.5f} by the likelihood-ratio form, the 0.001 printed for shock")
 
 
 if __name__=="__main__":

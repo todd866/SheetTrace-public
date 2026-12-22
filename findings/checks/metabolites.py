@@ -1,17 +1,16 @@
-"""Audit exact profile multiplicities and sensitivity to validation units. Aggregates only."""
+"""ST-024. Counts identical sets of values in the paper's data file, then repeats its random forests with identical sets kept together.
+
+Downloads the file and prints totals only. The forests need scikit-learn and take a minute or two."""
 
 from collections import Counter, defaultdict
 from decimal import Decimal
 from hashlib import sha256
 from io import BytesIO
-import json, math, sys, zipfile
-from statistics import mean
+import math, zipfile
+from statistics import mean, median, stdev
 from urllib.request import urlopen
 
-SOURCES = [
-    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11139268.1/pone.0302977.s015.xlsx",
-    "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0302977.s015",
-]
+SOURCES = ["https://pmc-oa-opendata.s3.amazonaws.com/PMC11139268.1/pone.0302977.s015.xlsx"]
 SHA = "06dbcbff99b9147dcc32814799c6c31cbe8ed9c7433b4c3e1335e1fac33748e2"
 
 
@@ -61,116 +60,80 @@ def load():
     return [(r[1], r[2:]) for r in data]
 
 
-def summary(rows):
-    labels = defaultdict(Counter)
-    for y, x in rows:
-        labels[x][y] += 1
-    n = len(rows)
-    exposure = (
-        sum(
-            m * (1 - 0.1 ** (m - 1))
-            for m in map(lambda l: sum(l.values()), labels.values())
+def copies(rows):
+    """How often each set of values occurs, by label."""
+    found = defaultdict(Counter)
+    for label, values in rows:
+        found[values][label] += 1
+    return found
+
+
+def counts(data):
+    metabolites = [(label, x[:50]) for label, x in data]
+    yield f"{len(data)} people, {len(copies(metabolites))} different sets of metabolite values"
+    for group in ("Control", "Non-severe", "Severe", "Critical"):
+        some = [r for r in metabolites if r[0] == group]
+        yield f"  {group}: {len(copies(some))} sets in {len(some)} people"
+    ill = copies(r for r in metabolites if r[0] in ("Severe", "Critical"))
+    yield (
+        f"  severe and critical together: {len(ill)} sets in {sum(sum(c.values()) for c in ill.values())} people, "
+        f"each at least {min(sum(c.values()) for c in ill.values())} times, {sum(len(c) > 1 for c in ill.values())} under both labels"
+    )
+    blood = defaultdict(set)
+    for label, x in data:
+        if label == "Non-severe":
+            blood[x[:50]].add(x[50:])
+    yield (
+        f"  non-severe: {len(set().union(*blood.values()))} sets of blood results, "
+        f"{sum(len(b) > 1 for b in blood.values())} of the {len(blood)} metabolite sets come with more than one"
+    )
+    once = {x[:50]: x for _, x in data}.values()
+    for name, rows in (("with all rows", [x for _, x in data]), ("with each metabolite set once", once)):
+        columns = list(zip(*rows))
+        yield (
+            f"scaling to mean 0 and standard deviation 1, {name}: a column is typically off by "
+            f"{median(abs(mean(c)) for c in columns):.3f} and {median(abs(stdev(c) - 1) for c in columns):.3f}"
         )
-        / n
-    )
-    return dict(
-        n=n,
-        profiles=len(labels),
-        mixed=sum(len(v) > 1 for v in labels.values()),
-        multiplicities=dict(Counter(sum(v.values()) for v in labels.values())),
-        mixed_counts=sorted(
-            [dict(v) for v in labels.values() if len(v) > 1],
-            key=lambda a: sorted(a.items()),
-        ),
-        maximum_correct=sum(max(v.values()) for v in labels.values()),
-        expected_twin=exposure,
-        random_label_lookup=(1 + exposure) / 2,
-        sizes={
-            y: dict(Counter(v[y] for v in labels.values() if v[y]))
-            for y in sorted({y for y, x in rows})
-        },
-    )
 
 
-def nearest(rows, group):
-    scores = defaultdict(list)
-    for i, (label, x) in enumerate(rows):
-        distances = [
-            (math.dist(x, w), y)
-            for j, (y, w) in enumerate(rows)
-            if j != i and not (group and x == w)
-        ]
-        d = min(z for z, y in distances)
-        vote = mean(int(y == label) for z, y in distances if z == d)
-        scores[label].append(float(vote > 0.5) + 0.5 * (vote == 0.5))
-    return dict(
-        accuracy=mean(sum(scores.values(), [])),
-        balanced=mean(map(mean, scores.values())),
-    )
-
-
-def forest(rows, group, groups):
+def forest(rows, together, runs):
+    """Accuracy of five-fold random forests, one value for each run. Together: no set of metabolite values is on both sides of a split."""
     import numpy as np
     from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold
     from sklearn.ensemble import RandomForestClassifier
 
     X = np.asarray([x for _, x in rows])
     y = np.asarray([v for v, _ in rows])
+    groups = np.unique(X[:, :50], axis=0, return_inverse=True)[1].ravel() if together else None
     scores = []
-    for seed in range(20):
-        splitter = (StratifiedGroupKFold if group else StratifiedKFold)(
-            n_splits=5, shuffle=True, random_state=seed
-        )
+    for seed in range(runs):
+        splitter = (StratifiedGroupKFold if together else StratifiedKFold)(n_splits=5, shuffle=True, random_state=seed)
         correct = 0
-        for i, (train, test) in enumerate(
-            splitter.split(X, y, groups if group else None)
-        ):
-            if group:
+        for train, test in splitter.split(X, y, groups):
+            if together:
                 assert not set(groups[train]) & set(groups[test])
-            model = RandomForestClassifier(
-                n_estimators=200,
-                max_features="sqrt",
-                random_state=100 * seed + i,
-                n_jobs=1,
-            )
+            model = RandomForestClassifier(n_estimators=150, max_features="sqrt", random_state=seed)
             model.fit(X[train], y[train])
             correct += int((model.predict(X[test]) == y[test]).sum())
         scores.append(correct / len(y))
-    return dict(mean=mean(scores), lo=min(scores), hi=max(scores))
+    return scores
 
 
 if __name__ == "__main__":
     data = load()
-    for width in (50, 67):
-        rows = [(y, x[:width]) for y, x in data]
-        binary = [(y, x) for y, x in rows if y in ("Critical", "Severe")]
-        print(
-            json.dumps(
-                dict(
-                    width=width,
-                    all=summary(rows),
-                    binary=summary(binary),
-                    row=nearest(binary, False),
-                    profile=nearest(binary, True),
-                )
-            ),
-            flush=True,
-        )
-        if "--forest" in sys.argv:
-            import numpy as np, sklearn
-
-            groups = np.unique(
-                np.array([x[:50] for y, x in binary]), axis=0, return_inverse=True
-            )[1].ravel()
-            print(
-                json.dumps(
-                    dict(
-                        width=width,
-                        sklearn=sklearn.__version__,
-                        numpy=np.__version__,
-                        row=forest(binary, False, groups),
-                        profile=forest(binary, True, groups),
-                    )
-                ),
-                flush=True,
-            )
+    print(*counts(data), sep="\n")
+    print(f"always guessing the commoner label, severe against critical: {50 / 96:.2f}")
+    line = "  {:45}{:9}{:14}{}".format
+    print("accuracy of random forests")
+    print(line("", "Table 2", "ours, by row", "ours, identical sets kept together"), flush=True)
+    for name, labels, width, printed, runs in (
+        ("severe against critical", ("Severe", "Critical"), 50, "0.92", 20),
+        ("severe against critical, blood results added", ("Severe", "Critical"), 67, "0.92", 20),
+        ("non-severe against severe", ("Non-severe", "Severe"), 50, "1", 5),
+        ("control against non-severe", ("Control", "Non-severe"), 50, "1", 5),
+        ("all four groups", ("Control", "Non-severe", "Severe", "Critical"), 50, "0.97", 5),
+    ):
+        rows = [(y, x[:width]) for y, x in data if y in labels]
+        kept = forest(rows, True, runs)
+        spread = f"{mean(kept):.2f} ({min(kept):.2f} to {max(kept):.2f} in {runs} runs)"
+        print(line(name, printed, f"{mean(forest(rows, False, 5)):.2f}", spread), flush=True)
