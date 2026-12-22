@@ -1078,7 +1078,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "The Results say significantly more stillbirths had three or more miscarriages. Table 1's miscarriage rows have no such category; the significant row is three or more pregnancies. The same table inverts one odds ratio. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md",
+    "value": "The Results say significantly more stillbirths had three or more miscarriages. Table 1's miscarriage rows have no such category; the significant row is three or more pregnancies. The same table inverts one odds ratio. A second, unrelated paper prints two odds ratios outside their own intervals. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-080.md",
     "format": "text/plain",
     "language": "en"
    },

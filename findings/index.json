@@ -3548,7 +3548,7 @@
   "title": "A claim about past miscarriages rests on the row for past pregnancies",
   "status": "confirmed",
   "matters": 1,
-  "plain": "The Results say significantly more stillbirths had three or more miscarriages. Table 1's miscarriage rows have no such category; the significant row is three or more pregnancies. The same table inverts one odds ratio.",
+  "plain": "The Results say significantly more stillbirths had three or more miscarriages. Table 1's miscarriage rows have no such category; the significant row is three or more pregnancies. The same table inverts one odds ratio. A second, unrelated paper prints two odds ratios outside their own intervals.",
   "reader_note": "Read that sentence as three or more pregnancies. In Table 1 the unspecified miscarriage row should read 0.69, not 1.44. Lockdown conclusions are unaffected.",
   "proof": [
    {
@@ -3565,9 +3565,14 @@
     "where": "Table 1 and the article's framing",
     "prints": "The table is headed 'Characteristics of the study population with stillbirth in the first lockdown compared to the corresponding period from 2010 to 2019', with 65 and 440 stillbirths as the two denominators.",
     "conflict": "Every odds ratio in the table compares characteristics among stillbirths between two periods. None of them gives the risk of stillbirth for a woman with a given history, which is how such a row is easily read. The paper's own conclusion rests on the adjusted trend analysis of all births, which these rows do not touch."
+   },
+   {
+    "where": "Second paper (10.1186/s12890-023-02643-w), Table 2 (PDF page 5), adjusted columns, rows MinPulse and Pulse max index",
+    "prints": "0.99 (1.13 to 1.28), p 0.690, and 5.35 (1.13 to 1.29), p 0.100",
+    "conflict": "Neither estimate lies inside its own interval. Both intervals leave out 1, while both p-values are above 0.05."
    }
   ],
-  "ask": "In Table 1, the not specified row for previous miscarriages prints an odds ratio of 1.44 outside its own interval of 0.37 to 1.25; from the counts it is 0.69. Please also correct the Results sentence about three or more miscarriages, which the table supports only for gravidity, three or more pregnancies.",
+  "ask": "In Table 1, the not specified row for previous miscarriages prints an odds ratio of 1.44 outside its own interval of 0.37 to 1.25; from the counts it is 0.69. Please also correct the Results sentence about three or more miscarriages, which the table supports only for gravidity, three or more pregnancies. To the second journal: please correct the adjusted intervals for MinPulse and Pulse max index in Table 2.",
   "known_already": "No. For both papers Crossref and Europe PMC list no correction or comment, and we found no published report.",
   "who_relies": "Not checked in detail. The stillbirth paper has 5 citations in Europe PMC and 4 in Crossref; the affected sentence is not in its abstract, and the word miscarriage appears only four times in the whole article, never in the Discussion, so the claim is not carried further inside the paper.",
   "checked": "22 December 2026",
