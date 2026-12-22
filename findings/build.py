@@ -25,8 +25,8 @@ GROUPS = [
     (0, "Real, but nothing changes for a reader"),
 ]
 OWN = {0: "a slip that changes nothing", 1: "wrong numbers, but its conclusion stands", 2: "changes a main result of this paper"}
-DATA = "Data that cannot be the patients the paper describes"
-WEIGHT = {2: "The main result falls, or these data cannot carry it", 1: "People or their data are counted twice, but the main result stands"}
+DATA = "Papers their own posted data contradict"
+WEIGHT = {2: "The main result falls, or these data cannot carry it", 1: "Some of the data are wrong or counted twice, but the main result stands"}
 STATUS = {
     "confirmed": "holds",
     "confirmed_reworded": "holds, and this page was corrected",
@@ -53,7 +53,13 @@ def is_case(r):
 
 def cases(rows):
     """Worst first: their numbers follow that order."""
-    return [r for r in rows if is_case(r) and holds(r)]
+    some = [r for r in rows if is_case(r) and holds(r)]
+    at = {r["id"]: r for r in some}
+
+    def place(r):
+        return (place(at[r["after"]]) if r.get("after") else ()) + (r["id"],)
+
+    return sorted(some, key=place)
 
 
 def ordered(rows):
@@ -94,6 +100,10 @@ def about(r, p):
 
 
 def who(r):
+    if is_case(r) and r.get("outside") == "blind":
+        return "Checked by AI systems from two companies, neither shown the other's answer; no person has checked it yet."
+    if is_case(r) and "outside" in r:
+        return "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot."
     if is_case(r):
         return "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in."
     text = "Found by one AI system (OpenAI's Codex) and checked against the source by another (Anthropic's Claude)."
@@ -178,7 +188,7 @@ def summary(rows):
     new = cases(rows)
     old = [r for r in rows if not is_case(r)]
     more = [r for r, *_ in raised(rows)]
-    text = f"In {len(new) + len(more)} papers the posted data cannot be the patients the paper describes. Two separate checks agree on each, and in {sum(r['matters'] >= 2 for r in new + more)} of them the main result falls or the data cannot carry it.\n\n" if new else ""
+    text = f"In {len(new) + len(more)} papers the posted data cannot be the patients the paper describes, or do not give the result it reports. Two separate checks agree on each, and in {sum(r['matters'] >= 2 for r in new + more)} of them the main result falls or the data cannot carry it.\n\n" if new else ""
     return text + first_summary(old) + (f" {len(more)} of them are in the first list too." if new and more else "")
 
 

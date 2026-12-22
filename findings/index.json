@@ -10882,5 +10882,536 @@
   "calculation": [],
   "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
+ },
+ {
+  "id": "ST-187",
+  "title": "Pandemic babies 545 grams lighter, but not in the study's own data",
+  "status": "confirmed",
+  "matters": 2,
+  "plain": "The abstract gives a birth weight of 2,597 g in the pandemic against 3,142 g before it. In the posted file the weights at age 0 average 3,115 g in both groups. The paper's own rate of small babies agrees with the file: 12.25% were under 2,500 g, where an average of 2,597 g would put about 39% there.",
+  "reader_note": "Do not quote a fall in birth weight during the pandemic from this study.",
+  "proof": [
+   {
+    "where": "Data file, sheet Fig 2A, weight at age 0, pandemic",
+    "prints": "2,597 g (SD 335)",
+    "conflict": "3,115 g (SD 604), 9,248 weights"
+   },
+   {
+    "where": "The same sheet, before the pandemic",
+    "prints": "3,142 g (SD 643)",
+    "conflict": "3,115 g (SD 621), 3,086 weights"
+   },
+   {
+    "where": "Babies under 2,500 g, in the paper",
+    "prints": "12.25% of pandemic babies",
+    "conflict": "An average of 2,597.5 g with SD 335.88 puts about 39% under 2,500 g. The file has 12.1%."
+   },
+   {
+    "where": "Head circumference in the paper",
+    "prints": "33.91 cm, SD 16.79",
+    "conflict": "An SD of 16.79 cm is not possible for newborn heads. The file holds readings of 0.33 cm and 434 cm."
+   }
+  ],
+  "innocent": "Reading the wrong rows does not explain it, because birth length from the same file and the same rows comes out exactly as printed. The file's age 0 covers the first month, but it holds about one weight per baby. A separate table of birth weights may exist that was not posted, but it would also have to disagree with the paper's own count of small babies.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 2 times in Europe PMC, one of them a review.",
+  "sign_off": "1. Open the article and download its data file. Use the sheet 'Fig 2A'.\n2. Filter the age column to 0.\n3. Average the weight for the pandemic babies and for the earlier ones. Both are 3,115 g.",
+  "checked": "22 December 2026",
+  "reports": "In a New York health system, babies born in the pandemic to mothers without COVID-19 weighed 2,597 g at birth against 3,142 g before the pandemic, a very large difference (d -1.06, P<0.0001).",
+  "people": [
+   "9,345 pandemic babies and 3,221 earlier ones",
+   "9,248 and 3,086 weights at age 0; no copied babies were found"
+  ],
+  "results": [
+   {
+    "what": "Birth weight, pandemic against before",
+    "published": "2,597 against 3,142 g, P<0.0001",
+    "once": "3,115 against 3,115 g: no difference"
+   },
+   {
+    "what": "Birth length, pandemic against before",
+    "published": "48.08 against 49.09 cm",
+    "once": "48.08 against 49.10 cm, the same as printed"
+   }
+  ],
+  "holds": "The difference in birth length is in the file. The finding that babies of mothers with and without COVID-19 grew alike was not overturned.",
+  "not_settled": "Where 2,597 g came from. The rows carry no baby's number, so repeat weighings could not be linked.",
+  "would_settle": "",
+  "dois": [
+   "10.7717/peerj.18481"
+  ],
+  "matters_by_doi": {
+   "10.7717/peerj.18481": 2
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-187.md",
+  "calculation": [],
+  "review": "Checked by AI systems from two companies, neither shown the other's answer; no person has checked it yet.",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-188",
+  "title": "Ibuprofen \"improved\" illness in calves, but the scores do not show it",
+  "status": "confirmed",
+  "matters": 2,
+  "plain": "The paper says illness scores were lower with ibuprofen, P<0.001 in the text. In the posted data the 8 treated calves average 179.8 and the 8 untreated calves 170.9, where higher is worse (P about 0.75). The highest scores do not differ either.",
+  "reader_note": "Do not cite this trial as evidence that ibuprofen eases RSV illness. It shows lower prostaglandins, more virus shed and no clear benefit.",
+  "proof": [
+   {
+    "where": "Illness score with fever weighted down, average for each calf",
+    "prints": "Lower with ibuprofen, P<0.001",
+    "conflict": "179.8 with ibuprofen, 170.9 without (P=0.75)"
+   },
+   {
+    "where": "The same score, peak for each calf",
+    "prints": "Lower with ibuprofen, P<0.001",
+    "conflict": "402 against 447 (P=0.51)"
+   },
+   {
+    "where": "Score that counts fever in full",
+    "prints": "Not given separately",
+    "conflict": "Average 137.4 against 164.5 (P=0.41), peak 389.5 against 526.4 (P=0.11) (one check)"
+   }
+  ],
+  "innocent": "The groups were read the right way round: the treated group holds the calf put down on day 8 and has the low prostaglandins. Treating each day of each calf as a separate animal gives P=0.03, but only for the score that counts fever in full. No analysis tried gives the published result for the score the paper says it used.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 23 times in Europe PMC, reviews among them.",
+  "sign_off": "1. Open the article and download its Stata data file with one row per calf per day.\n2. Average the column 'templess_collie' for each calf.\n3. Compare the 8 ibuprofen calves (drug 1) with the other 8.",
+  "checked": "22 December 2026",
+  "reports": "In 16 calves infected with RSV, ibuprofen lowered the average and the peak illness score (P<0.01 in the abstract, P<0.001 in the text) and 'improved clinical outcomes'.",
+  "people": [
+   "16 calves",
+   "16 calves, none copied"
+  ],
+  "results": [
+   {
+    "what": "Average illness score",
+    "published": "Lower with ibuprofen, P<0.001",
+    "once": "179.8 against 170.9, P=0.75"
+   },
+   {
+    "what": "Prostaglandin E2 in the lung lymph nodes",
+    "published": "Lower with ibuprofen",
+    "once": "95 against 1,666, P<0.001: holds"
+   }
+  ],
+  "holds": "Ibuprofen lowered prostaglandins. The paper itself reports more virus shed on ibuprofen and no difference in lung damage.",
+  "not_settled": "The exact model used in the paper is not given. The stored score runs to 616, so it may be a transformed scale. Of several comparisons, one reached P=0.04: the peak of the fever score with the calf put down on day 8 left out. Virus counts are not in the posted files.",
+  "would_settle": "",
+  "dois": [
+   "10.1371/journal.pone.0152913"
+  ],
+  "matters_by_doi": {
+   "10.1371/journal.pone.0152913": 2
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-188.md",
+  "calculation": [],
+  "review": "Checked by AI systems from two companies, neither shown the other's answer; no person has checked it yet.",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-189",
+  "title": "A scoliosis trial prints change in one group as the gain over control",
+  "status": "confirmed",
+  "matters": 2,
+  "plain": "The abstract says exercises cut trunk asymmetry by 1.2 mm 'compared to controls' (P=0.012). That number is the exercise group against its own start. Between the groups, the measured scans give 1.07 mm (from 2.38 better to 0.23 worse), P=0.11, and the second outcome also has P=0.11.",
+  "reader_note": "Do not quote -1.2 mm or -1.9 mm as the effect of Schroth exercises. They are not comparisons with the control group.",
+  "proof": [
+   {
+    "where": "Abstract against the results text",
+    "prints": "-1.2 mm (-1.5 to -0.9), compared to controls",
+    "conflict": "The results text gives the same number and interval as the exercise group's fall from its own start."
+   },
+   {
+    "where": "Supplementary table of comparisons",
+    "prints": "-1.2 and -1.9 mm, compared to controls",
+    "conflict": "-1.17 and -1.93 are listed there as the exercise group at six months against the exercise group at the start (one check)."
+   },
+   {
+    "where": "Posted scans, change in RMS over six months",
+    "prints": "1.2 mm better than control, P=0.012",
+    "conflict": "-0.93 mm with exercises, +0.14 mm in control. Difference -1.07 mm (-2.38 to 0.23), P=0.11."
+   },
+   {
+    "where": "Posted scans, change in maximum deviation",
+    "prints": "1.9 mm better than control, P=0.025",
+    "conflict": "Difference -1.63 mm (-3.65 to 0.38), P=0.11"
+   }
+  ],
+  "innocent": "The paper filled in missing scans by a standard method and pooled the results, and those filled-in values are not posted, so its P values cannot be rebuilt. That does not turn a change inside one group into a comparison between two.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 11 times in Europe PMC, including reviews of Schroth exercises. Whether they use these numbers was not checked.",
+  "sign_off": "1. Read the -1.2 mm in the abstract, then find the same number in the results text, where it is the exercise group's own change.\n2. Download the data file and subtract each adolescent's first RMS from the one at six months.\n3. Average the change in each group and subtract one from the other.",
+  "checked": "22 December 2026",
+  "reports": "In 120 adolescents with scoliosis, six months of Schroth exercises reduced asymmetry more than standard care: RMS -1.2 mm (-1.5 to -0.9), P=0.012, and maximum deviation -1.9 mm (-2.4 to -1.5), P=0.025.",
+  "people": [
+   "120 adolescents",
+   "120, none copied; 83 have scans at both the start and six months"
+  ],
+  "results": [
+   {
+    "what": "RMS, exercises against control",
+    "published": "-1.2 mm (-1.5 to -0.9), P=0.012",
+    "once": "-1.07 mm (-2.38 to 0.23), P=0.11"
+   },
+   {
+    "what": "Maximum deviation, exercises against control",
+    "published": "-1.9 mm (-2.4 to -1.5), P=0.025",
+    "once": "-1.63 mm (-3.65 to 0.38), P=0.11"
+   }
+  ],
+  "holds": "The direction favours the exercises. In the smaller group with all three scans, a third check finds a difference in RMS (P=0.034).",
+  "not_settled": "The printed intervals are about 2.2 times too narrow, which is what counting five filled-in copies of each adolescent as separate people would give. That was not shown. The third check, by another company's system, agrees about the numbers but rates the trial's direction as standing.",
+  "would_settle": "",
+  "dois": [
+   "10.1371/journal.pone.0302577"
+  ],
+  "matters_by_doi": {
+   "10.1371/journal.pone.0302577": 2
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-189.md",
+  "calculation": [],
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-190",
+  "title": "A fatty liver model was \"validated\" by fitting a new model",
+  "status": "confirmed",
+  "matters": 2,
+  "plain": "A model built on 912 hospital patients is said to do even better in 11,562 other people, AUC 0.85. Applied to those people it scores 0.70 to 0.73. The printed 0.85 comes back only by fitting a new model to them, in which body weight works in the opposite direction. The file also lists 39 of the 456 controls twice.",
+  "reader_note": "Do not treat this model as validated. Tested on other people it does clearly worse than reported.",
+  "proof": [
+   {
+    "where": "The hospital model applied to the 11,562 people",
+    "prints": "AUC 0.85",
+    "conflict": "AUC 0.70, or 0.73 with sex coded the other way round"
+   },
+   {
+    "where": "A new model fitted to the 11,562 people",
+    "prints": "Not mentioned",
+    "conflict": "AUC 0.845, the printed figure"
+   },
+   {
+    "where": "Effect of BMI in the two models",
+    "prints": "One model",
+    "conflict": "A higher BMI lowers the risk in the hospital model (-0.205) and raises it in the new one (+0.52) (one check)."
+   },
+   {
+    "where": "The 456 controls",
+    "prints": "456 people",
+    "conflict": "39 pairs are the same in all 19 columns apart from the row number."
+   }
+  ],
+  "innocent": "Using the same person as the match for two patients would explain the 39 repeats, but the paper does not say so and counts 456 controls. Nothing found makes a new fit a test of the old model.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 2 times in Europe PMC, neither a review by its title.",
+  "sign_off": "1. Download the two data files.\n2. Fit fatty liver on sex, age, BMI and the index in the hospital file, and use those coefficients to score the people in the other file. The AUC is about 0.70.\n3. Fit the same four variables in the other file. The AUC is 0.845.",
+  "checked": "22 December 2026",
+  "reports": "A model of the triglyceride glucose index, sex, age and BMI predicted fatty liver in 912 people of normal weight with an AUC of 0.78, and 0.85 when verified in 11,562 people from another database.",
+  "people": [
+   "912 people: 456 with fatty liver and 456 controls",
+   "873 people: 456 with fatty liver and 417 controls"
+  ],
+  "results": [
+   {
+    "what": "AUC in the other database",
+    "published": "0.85 (0.84 to 0.86)",
+    "once": "0.70 to 0.73"
+   },
+   {
+    "what": "AUC of the index in the hospital",
+    "published": "0.78",
+    "once": "0.77 with each person once"
+   },
+   {
+    "what": "Odds ratio of the index with sex, age and BMI",
+    "published": "6.48",
+    "once": "6.12 (one check)"
+   }
+  ],
+  "holds": "The index is higher in people with fatty liver, and its score in the hospital data stands.",
+  "not_settled": "The coefficients are printed only in a figure, so the hospital model was fitted again from the posted file. It gives the published 0.78. The odds ratio of 9.03, from a larger model, was not rebuilt.",
+  "would_settle": "",
+  "dois": [
+   "10.1136/bmjopen-2023-083686"
+  ],
+  "matters_by_doi": {
+   "10.1136/bmjopen-2023-083686": 2
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-190.md",
+  "calculation": [],
+  "review": "Checked by AI systems from two companies, neither shown the other's answer; no person has checked it yet.",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-191",
+  "title": "A depression result for only children lies outside its own interval",
+  "status": "confirmed",
+  "matters": 2,
+  "plain": "The abstract gives an odds ratio of 0.19 with an interval of 0.34 to 0.86, which is not possible. In the posted file heavier only children are depressed about as often as heavier pupils with siblings, 12.2% against 10.5%. Fasting glucose is copied from other pupils for about 200 or more of them, once for 71 in a row.",
+  "reader_note": "Do not quote a protective effect of being an only child. Do not use the glucose or cholesterol data.",
+  "proof": [
+   {
+    "where": "Abstract, depression in heavier only children",
+    "prints": "Odds ratio 0.19, interval 0.34 to 0.86",
+    "conflict": "An odds ratio must lie inside its own interval."
+   },
+   {
+    "where": "Glucose, rows 972 to 1042 against rows 1046 to 1116",
+    "prints": "71 pupils and 71 others",
+    "conflict": "The same 71 values in the same order. Height agrees in none of the pairs and weight in one."
+   },
+   {
+    "where": "Glucose and total cholesterol, rows 472 to 515 against 668 to 711",
+    "prints": "44 pupils and 44 others",
+    "conflict": "The same values in the same order in both columns."
+   },
+   {
+    "where": "Row 1349 against row 130",
+    "prints": "Two pupils",
+    "conflict": "The same in every column."
+   },
+   {
+    "where": "Depression at follow-up, BMI of 23 or more",
+    "prints": "3 of 87 only children, 5 of 32 with siblings",
+    "conflict": "9 of 74 and 4 of 38 (one check)"
+   }
+  ],
+  "innocent": "Common values do not explain it: the longest run expected by chance is about 4. The pupils are not the same people entered twice, because their body measures differ. A block pasted out of place would fit. A misprint of 0.034 or 0.043 as 0.34 would explain the interval, but not the missing effect in the file.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 5 times in Europe PMC, once by a review of what obesity costs in China.",
+  "sign_off": "1. Read the odds ratio and its interval in the abstract.\n2. Download the data file and put the glucose column (FBG) in rows 972 to 1042 beside rows 1046 to 1116. They are identical.\n3. Do the same with height. None agree.",
+  "checked": "22 December 2026",
+  "reports": "In 1,348 pupils in Guangzhou, only children had more obesity (odds ratio 1.68), but heavier only children had less depression at follow-up than heavier pupils with siblings (odds ratio 0.19, 0.34 to 0.86).",
+  "people": [
+   "1,348 pupils",
+   "1,347 pupils, about 200 or more with another pupil's glucose"
+  ],
+  "results": [
+   {
+    "what": "Depression, heavier only children against heavier pupils with siblings",
+    "published": "Odds ratio 0.19 (0.34 to 0.86)",
+    "once": "12.2% against 10.5%: no protection (one check, using a BMI of 23)"
+   },
+   {
+    "what": "Obesity in only children",
+    "published": "Odds ratio 1.68 (1.06 to 2.65)",
+    "once": "Same direction: 74 of 760 against 38 of 588 have a BMI of 23 or more (one check)"
+   }
+  ],
+  "holds": "Only children are heavier. Height, weight and blood pressure are not copied.",
+  "not_settled": "The file has no age or sex, so the paper's weight groups cannot be rebuilt exactly. BMI cut-offs from 21.5 to 25 were tried instead. The number of pupils with another's glucose is at least 200 in one check and 228 in another; a third counted 103 with both glucose and cholesterol copied.",
+  "would_settle": "",
+  "dois": [
+   "10.1371/journal.pone.0207129"
+  ],
+  "matters_by_doi": {
+   "10.1371/journal.pone.0207129": 2
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-191.md",
+  "calculation": [],
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-192",
+  "title": "1,098 HIV patients share 376 viral loads",
+  "status": "confirmed",
+  "matters": 1,
+  "plain": "The virus counts of the comparison group are a short list used about three times over. Values given to six decimals each turn up in up to five patients who differ in age, sex and CD4 count. The 63 patients who also have hepatitis have 61 different values.",
+  "reader_note": "Do not use this study's comparison of HIV virus levels with and without hepatitis. The hepatitis rates do not depend on it.",
+  "proof": [
+   {
+    "where": "Virus count at the start, patients with HIV alone",
+    "prints": "1,098 patients' own values",
+    "conflict": "376 different values. 196 of them appear in exactly four patients each (one check, counted again in the file)."
+   },
+   {
+    "where": "Rows 592 to 601 against rows 1138 to 1147, and 14 more runs like it",
+    "prints": "Different patients",
+    "conflict": "The same virus counts in the same order, while age, CD4 and CD8 differ."
+   },
+   {
+    "where": "Patients who also have hepatitis",
+    "prints": "63 patients' own values",
+    "conflict": "61 different values, as expected."
+   }
+  ],
+  "innocent": "They are not the same patients entered twice, because everything else differs. They are not a detection limit, because the values differ within each run. A column pasted out of line, more than once, fits best.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 8 times in Europe PMC, once by a review of how common the two infections are together, which does not use virus levels.",
+  "sign_off": "1. Open the article and its data file.\n2. Keep only the patients with HIV alone.\n3. Count how often each virus count occurs. Most occur four times.",
+  "checked": "22 December 2026",
+  "reports": "In 1,259 tested people with HIV, 3.10% also had hepatitis B and 3.10% hepatitis C. Virus levels at the start did not differ: 4.10 with HIV alone, 4.12 with hepatitis B and 4.24 with hepatitis C.",
+  "people": [
+   "1,259 tested patients",
+   "1,259 patients, but 376 virus counts for the 1,098 with HIV alone"
+  ],
+  "results": [
+   {
+    "what": "Virus level, HIV alone against HIV with hepatitis C",
+    "published": "4.10 against 4.24, P=0.120",
+    "once": "No comparison is possible, because which patient a value belongs to is not known."
+   },
+   {
+    "what": "Hepatitis B and hepatitis C",
+    "published": "3.10% each",
+    "once": "Not affected"
+   }
+  ],
+  "holds": "The rates of hepatitis B and C, the main result. CD4 and CD8 counts, ages and record numbers do not repeat.",
+  "not_settled": "How many counts are out of place: the three checks count 96, about 200 and, by the number of different values, about 720. The true values are not in the file.",
+  "would_settle": "",
+  "dois": [
+   "10.1371/journal.pone.0203272"
+  ],
+  "matters_by_doi": {
+   "10.1371/journal.pone.0203272": 1
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-192.md",
+  "calculation": [],
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-193",
+  "title": "One of 20 classes in a writing trial is pupils from two other classes",
+  "status": "confirmed",
+  "matters": 1,
+  "plain": "All 14 pupils of teacher 4 also appear under teachers 2 and 5, in the same order, with at least 45 of 48 weekly scores the same. With other repeats, the 370 pupils are 343 to 346 and the 20 classes are 19. Taught pupils still write better than the control group.",
+  "reader_note": "Count this trial as 19 classes and about 345 pupils. Be careful with its claim that the gain grows over time.",
+  "proof": [
+   {
+    "where": "Rows 189 to 202, all of teacher 4's class",
+    "prints": "14 pupils",
+    "conflict": "The same 14 pupils stand in rows 220 to 254 under teachers 2 and 5, with 45 to 47 of 48 weekly scores equal."
+   },
+   {
+    "where": "What differs in those 14 pairs",
+    "prints": "Different pupils",
+    "conflict": "The teacher and the starting self-regulation score in all 14, one other score in 12, and a few weekly scores."
+   },
+   {
+    "where": "Teacher 8's class",
+    "prints": "16 pupils",
+    "conflict": "7 or 8 also appear in other rows of the journal group."
+   }
+  ],
+  "innocent": "Pupils who moved class would keep their scores, but not lose a few of them, and a whole class would not move at once. Chance is ruled out: shuffled scores never agree on more than 15 of 52.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited 5 times in Europe PMC, by no review or guideline judging by the titles.",
+  "sign_off": "1. Open the article and its SPSS file.\n2. Put rows 189 to 202 beside rows 220, 222, 223, 230, 231, 235, 239, 241, 242, 244, 247, 248, 253 and 254.\n3. Compare the weekly scores from comp1 to comp12.",
+  "checked": "22 December 2026",
+  "reports": "In 370 pupils in 20 randomised classes, all three kinds of writing lesson beat the control group, by about 5.2 points, and pupils taught strategies wrote better than those who kept journals.",
+  "people": [
+   "370 pupils in 20 classes",
+   "343 to 346 pupils in 19 classes"
+  ],
+  "results": [
+   {
+    "what": "Taught classes against control",
+    "published": "5.17 points, P<0.0001",
+    "once": "5.6 points in a simpler model, P<0.0001"
+   },
+   {
+    "what": "Growth of that gain over time",
+    "published": "Significant",
+    "once": "P=0.024 with all rows, 0.12 with each pupil once (one check, simpler model)"
+   }
+  ],
+  "holds": "Taught pupils write better than the control group.",
+  "not_settled": "Which copy is the original. Three pairs agree on about three quarters of scores and may be separate pupils. The paper's own model was not rebuilt exactly.",
+  "would_settle": "",
+  "dois": [
+   "10.1371/journal.pone.0218099"
+  ],
+  "matters_by_doi": {
+   "10.1371/journal.pone.0218099": 1
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-193.md",
+  "calculation": [],
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "cause": "unknown"
+ },
+ {
+  "id": "ST-194",
+  "title": "Half the women in a nerve block trial carry another woman's weight",
+  "status": "confirmed",
+  "matters": 1,
+  "plain": "Weights repeat in unbroken blocks, the longest 17 women in a row. Heights repeat too, in other places. The painkiller dose in the file is calculated from weight, so it carries the same fault. The blood counts, which are the main result, are not copied.",
+  "reader_note": "Do not rely on the body size table or the exact remifentanil doses. The blood count results do not use them.",
+  "proof": [
+   {
+    "where": "Weight, rows 42 to 58 against rows 65 to 81",
+    "prints": "17 women and 17 others",
+    "conflict": "The same 17 weights in the same order. The longest run in 300 shuffles is 6."
+   },
+   {
+    "where": "Weight and height, rows 10 to 20 against rows 29 to 39",
+    "prints": "11 women and 11 others",
+    "conflict": "Weight is the same in 11 and height in 10, with different ages and blood counts."
+   },
+   {
+    "where": "Height, rows 30 to 37 against rows 55 to 62",
+    "prints": "8 women and 8 others",
+    "conflict": "The same 8 heights in the same order."
+   },
+   {
+    "where": "Remifentanil dose",
+    "prints": "A measured dose",
+    "conflict": "Rate times weight times time in all 84 rows (one check)."
+   }
+  ],
+  "innocent": "Common body weights do not explain 17 in a row. The women are not entered twice, because ages and blood counts differ. Columns filled from another part of the sheet would fit.",
+  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
+  "who_relies": "Cited once in Europe PMC, not by a review or guideline judging by the title.",
+  "sign_off": "1. Open the article and its data file.\n2. Put the weights in rows 42 to 58 beside rows 65 to 81. They are identical.\n3. Compare the ages in the same rows. They differ.",
+  "checked": "22 December 2026",
+  "reports": "In 84 women having surgery for womb cancer, a nerve block lowered blood markers of inflammation at 24 and 72 hours and cut the dose of remifentanil from 1,338 to 1,086 micrograms.",
+  "people": [
+   "84 women",
+   "84 women, about 43 with another woman's weight"
+  ],
+  "results": [
+   {
+    "what": "Neutrophils against lymphocytes at 24 hours",
+    "published": "6.24 against 4.70, P=0.006",
+    "once": "Unchanged"
+   },
+   {
+    "what": "Remifentanil",
+    "published": "1,338 against 1,086 micrograms, P<0.001",
+    "once": "Same direction, because the rate differs. The size cannot be worked out without the true weights."
+   }
+  ],
+  "holds": "The blood count results and their direction.",
+  "not_settled": "Which of two matching weights is the true one. Two pairs of women in the nerve block group also share blood counts (one check). Leaving out one of each pair changes nothing.",
+  "would_settle": "",
+  "dois": [
+   "10.1371/journal.pone.0315175"
+  ],
+  "matters_by_doi": {
+   "10.1371/journal.pone.0315175": 1
+  },
+  "sources": [],
+  "trials": [],
+  "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-194.md",
+  "calculation": [],
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "cause": "unknown"
  }
 ]

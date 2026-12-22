@@ -2687,6 +2687,118 @@
    "target": [
     "https://doi.org/10.1371/journal.pone.0184859"
    ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-187.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract gives a birth weight of 2,597 g in the pandemic against 3,142 g before it. In the posted file the weights at age 0 average 3,115 g in both groups. The paper's own rate of small babies agrees with the file: 12.25% were under 2,500 g, where an average of 2,597 g would put about 39% there. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-187.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.7717/peerj.18481"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-188.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The paper says illness scores were lower with ibuprofen, P<0.001 in the text. In the posted data the 8 treated calves average 179.8 and the 8 untreated calves 170.9, where higher is worse (P about 0.75). The highest scores do not differ either. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-188.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0152913"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-189.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract says exercises cut trunk asymmetry by 1.2 mm 'compared to controls' (P=0.012). That number is the exercise group against its own start. Between the groups, the measured scans give 1.07 mm (from 2.38 better to 0.23 worse), P=0.11, and the second outcome also has P=0.11. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-189.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0302577"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-190.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "A model built on 912 hospital patients is said to do even better in 11,562 other people, AUC 0.85. Applied to those people it scores 0.70 to 0.73. The printed 0.85 comes back only by fitting a new model to them, in which body weight works in the opposite direction. The file also lists 39 of the 456 controls twice. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-190.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1136/bmjopen-2023-083686"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-191.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract gives an odds ratio of 0.19 with an interval of 0.34 to 0.86, which is not possible. In the posted file heavier only children are depressed about as often as heavier pupils with siblings, 12.2% against 10.5%. Fasting glucose is copied from other pupils for about 200 or more of them, once for 71 in a row. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-191.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0207129"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-192.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The virus counts of the comparison group are a short list used about three times over. Values given to six decimals each turn up in up to five patients who differ in age, sex and CD4 count. The 63 patients who also have hepatitis have 61 different values. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-192.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0203272"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-193.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "All 14 pupils of teacher 4 also appear under teachers 2 and 5, in the same order, with at least 45 of 48 weekly scores the same. With other repeats, the 370 pupils are 343 to 346 and the 20 classes are 19. Taught pupils still write better than the control group. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-193.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0218099"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-194.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Weights repeat in unbroken blocks, the longest 17 women in a row. Heights repeat too, in other places. The painkiller dose in the file is calculated from weight, so it carries the same fault. The blood counts, which are the main result, are not copied. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-194.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1371/journal.pone.0315175"
+   ]
   }
  ]
 }
