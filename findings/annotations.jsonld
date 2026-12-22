@@ -2703,20 +2703,6 @@
    ]
   },
   {
-   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-188.md#annotation",
-   "type": "Annotation",
-   "motivation": "commenting",
-   "body": {
-    "type": "TextualBody",
-    "value": "The paper says illness scores were lower with ibuprofen, P<0.001 in the text. In the posted data the 8 treated calves average 179.8 and the 8 untreated calves 170.9, where higher is worse (P about 0.75). The highest scores do not differ either. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-188.md",
-    "format": "text/plain",
-    "language": "en"
-   },
-   "target": [
-    "https://doi.org/10.1371/journal.pone.0152913"
-   ]
-  },
-  {
    "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-189.md#annotation",
    "type": "Annotation",
    "motivation": "commenting",
