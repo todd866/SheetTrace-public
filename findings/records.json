@@ -12248,78 +12248,10 @@
   "scripts": [],
   "lean": null,
   "anonymous": false,
-  "sign_off": "1. Open the article and download its Stata data file with one row per calf per day.\n2. Average the column 'templess_collie' for each calf.\n3. Compare the 8 ibuprofen calves (drug 1) with the other 8.",
-  "id": "ST-188",
-  "matters": 2,
-  "after": "ST-161",
-  "outside": "blind",
-  "title": "Ibuprofen \"improved\" illness in calves, but the scores do not show it",
-  "line": "A trial says ibuprofen eased illness in 16 calves infected with the virus RSV, but in its own data the treated calves were no less ill, 179.8 against 170.9 on its score, and the one that had to be put down was on ibuprofen.",
-  "plain": "The paper says illness scores were lower with ibuprofen, P<0.001 in the text. In the posted data the 8 treated calves average 179.8 and the 8 untreated calves 170.9, where higher is worse (P about 0.75). The highest scores do not differ either.",
-  "reader_note": "Do not cite this trial as evidence that ibuprofen eases RSV illness. It shows lower prostaglandins, more virus shed and no clear benefit.",
-  "reports": "In 16 calves infected with RSV, ibuprofen lowered the average and the peak illness score (P<0.01 in the abstract, P<0.001 in the text) and 'improved clinical outcomes'.",
-  "people": [
-   "16 calves",
-   "16 calves, none copied"
-  ],
-  "proof": [
-   {
-    "where": "Illness score with fever weighted down, average for each calf",
-    "prints": "Lower with ibuprofen, P<0.001",
-    "conflict": "179.8 with ibuprofen, 170.9 without (P=0.75)"
-   },
-   {
-    "where": "The same score, peak for each calf",
-    "prints": "Lower with ibuprofen, P<0.001",
-    "conflict": "402 against 447 (P=0.51)"
-   },
-   {
-    "where": "Score that counts fever in full",
-    "prints": "Not given separately",
-    "conflict": "Average 137.4 against 164.5 (P=0.41), peak 389.5 against 526.4 (P=0.11) (one check)"
-   }
-  ],
-  "results": [
-   {
-    "what": "Average illness score",
-    "published": "Lower with ibuprofen, P<0.001",
-    "once": "179.8 against 170.9, P=0.75"
-   },
-   {
-    "what": "Prostaglandin E2 in the lung lymph nodes",
-    "published": "Lower with ibuprofen",
-    "once": "95 against 1,666, P<0.001: holds"
-   }
-  ],
-  "holds": "Ibuprofen lowered prostaglandins. The paper itself reports more virus shed on ibuprofen and no difference in lung damage.",
-  "innocent": "The groups were read the right way round: the treated group holds the calf put down on day 8 and has the low prostaglandins. Treating each day of each calf as a separate animal gives P=0.03, but only for the score that counts fever in full. No analysis tried gives the published result for the score the paper says it used.",
-  "not_settled": "The exact model used in the paper is not given. The stored score runs to 616, so it may be a transformed scale. Of several comparisons, one reached P=0.04: the peak of the fever score with the calf put down on day 8 left out. Virus counts are not in the posted files.",
-  "who_relies": "Cited 23 times in Europe PMC, reviews among them.",
-  "known_already": "No correction, retraction or expression of concern is listed in Europe PMC or Crossref (checked 22 December 2026). PubPeer was not checked.",
-  "papers": [
-   {
-    "doi": "10.1371/journal.pone.0152913",
-    "title": "A Randomized Placebo Controlled Trial of Ibuprofen for Respiratory Syncytial Virus Infection in a Bovine Model",
-    "journal": "PLoS ONE",
-    "year": "2016",
-    "role": "in question",
-    "matters": 2
-   }
-  ]
- },
- {
-  "status": "confirmed",
-  "checked": "22 December 2026",
-  "refuted_check": false,
-  "ask": "",
-  "trials": [],
-  "scripts": [],
-  "lean": null,
-  "anonymous": false,
   "sign_off": "1. Read the -1.2 mm in the abstract, then find the same number in the results text, where it is the exercise group's own change.\n2. Download the data file and subtract each adolescent's first RMS from the one at six months.\n3. Average the change in each group and subtract one from the other.",
   "id": "ST-189",
   "matters": 2,
-  "after": "ST-188",
+  "after": "ST-161",
   "outside": null,
   "title": "A scoliosis trial prints change in one group as the gain over control",
   "line": "A trial of Schroth exercises for scoliosis prints the change inside the exercise group as if it were the gain over the control group; between the groups its posted data show no clear difference (P=0.11).",
