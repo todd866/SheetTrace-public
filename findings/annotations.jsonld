@@ -1102,6 +1102,34 @@
    ]
   },
   {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-082.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Every confidence interval in Table 3 is narrower than 107 deaths allow. Cough's 0.93 to 1.67 would need 175 deaths. Recomputed at best precision, the fatigue and weakness results are no longer significant. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-082.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1136/bmjopen-2021-049949"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-083.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 4's footer reports 1,549 events in a cohort with 557 deaths, and its group sizes run to 6,106 for 1,985 patients. Its confidence intervals are those of a much larger study. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-083.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3390/covid5060076"
+   ]
+  },
+  {
    "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md#annotation",
    "type": "Annotation",
    "motivation": "commenting",

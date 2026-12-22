@@ -4378,7 +4378,7 @@
  },
  {
   "id": "ST-080",
-  "title": "?",
+  "title": "A claim about past miscarriages rests on the row for past pregnancies",
   "status": "confirmed",
   "matters": 1,
   "checked": "22 December 2026",
@@ -4429,7 +4429,7 @@
  },
  {
   "id": "ST-081",
-  "title": "?",
+  "title": "More outcomes were filled in than the three missing people allow",
   "status": "confirmed_reworded",
   "matters": 2,
   "checked": "22 December 2026",
@@ -4470,6 +4470,94 @@
   "trials": [],
   "location": "Methods page 5, Table 2 page 9 and Supplementary Figure S2",
   "check": "cova.py"
+ },
+ {
+  "id": "ST-082",
+  "title": "Every interval in the death table is too narrow for 107 deaths",
+  "status": "confirmed",
+  "matters": 2,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "Every confidence interval in Table 3 is narrower than 107 deaths allow. Cough's 0.93 to 1.67 would need 175 deaths. Recomputed at best precision, the fatigue and weakness results are no longer significant.",
+  "reader_note": "Do not pool or quote the hazard ratios in Table 3. Their intervals are too narrow for 107 deaths, by 6 to 84 percent on every row checked.",
+  "proof": [
+   {
+    "where": "Table 3 (PDF page 6), row for cough, against the 107 deaths in Table 1 and the abstract",
+    "prints": "Cough: hazard ratio 1.25, 95% CI 0.93 to 1.67, p 0.14. Table 1: 787 patients, 680 survivors, 107 non-survivors, of whom 53 had cough.",
+    "conflict": "A symmetric interval on the log scale fixes the standard error: taking the widest reading of the printed limits, 0.925 to 1.675, gives 0.1515. In a Cox model with a yes or no exposure the information cannot exceed one quarter of the number of deaths, so that standard error needs at least 175 deaths. The study has 107. The same bound applied to the other rows gives 166 for ventilation, 159 for loss of taste or smell, 157 for chronic conditions, 146 for fever, 143 for male sex, 139 for clinical symptoms and 130 for diabetes."
+   },
+   {
+    "where": "Table 3 and the non-survivor column of Table 1, every row that can be matched",
+    "prints": "Deaths with the exposure: cough 53, ventilation 46, loss of taste or smell 71, underlying comorbidity 73, fever 18, male 75, symptoms present 79, diabetes 29, chronic renal disease 10, fatigue 4, HIV 11, headache 5, chest pains 3, body weakness 6.",
+    "conflict": "With a deaths in one group and the rest of the 107 in the other, the standard error of the log hazard ratio cannot be smaller than the square root of 1 over a plus 1 over the remainder. For cough that is 0.1934 against the 0.1515 the interval needs. All fourteen rows fail, the smallest shortfall being HIV at 6 percent and the largest fatigue at 84 percent. The same lower bound holds for a log odds ratio, so the finding does not depend on the model being a Cox model."
+   },
+   {
+    "where": "Table 3, the hazard ratios, intervals and p values together",
+    "prints": "Male 1.62 (1.17 to 2.24) p 0.004; fatigue 0.53 (0.31 to 0.90) p 0.020; body weakness 1.80 (1.02 to 3.16) p 0.042; headache 0.33 (0.18 to 0.62) p below 0.001.",
+    "conflict": "Each printed hazard ratio is the geometric centre of its own interval and each printed p value is the two-sided normal p from that same standard error, so the three columns are one coherent set built on a standard error that is too small. Recomputing with the largest standard error the data could support turns fatigue into p 0.21 and body weakness into p 0.16, both from significant to not, moves headache from below 0.001 to 0.016, male sex from 0.004 to 0.022 and fever from below 0.001 to 0.012. Ventilation, chronic conditions and loss of taste or smell stay significant."
+   }
+  ],
+  "innocent": "Several readings were tested and none fits. The intervals are not on the untransformed scale: the printed estimate is the geometric centre of its limits, not the arithmetic one. They are not a different interval method hiding a larger standard error, because the printed p values come from the same standard error as the interval. A smaller analysis set cannot help: two rows are marked n equals 740, and dropping people only removes deaths and lowers the bound further. The bound uses only the number of deaths, so the 680 survivors cannot add precision. A clerical error in one row is possible; one in all fourteen is a different matter, and the shortfall runs the same way everywhere.",
+  "ask": "The confidence intervals in Table 3 are narrower than the 107 deaths can support; the interval for cough, 0.93 to 1.67, would need about 175 deaths, and every row that can be matched to Table 1 fails the same check. Please recheck how those intervals and p values were produced, and republish Table 3 with the number of events in each group.",
+  "known_already": "No. Crossref and Europe PMC list no correction, comment or letter for the article, only a preprint record (PPR237635). We found no published report.",
+  "who_relies": "The article has 13 citations in Europe PMC and 18 in Crossref, several of them systematic reviews. We opened two of them, a 2025 review of tuberculosis and HIV in low and middle income countries (PMC13632020) and a 2022 review of COVID-19 in people living with HIV (PMC8880028), and neither pools these hazard ratios. The others were not opened. If any review does pool them, the printed intervals would give the study far more weight than its 107 deaths deserve.",
+  "sign_off": "Open https://doi.org/10.1136/bmjopen-2021-049949 at Table 3 on page 6 and Table 1 on page 4. For cough the interval is 0.93 to 1.67, so the standard error is log(1.67 divided by 0.93) divided by 3.92, which is 0.152. With 53 of the 107 deaths in the cough group, the smallest possible standard error is the square root of 1 over 53 plus 1 over 54, which is 0.193.",
+  "papers": [
+   {
+    "doi": "10.1136/bmjopen-2021-049949",
+    "title": "Epidemiological and clinical characteristics of patients hospitalised with COVID-19 in Kenya: a multicentre cohort study.",
+    "journal": "BMJ open",
+    "year": "2022",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Abstract, Methods and Results page 3, Table 1 page 4 and Table 3 page 6",
+  "check": "cox_events.py"
+ },
+ {
+  "id": "ST-083",
+  "title": "A death analysis counts 1,549 events among 557 deaths",
+  "status": "confirmed",
+  "matters": 2,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "Figure 4's footer reports 1,549 events in a cohort with 557 deaths, and its group sizes run to 6,106 for 1,985 patients. Its confidence intervals are those of a much larger study.",
+  "reader_note": "Do not quote the follow-up hazard ratios' intervals. For male sex the narrowest interval 557 deaths allow is about 1.25 to 1.75, not 1.31 to 1.67.",
+  "proof": [
+   {
+    "where": "Figure 4 footer (PDF page 7, and the archived image nihms-2141849-f0004.jpg), against Table 1",
+    "prints": "'Events: 1549; Global p-value (Log-Rank): 4.561 x 10^-179. AIC: 21411.44; Concordance Index: 0.71'. Table 1: Dead 557, Alive 1428, Total 1985.",
+    "conflict": "There are 557 deaths. Even if discharge also counted as an event, as the Methods sentence 'time to event (discharge or death)' allows, the total would be 1,985. The figure has 992 more events than there are deaths."
+   },
+   {
+    "where": "Figure 4, the group sizes printed beside each row",
+    "prints": "age (N=6106); gender female (N=2608) reference, male (N=3411); received oxygen at admission NA (N=137), no (N=432), yes (N=5450); wave w1 (N=383), w2 (N=227), w3 (N=455), w4 (N=3541), w5 (N=561).",
+    "conflict": "The study has 1,985 patients. These are rows of an expanded follow-up data set, about three per patient, and the model has counted them as independent. That single reading explains the footer and the intervals together, so they are not two separate problems. No robust or clustered variance is mentioned; the Methods report R 4.3.2 with the survival package."
+   },
+   {
+    "where": "Figure 4, gender row, against the deaths in Table 1",
+    "prints": "Male versus female, hazard ratio 1.48, interval 1.307 to 1.67, p below 0.001. Table 1: 322 of the 557 deaths were in men, 235 in women.",
+    "conflict": "Reading the limits as wide as the printed digits allow gives a standard error of 0.0634 on the log scale. In a Cox model with a yes or no exposure the information cannot exceed a quarter of the events, so that needs about 996 events. With 322 and 235 deaths the standard error cannot be below the square root of 1 over 322 plus 1 over 235, which is 0.0858. The narrowest interval the data allow is about 1.25 to 1.75. The same lower bound holds for a log odds ratio, so this does not depend on the model being a Cox model. The equivalent row in the admission model, 1.38 (1.13 to 1.7) with 401 events, passes the same check, so the problem is specific to the follow-up models."
+   }
+  ],
+  "innocent": "Three innocent readings were tested. A plotting label alone does not fit, because the intervals are too narrow by the same factor that the inflated event count would produce. A different variance estimator does not fit either, since the bound is on the information in 557 deaths, not on how the variance is estimated. A composite endpoint of death or discharge does not reach 1,549 by any route, and would in any case make these hazard ratios something other than predictors of mortality. What fits all of it is that the model was fitted to about three rows per patient with each row treated as independent. That also explains the log-rank p of 4.561 times ten to the minus 179.",
+  "ask": "Figure 4's footer reports 1,549 events where the cohort has 557 deaths, and the group sizes beside its rows total 6,106 for 1,985 patients. Please report, for each model, the number of patients, the number of rows and the number of deaths, and refit or recompute the intervals so that each patient contributes one death.",
+  "known_already": "No. The paper appeared in 2025. Crossref and Europe PMC list no correction or comment, and we found no published report.",
+  "who_relies": "None found. The article has no citations in Europe PMC or Crossref yet.",
+  "sign_off": "Open https://doi.org/10.3390/covid5060076 at Figure 4 on page 7. The footer reads 'Events: 1549' and the gender rows read female (N=2608) and male (N=3411). Table 1 on page 4 gives 557 deaths among 1,985 patients, 322 of them men. The square root of 1 over 322 plus 1 over 235 is 0.086, while the printed interval needs 0.063.",
+  "papers": [
+   {
+    "doi": "10.3390/covid5060076",
+    "title": "Mortality and Predictors of Mortality Among COVID-19 Patients in Kiambu County, Kenya.",
+    "journal": "COVID",
+    "year": "2025",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Methods pages 3–4, Table 1, Figure 4, Supplementary Table S1 and Figure S2",
+  "check": "followup_events.py"
  },
  {
   "id": "ST-084",

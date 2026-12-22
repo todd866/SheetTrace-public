@@ -3,7 +3,7 @@
 Numbers in published papers, mostly about COVID-19, that cannot all be right. Each one is traced to the exact table or figure, recalculated, and ranked by whether it changes anything.
 
 <!-- counts -->
-154 observations were checked again. 146 hold (87 of those pages needed a correction). 8 were withdrawn, not errors after all, or could not be confirmed.
+156 observations were checked again. 148 hold (87 of those pages needed a correction). 8 were withdrawn, not errors after all, or could not be confirmed.
 <!-- /counts -->
 
 **Checked twice, by two AI systems from different companies. Not yet by a person.** OpenAI's Codex found them on 21 December 2026. Anthropic's Claude then went back to every source paper, recalculated each one and tried to explain it away. Nothing here says why a number is wrong. Most look like copying slips.
