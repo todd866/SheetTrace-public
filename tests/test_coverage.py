@@ -50,9 +50,11 @@ class Coverage(unittest.TestCase):
             self.assertEqual(summarize(pairs), expected)
 
     def test_registry_target(self):
-        entries = json.loads(build.feeds(build.load())["annotations.jsonld"])["items"]
+        rows = build.load()
+        entries = json.loads(build.feeds(rows)["annotations.jsonld"])["items"]
         self.assertTrue(all(r["target"] for r in entries))
-        self.assertIn(
-            ["https://clinicaltrials.gov/study/NCT04870606"],
-            [r["target"] for r in entries],
-        )
+        targets = {r["id"].split("/")[-1].split(".")[0]: r["target"] for r in entries}
+        for r in rows:
+            if r["trials"] and not r["papers"]:
+                expected = ["https://clinicaltrials.gov/study/" + t for t in r["trials"]]
+                self.assertEqual(targets.get(r["id"]), expected if build.holds(r) else None)
