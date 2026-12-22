@@ -1,64 +1,52 @@
-# Working with SheetTrace
+# Check a data file for copied numbers
 
-[Research overview](README.md) · [Published checks](findings/README.md)
+Two checks. Both run on your own computer and send nothing anywhere. Use them on your own data before you share it, or on a file posted with a paper.
 
-## Test for proportional series
+## 1. Copied rows
 
-With Python 3.11 or later, from the directory containing this file, run
+This one line finds records that were entered twice, in any order.
 
 ```sh
-printf '1,2\n3,6\n4,9\n5,10\n' | python3 scaled.py
+python -m pip install pandas openpyxl pyreadstat
+python -c "import pandas as pd; d = pd.read_excel('study.xlsx'); print(d.duplicated(subset=d.columns[1:]).sum(), 'of', len(d))"
 ```
 
-Three of four observations agree at scale 2. The input is two columns of positive numbers without headers. For each observed ratio the script counts ratios within relative tolerance 1e-12. Ties go to the first ratio tested. This quadratic reference implementation is intended for small aligned samples. A unit conversion will also match. Group labels, row alignment, rounding and the expected controls all require review.
+It prints how many rows repeat an earlier row when the first column (usually an ID) is left out. For SPSS files use `pd.read_spss('study.sav')`.
 
-## Audit workbooks
+A few copies are common. We counted them in 138 other SPSS files posted with COVID-19 papers in one journal, picked by size and not at random. The typical file had almost none (0.1% of rows), but 33 had more than 5% and 15 had more than a quarter. Short questionnaires match by chance. Long records with many measurements should not.
 
-Install stable Rust with Cargo and Python. Run from the repository root in a fresh environment.
+## 2. Copied runs of decimals
+
+This finds six or more decimal numbers in a row, down one column, that appear again anywhere in the same workbook or in another one. You need Python 3.11 or later and [Rust](https://www.rust-lang.org/tools/install).
 
 ```sh
-python3 -m venv .venv
-. .venv/bin/activate
 python -m pip install -r requirements.txt
 cargo build --locked --offline
 python demo.py
-python audit.py private-run study-a.xlsx study-b.xlsx
+python audit.py demo-run study-a.xlsx study-b.xlsx
 ```
 
-The demo creates two synthetic workbooks. Expect four windows, three distinct sequences and one cross-file match. To use your own files, skip demo.py and change the filenames. The output directory must be new. No network calls occur during the audit. Use only workbooks you have permission to analyse and run untrusted inputs in an isolated environment with resource limits.
+`demo.py` makes two small workbooks that share one run. The last line should report `"cross_file": 1`. Then use your own file names and a new folder name.
 
-- **trace.tsv** is private. Each candidate pairs the first occurrence with a later one. Addresses contain file SHA-256, worksheet XML number, column and starting row. The XML number need not equal the visible tab order.
-- **input-hashes.txt** identifies the distinct files privately.
-- **counts.json** contains counts only. Check small samples for inferential disclosure before sharing. The program never uploads results.
+- `counts.json` has the totals. One long copied run counts many times, once for every six-number window in it.
+- `trace.tsv` lists where each match sits: file fingerprint, sheet number, column and first row. It holds no data values. Sheet numbers follow the file, which may differ from the order of the tabs.
 
-The Python reader visits numeric cells in conventional sheet-numbered XML parts. Formulas, gaps and nonnumeric cells break a sequence. The Rust index matches the floating-point representations of six consecutive distinct finite nonintegers down a column. It counts overlapping windows, not independent events. Duplicate files are skipped by digest. Order affects the first occurrence chosen for each sequence. A pattern seen in two files always produces at least one cross-file match. Dates stored as numbers and derived quantities stored as constants can generate uninteresting matches. Missing matches cannot rule out rounding, reordering, shorter runs, rescaling or other problems.
+It reads `.xlsx` files up to 32 MB. It cannot see whole numbers, formulas, reordered rows, rounded or rescaled copies, or runs with gaps. **A zero is not a clean bill of health.**
 
-The reader limits individual file size to 32 MB and total declared uncompressed size per workbook to 300 MB. It retains one sheet in memory. The index uses memory proportional to the number of distinct windows. Inspect warnings and check workbook layout before treating a zero count as informative.
+## What each check finds
 
-## PaperLibrary and plain JSONL
+We ran both on public files behind the findings here.
 
-A manifest may carry a DOI, optional authors (semicolon-delimited text or an array of strings), and an optional rng_review object with a state. These commands also accept equivalent JSONL from other catalogs.
+| File | What is wrong with it | Copied rows | Copied runs |
+|---|---|---:|---:|
+| [ST-001](findings/ST-001.md), CPR training | 15 records entered twice, in a new order | 15 of 62 | 0 |
+| [ST-024](findings/ST-024.md), blood metabolites | Patients share whole sets of values | 87 of 297 | 1,230 |
+| [ST-026](findings/ST-026.md), troponin | 826 rows, 206 different patients | 4 of 826 | 639 |
+| [ST-065](findings/ST-065.md), anxiety survey | The second half repeats the first | 177 of 358 | not an .xlsx file |
+| [ST-059](findings/ST-059.md), teaching survey | About 25 questionnaires repeated | 303 of 346 | not an .xlsx file |
 
-```sh
-python catalog.py < catalog.jsonl
-python overlap.py < small-cohort.jsonl > private-links.jsonl
-```
+Neither finds everything, so run both.
 
-The inventory counts normalized DOIs and existing external flags. Missing annotations mean unknown coverage. The second command joins documents sharing at least two distinct byline strings. Use a bounded cohort because common names can produce quadratically many links. Links are private sampling aids. Initials can collide and aliases can split one person into several strings. No author identification or risk scoring is attempted.
+## Before you say anything
 
-## What Lean verifies
-
-The Rust classifier uses the following vocabulary. The check flag records whether an analyst reproduced a local pattern. It is supplied by the caller, never inferred from a link.
-
-| Input | Unchecked | Checked |
-|---|---|---|
-| Bibliographic link | context | context |
-| External report | external_lead | external_lead |
-| Exact window | local_candidate | reproduced_pattern |
-| Proportional series | local_candidate | reproduced_pattern |
-
-The scanner always emits unchecked local candidates. To exercise the policy manually, run `printf 'classify\tscaled\ttrue\n' | target/debug/sheettrace`. The final summary line counts numerical windows only.
-
-With elan and the pinned Lean toolchain installed, run `bash check.sh` inside the Python environment. Lean proves the constraints in [Policy.lean](Policy.lean). The suite checks the Rust output against Lean on every input and runs synthetic regression tests. This verifies the classification rules. It supplies no proof about workbook authenticity, user-supplied labels, scientific validity or intent.
-
-This early release is for method review. Useful contributions include false positives, benchmarks and independent reproductions.
+Most repeats are harmless: a plot sheet that reuses a results column, a shared control group, dates stored as numbers. Open both places, read the headings, and ask whoever made the file.

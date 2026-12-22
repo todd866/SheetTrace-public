@@ -354,7 +354,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "Figure 3C pairs one study's deaths with another group's denominators, prints 2 deaths where a trial reported 18, and counts one trial twice. Corrected, the intermediate-dose mortality odds ratio falls from 1.34 to about 1.02. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-027.md",
+    "value": "Figure 3C uses wrong death counts for two studies and counts one trial twice (odds ratio 1.34, corrected 1.02). More important, the abstract's claim that full-dose treatment significantly cut clots in over-65s contradicts Table 4 (P = 0.53). https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-027.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -368,7 +368,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "The review enters one study's percentages as patient counts, for ventilation (27% and 56%) and for deaths (28% and 64%). Corrected and pooled as its Methods promise, the ventilation benefit is no longer significant: 0.67 (0.39 to 1.15), not 0.42. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md",
+    "value": "The review enters one study's percentages as patient counts, and two plots use a fixed-effect model although its Methods promise random effects. Corrected, neither the ventilation benefit (0.42) nor the shorter hospital stay in its title is significant. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-028.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -382,7 +382,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "Four reviews of awake proning count the same 430 Mexican patients twice, once in the international trial they belonged to and once on their own. One review also counts the COVI-PRONE trial twice. No conclusion changes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md",
+    "value": "Four reviews of awake proning count the same 430 Mexican patients twice, once inside the international trial and once alone. Of 20 pooled results, one changes: the shorter hospital stay in the 2026 review's title is no longer significant. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-029.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -1017,6 +1017,62 @@
    ]
   },
   {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-076.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The free copy at PubMed Central shows the map of study centres under both Figure 1 and Figure 2. The published article has a study design diagram as Figure 2. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-076.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1136/bmjopen-2021-051284"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-077.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 3, captioned as the mental health resources available to residents, is the same picture as Figure 2, the morale chart. The resources data appears nowhere else in the paper. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-077.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.oooo.2021.09.011"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-078.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The diagram printed as Figure 4 is Figure 2. It names the pathways and diseases the text gives for the direct effects, and lacks the hematologic disease and WNT pathways the Figure 4 text describes. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-078.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1093/hmg/ddac007"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Figure 2 is captioned as five prototype panels, a to e, but shows one photograph of the finished respirator, the same picture as Figure 21. The text cites panels a, b, c and d. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-079.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.1016/j.ohx.2021.e00223"
+   ]
+  },
+  {
    "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-084.md#annotation",
    "type": "Annotation",
    "motivation": "commenting",
@@ -1574,6 +1630,77 @@
    },
    "target": [
     "https://doi.org/10.3390/biomedicines13122859"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-124.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "A gene network study says it used 70 COVID-19 samples. In its published expression table, the 54 columns for the second data source are copies of three samples from the first. Only 16 columns are distinct. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-124.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2021.789317"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-125.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "Supplementary Table 1 lists sequencing read counts for 87 samples. For the last 54, the raw and clean counts are those of the first 33 repeated in the same order. In 20 of the 54, clean reads exceed raw reads. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-125.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fimmu.2021.789317"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-126.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In a cattle gene study, clean reads are exactly 99% of raw reads in all 43 samples, to the last read. Real trimming removes a different share from each sample, so these are calculated values, not counts. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-126.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fgene.2021.753839",
+    "https://doi.org/10.3389/fimmu.2021.789317"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-127.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "In a rapeseed genetics paper, 100 of 210 plant lines have more clean reads than raw reads, which is impossible. The raw reads column was sorted from smallest to largest by itself, so its values sit beside the wrong lines. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-127.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/fgene.2021.741858"
+   ]
+  },
+  {
+   "id": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-128.md#annotation",
+   "type": "Annotation",
+   "motivation": "commenting",
+   "body": {
+    "type": "TextualBody",
+    "value": "The abstract says a vitamin D rinse turned 17 of 25 antigen tests from positive to negative (p = 0.0016). Only 13 were positive before. Seventeen is the number negative afterwards, and the p-value belongs to another comparison. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-128.md",
+    "format": "text/plain",
+    "language": "en"
+   },
+   "target": [
+    "https://doi.org/10.3389/froh.2026.1943222"
    ]
   },
   {

@@ -2,16 +2,10 @@ from fractions import Fraction
 from itertools import product
 import unittest
 
-from evaluation.registration_pairs import screen
 from findings.checks.ventilation import bounds
 
 
 class CohortTests(unittest.TestCase):
-    def test_registration(self):
-        mentions = [('a','x'), ('a','x'), ('b','x'), ('c','x'), ('c','y')]
-        reviews = [('one','aac'), ('two','abca')]
-        self.assertEqual(list(screen(mentions, reviews)), [('two','x',['a','b'])])
-
     def test_ventilation(self):
         self.assertEqual(bounds((227,598), (214,520), 1102),
                          ((Fraction(227,1102),214,243), (Fraction(441,1039),0,520)))

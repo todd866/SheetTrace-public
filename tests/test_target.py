@@ -5,12 +5,8 @@ from findings.checks.target import summarize
 
 class Target(unittest.TestCase):
     def test_guideline(self):
-        d = summarize(dict(Alhazzani=5, Canada=2.4, France=2, Ireland=3.1,
-                           Mexico=8.6, Spain=1.6, USA=2.5, Fezzi=3,
-                           Gopalakrishnan=4.3, Kharat=4.9, Qian=4.2, Rosén=9))
-        self.assertEqual(d["totals"], [326, 1538, 376, 1470])
-        self.assertEqual([round(x, 2) for x in d["rr"]], [.84, .74, .94])
-        self.assertEqual(d["ranges"][0], [.82887, .839])
-        self.assertEqual(d["fixed_window"], [2., 2.8, 4.95])
-        self.assertEqual(d["adjusted"], [2.2, 2.8, 4.95])
-        self.assertEqual((d["median"], d["plotted_median"]), (3.65, 3.05))
+        d = summarize()
+        self.assertEqual((d["middle"], d["middle_half"], d["weighted_by_patients"]), (2.8, [2.2, 4.95], 4.2))
+        self.assertEqual(d["intubation_totals"], [326, 1538, 376, 1470])
+        self.assertEqual(d["intubation_ratio"], [0.84, 0.74, 0.94])
+        self.assertEqual(d["longer_against_shorter"], {"intubated": [0.62, 0.43, 0.91], "died": [0.69, 0.48, 0.99]})

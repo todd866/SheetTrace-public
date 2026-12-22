@@ -1345,10 +1345,10 @@
   "id": "ST-027",
   "title": "Wrong rows created a harm signal in an anticoagulation review",
   "status": "confirmed",
-  "matters": 2,
+  "matters": 3,
   "checked": "22 December 2026",
   "refuted_check": false,
-  "plain": "Figure 3C pairs one study's deaths with another group's denominators, prints 2 deaths where a trial reported 18, and counts one trial twice. Corrected, the intermediate-dose mortality odds ratio falls from 1.34 to about 1.02.",
+  "plain": "Figure 3C uses wrong death counts for two studies and counts one trial twice (odds ratio 1.34, corrected 1.02). More important, the abstract's claim that full-dose treatment significantly cut clots in over-65s contradicts Table 4 (P = 0.53).",
   "reader_note": "Do not use the intermediate-dose mortality results (Figure 3C and its Table 4 subgroups). Do not rely on the claim that therapeutic dosing significantly cut clots in patients over 65.",
   "proof": [
    {
@@ -1375,13 +1375,18 @@
     "where": "Table 4, intermediate v standard, Mortality group (PDF page 14)",
     "prints": "ICU admission rate not 100%: 2.49 (1.59 to 3.90), P < 0.001. Noncritical: 4.51 (1.48 to 13.80), P = 0.008.",
     "conflict": "Both rows reproduce from the wrong entries. Corrected they are 1.13 (0.81 to 1.59) and 0.78 (0.38 to 1.59). The apparent significant harm outside intensive care disappears."
+   },
+   {
+    "where": "Abstract, Discussion and Conclusion; Table 4, therapeutic v standard, Age 65 or older (PDF page 13)",
+    "prints": "Abstract: in patients older than 65, therapeutic anticoagulation significantly lowered the incidence of VTE. It advises considering it for older patients at low bleeding risk. Table 4: clots 0.41 (0.03 to 6.56), P = 0.53; major bleeding 4.73 (2.02 to 11.09), P < 0.001.",
+    "conflict": "The table does not show a significant benefit. We reproduced the clot result from two small observational studies (Gabara and Llitjos, 133 patients). Adding HEP-COVID, whose clots are in Table 2 but were left out here, gives 0.43 (0.12 to 1.48). The bleeding result also reproduces, and it counts HEP-COVID twice; counted once it is 5.61 (2.06 to 15.30)."
    }
   ],
-  "innocent": "The Myers row looks like a slip between two blocks of one source table, and Perepu's 2 is probably the bleeding count. No reading makes them valid. The review does not say that two of its rows are one trial. The main conclusion survives: the mortality result is not significant before or after correction.",
+  "innocent": "The Myers row looks like a slip between two blocks of one source table, and Perepu's 2 is probably the bleeding count. No reading makes them valid. The review does not say that two of its rows are one trial. The mortality result is not significant before or after correction. The claim about over-65s may still be true, because one included trial (HEP-COVID, mean age 67) found fewer clots, but the review's own pooled result does not show it.",
   "ask": "Please correct Figure 3C and Table 2 (Myers 907/6,754 and 968/8,655; Perepu 13/87 and 18/86; INSPIRATION counted once) and rerun the pooled, subgroup and network results. Please also reconcile the statement that therapeutic dosing significantly lowered clots in patients over 65 with Table 4, which prints P = 0.53.",
   "known_already": "No. Europe PMC and Crossref list no notice, the article page on the Frontiers site showed none on 21 December 2026, and a web search found none. PubPeer could not be read from here.",
   "who_relies": "No use of the affected number found. Europe PMC lists three citing papers. The two with open text (PMC12097741 and PMC11877778) cite the review only for background. The third is a narrative review we could not open. No guideline found.",
-  "sign_off": "Open https://pmc.ncbi.nlm.nih.gov/articles/PMC11026614/ and read Figure 3C, rows Myers, Perepu, Bikdeli and Sadeghipour. Then open https://pmc.ncbi.nlm.nih.gov/articles/PMC9877905/#jhm13007-tbl-0002 and read both Mortality, n (%) rows. Then open https://clinicaltrials.gov/study/NCT04360824?tab=results and read the primary outcome (18 of 86, 13 of 87).",
+  "sign_off": "Open https://pmc.ncbi.nlm.nih.gov/articles/PMC11026614/. Compare the abstract on patients over 65 with the first data row of Table 4 (P 0.53). Read Figure 3C, rows Myers, Perepu, Bikdeli and Sadeghipour. Then open https://pmc.ncbi.nlm.nih.gov/articles/PMC9877905/#jhm13007-tbl-0002 and read both Mortality, n (%) rows. Then open https://clinicaltrials.gov/study/NCT04360824?tab=results and read the primary outcome (18 of 86, 13 of 87).",
   "papers": [
    {
     "doi": "10.3389/fcvm.2024.1381408",
@@ -1402,8 +1407,8 @@
   "matters": 2,
   "checked": "22 December 2026",
   "refuted_check": false,
-  "plain": "The review enters one study's percentages as patient counts, for ventilation (27% and 56%) and for deaths (28% and 64%). Corrected and pooled as its Methods promise, the ventilation benefit is no longer significant: 0.67 (0.39 to 1.15), not 0.42.",
-  "reader_note": "Do not use the ventilation result (0.42). The mortality result (0.60) is too favourable. The 2025 individual patient analysis in JAMA Internal Medicine found 0.77 (0.63 to 0.95).",
+  "plain": "The review enters one study's percentages as patient counts, and two plots use a fixed-effect model although its Methods promise random effects. Corrected, neither the ventilation benefit (0.42) nor the shorter hospital stay in its title is significant.",
+  "reader_note": "Do not use the ventilation (0.42) or hospital stay results. The mortality result (0.60) is too favourable. The 2025 individual patient analysis (JAMA Internal Medicine) found 0.77 (0.63 to 0.95).",
   "proof": [
    {
     "where": "Figure 10, row Ismail 2023",
@@ -1421,16 +1426,21 @@
     "conflict": "We reproduced 0.42 only with the fixed-effect method. The printed numbers with random effects give 0.56 (0.20 to 1.61). With the percentages converted, random effects give 0.67 (0.39 to 1.15) and fixed effect gives 0.61 (0.44 to 0.84). Without this study the result is 0.91 (0.61 to 1.36)."
    },
    {
+    "where": "Figure 7, hospital stay, a primary outcome that is also in the title; abstract",
+    "prints": "-0.70 days (-1.07 to -0.32), P = 0.0003, I2 81%, labelled IV, Fixed.",
+    "conflict": "Reproduced only with the fixed-effect method. The random-effects model that the Methods specify gives -0.71 days (-1.71 to 0.29), P = 0.17. Figures 7 and 10 are the only plots labelled Fixed, and neither result is significant with random effects."
+   },
+   {
     "where": "Figure 3, pooled result; title and abstract",
     "prints": "0.60 (0.42 to 0.86), P = 0.005, I2 78%.",
     "conflict": "Reproduced exactly. Converting the percentages gives 0.67 (0.52 to 0.86), still significant. Two further problems in the same figure matter more: overlapping patients, and studies where both groups were proned. Randomised trials of proning against no proning, each patient counted once and other rows as printed, give 0.86 (0.70 to 1.07)."
    }
   ],
-  "innocent": "None fits. The source labels both rows with a percent sign and repeats them as percentages in its abstract. The source is itself unclear about group sizes (192 and 81, or 81 matched pairs), but no version gives 27 and 56 patients. The fixed-effect label could be a wrong RevMan setting; it still contradicts the Methods.",
-  "ask": "Please replace the counts in the Ismail 2023 rows (27/192, 56/81, 28/192 and 64/81) with real patient counts, rerun Figures 3 and 10 with the random-effects model stated in the Methods, and correct the abstract. Please also count patients shared by Ehrmann, Ibarra-Estrada and Kaur once, and repair the last three rows of Figure 5.",
+  "innocent": "None fits. The source labels both rows with a percent sign and repeats them as percentages in its abstract. The source is itself unclear about group sizes (192 and 81, or 81 matched pairs), but no version gives 27 and 56 patients. The two fixed-effect plots could be a wrong software setting, but they contradict the Methods.",
+  "ask": "Please replace the counts in the Ismail 2023 rows (27/192, 56/81, 28/192 and 64/81) with real patient counts, rerun Figures 7 and 10 with the random-effects model stated in the Methods, and correct the title and abstract. Please also count patients shared by Ehrmann, Ibarra-Estrada and Kaur once, and repair the last three rows of Figure 5.",
   "known_already": "No. Europe PMC and Crossref list no notice and a web search found none. The journal's own page could not be read from here (it blocks automated readers), nor could PubPeer.",
   "who_relies": "Europe PMC lists no citing papers and Crossref counts one, which we could not identify. No guideline found. The paper is from 2026, so a quick correction could prevent reuse.",
-  "sign_off": "Open https://pmc.ncbi.nlm.nih.gov/articles/PMC10497894/ and read Table 4, rows Needed of IMV (%) and Mortality (%). Then open https://pmc.ncbi.nlm.nih.gov/articles/PMC13404106/ and read the Ismail 2023 row in Figure 3 and Figure 10, and the model named above the Figure 10 plot (M-H, Fixed).",
+  "sign_off": "Open https://pmc.ncbi.nlm.nih.gov/articles/PMC10497894/ and read Table 4, rows Needed of IMV (%) and Mortality (%). Then open https://pmc.ncbi.nlm.nih.gov/articles/PMC13404106/ and read the Ismail 2023 row in Figures 3 and 10. The plots in Figures 7 and 10 are labelled Fixed, while the Methods say random effects for all analyses.",
   "papers": [
    {
     "doi": "10.1186/s12871-026-03963-0",
@@ -1447,12 +1457,12 @@
  {
   "id": "ST-029",
   "title": "Four proning reviews count the same 430 patients twice",
-  "status": "confirmed",
-  "matters": 1,
+  "status": "confirmed_reworded",
+  "matters": 2,
   "checked": "22 December 2026",
   "refuted_check": false,
-  "plain": "Four reviews of awake proning count the same 430 Mexican patients twice, once in the international trial they belonged to and once on their own. One review also counts the COVI-PRONE trial twice. No conclusion changes.",
-  "reader_note": "The direction and significance of these results stand. Do not quote the patient totals. For patient-level evidence use the 2025 individual patient analysis (JAMA Internal Medicine, 14 trials, 3,019 patients).",
+  "plain": "Four reviews of awake proning count the same 430 Mexican patients twice, once inside the international trial and once alone. Of 20 pooled results, one changes: the shorter hospital stay in the 2026 review's title is no longer significant.",
+  "reader_note": "Intubation and mortality results keep their direction and significance. Do not quote the patient totals. Better evidence: the 2025 individual patient analysis in JAMA Internal Medicine (14 trials, 3,019 patients).",
   "proof": [
    {
     "where": "Ehrmann 2021 (PMC8378833), Table 1, Recruitment of individual trials; Ibarra-Estrada 2022 (PMC8958810), Introduction and Results",
@@ -1478,10 +1488,20 @@
     "where": "2026 review, BMC Anesthesiology (PMC13404106), Figure 5 and Figure 3",
     "prints": "Ehrmann and Ibarra-Estrada in both. Pooled 0.69 (0.60 to 0.79) and 0.60 (0.42 to 0.86).",
     "conflict": "Without the second Mexican row: 0.70 (0.60 to 0.82) and 0.58 (0.39 to 0.86), other rows as printed. This review has larger problems, listed under ST-028."
+   },
+   {
+    "where": "2026 review, Figure 7 (hospital stay)",
+    "prints": "Ehrmann -0.10 days and Ibarra-Estrada -2.00 days, both weighted. Pooled -0.70 days (-1.07 to -0.32).",
+    "conflict": "With the same method and without the second Mexican row the result is -0.39 days (-0.80 to 0.03), no longer significant."
+   },
+   {
+    "where": "Skin breakdown: 2026 review, Figure 12; BMC Infectious Diseases review, Figure 6",
+    "prints": "Two studies pooled, Ehrmann and Ibarra-Estrada: 0.69 (0.29 to 1.65) and 0.68 (0.29 to 1.60).",
+    "conflict": "This pool is one trial plus part of the same trial. The trial alone gives 0.79 (0.31 to 2.01)."
    }
   ],
   "innocent": "A review may include both papers if it uses the smaller one only for results the larger one lacks. That is not what happened here: both rows sit in the same pool for the same outcome at 28 days. None of the four papers mentions the overlap.",
-  "ask": "Please count the 430 patients of NCT04477655 once in the intubation and mortality pools and correct the patient totals. In the Frontiers in Medicine review, please also remove the row Agarwal 2022, which is a journal club summary of the COVI-PRONE trial already entered as Alhazzani 2022.",
+  "ask": "Please count the 430 patients of NCT04477655 once in every pooled result and correct the patient totals. In the Frontiers in Medicine review, please also remove the row Agarwal 2022, which is a journal club summary of the COVI-PRONE trial already entered as Alhazzani 2022.",
   "known_already": "No. The published erratum for the Frontiers review (10.3389/fmed.2023.1217614) only corrects author affiliations. The published letter about the BMC Infectious Diseases review (10.1186/s12879-023-08834-4) discusses a missing trial and statistical power, not this overlap. No other notice in Europe PMC or Crossref. PubPeer could not be read from here.",
   "who_relies": "An overview of reviews (BMC Pulm Med 2024, PMC10759512) tabulates three of the four with totals of 2,431, 2,657 and 3,263 and does not mention the overlap inside each. A 2025 French review (PMC12957996) quotes the 2022 review's 2,156 patients and 0.81. The French SRLF-SFMU oxygen guideline (PMC11377397) cites two of them, among others, for the statement that proning lowers intubation but not mortality. The corrected results still say that.",
   "sign_off": "Open https://pmc.ncbi.nlm.nih.gov/articles/PMC8378833/ Table 1 and find Mexico, 216 and 214. Open https://pmc.ncbi.nlm.nih.gov/articles/PMC8958810/ and find the same numbers and NCT04477655 in the abstract. Then look for both rows in Figure 4 of https://pmc.ncbi.nlm.nih.gov/articles/PMC10111056/ and Figure 4 of https://pmc.ncbi.nlm.nih.gov/articles/PMC10278266/.",
@@ -1532,12 +1552,12 @@
    {
     "where": "Gulu study (PMC9035511), Table 3, row Loss of speech and movements; copied in the African hospitals review (PMC10476721), Table 4, row 6",
     "prints": "0.134, 95% CI 0.270 to 0.660, P = 0.010.",
-    "conflict": "The estimate is below the lower limit. The authors' preprint (Research Square rs-1191937, regression table on PDF page 15) prints 0.134, 0.027 to 0.660, P = 0.010. The middle of 0.027 and 0.660 on the ratio scale is 0.134. A zero was lost."
+    "conflict": "The estimate is below the lower limit. The regression table in the authors' preprint (Research Square rs-1191937, page 15 of 24) prints 0.134, 0.027 to 0.660, P = 0.010. The middle of 0.027 and 0.660 on the ratio scale is 0.134. The preprint's abstract and text already say 0.270, so a zero was lost in copying."
    },
    {
     "where": "US stay-at-home survey (PMC7504386), Table 3, row Depression score, Moderate or severe, column Alcohol Consumption Increase, and the same numbers in the Results text; copied in the alcohol use review (PMC8559994), Table 1, row 15",
     "prints": "2.24 (2.41 to 4.64).",
-    "conflict": "The estimate is below the lower limit. The middle of 2.41 and 4.64 is 3.34. The number 2.24 also appears in the same row under Marijuana Use Decrease, where it fits its interval (0.75 to 6.71). All other intervals in Tables 3 and 4 are centred on their estimates within rounding."
+    "conflict": "The estimate is below the lower limit. The middle of 2.41 and 4.64 is 3.34. The number 2.24 also appears in the same row under Marijuana Use Decrease, where it fits its interval (0.75 to 6.71). Every other ratio in Tables 3 and 4 lies within 3% of the middle of its interval."
    },
    {
     "where": "North India post-COVID survey (PMC9509009), Table 3, row Non-hospital (other) employees, multivariable column; copied in the health worker review (PMC10914278), Table 1, row for reference 34",
@@ -1549,7 +1569,7 @@
   "ask": "Please correct three table entries: Gulu study Table 3 (lower limit 0.027, as in the preprint), US stay-at-home survey Table 3 (2.24 with limits 2.41 to 4.64; 3.34 would fit) and North India survey Table 3 (0.65 carries the interval of the Rh factor row). The three reviews should then correct the copied values.",
   "known_already": "No correction is recorded in Europe PMC or Crossref for any of the six papers. A 2022 commentary on the Gulu study (10.3389/fpubh.2022.931309) says the odds ratios below 1 were read the wrong way round, but it repeats the impossible interval. PubPeer could not be read from here.",
   "who_relies": "We searched the open text of papers citing the three studies: 140 of 176 for the US survey, 9 of 13 for the North India survey, 13 of 15 for the Gulu study. Only the three reviews and the commentary repeat the intervals. All three reviews show them in descriptive tables. None enters a pooled result. No guideline found.",
-  "sign_off": "Open https://pmc.ncbi.nlm.nih.gov/articles/PMC9035511/ Table 3, row Loss of speech and movements, then the same row in the preprint at https://www.researchsquare.com/article/rs-1191937/v1 (0.027). Open https://pmc.ncbi.nlm.nih.gov/articles/PMC7504386/ Table 3, last row, last column. Open https://pmc.ncbi.nlm.nih.gov/articles/PMC9509009/ Table 3 and compare the Non-hospital employees and Rh factor rows.",
+  "sign_off": "Open https://pmc.ncbi.nlm.nih.gov/articles/PMC9035511/ Table 3, row Loss of speech and movements, then the regression table (not the abstract) in the preprint at https://www.researchsquare.com/article/rs-1191937/v1, which prints 0.027. Open https://pmc.ncbi.nlm.nih.gov/articles/PMC7504386/ Table 3, last row, last column. Open https://pmc.ncbi.nlm.nih.gov/articles/PMC9509009/ Table 3 and compare the Non-hospital employees and Rh factor rows.",
   "papers": [
    {
     "doi": "10.1016/j.drugalcdep.2021.109150",
@@ -4186,6 +4206,177 @@
   "check": "figure_pairs.py"
  },
  {
+  "id": "ST-076",
+  "title": "?",
+  "status": "confirmed_reworded",
+  "matters": 1,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "The free copy at PubMed Central shows the map of study centres under both Figure 1 and Figure 2. The published article has a study design diagram as Figure 2.",
+  "reader_note": "Nothing is wrong with the article. For Figure 2, use the journal copy or the F2 image file; the PubMed Central copy repeats Figure 1.",
+  "proof": [
+   {
+    "where": "The two figure files in the PubMed Central package for PMC8685531",
+    "prints": "bmjopen-2021-051284f01.jpg and bmjopen-2021-051284f02.jpg, each 753 by 798 pixels, each 113,509 bytes.",
+    "conflict": "They are the same file. Both have checksum cc75d28e84bd51b1564c34140788f1760593a3a149391e2ff25a2cc38f915b7f. The second should be the study design diagram that its caption describes."
+   },
+   {
+    "where": "The PubMed Central PDF, pages 3 and 4",
+    "prints": "Page 3 shows the map under 'Figure 1 Included centres in the REBRACO study'. Page 4 shows the same map under 'Figure 2 Representative figure of the five axes considered for the study'.",
+    "conflict": "Both pages draw the same stored picture, object 236. The caption on page 4 describes five parts of the study, none of which the map shows."
+   },
+   {
+    "where": "The journal's own figure files for the article, F1.large.jpg and F2.large.jpg at bmjopen.bmj.com",
+    "prints": "F1 is 1209 by 1280 pixels, F2 is 1280 by 952 pixels. F2 is a diagram with a three-month cross-sectional study at four centres, a cohort of symptomatic pregnant women at twenty centres, biological sample collection and an ecological approach.",
+    "conflict": "The version of record carries the right Figure 2. The two journal files are different pictures, and the journal's F1 matches the PubMed Central file exactly. So the article is sound and the deposited copy is not. A copy in a university repository carries the same two figures as the journal."
+   }
+  ],
+  "innocent": "The innocent reading is the right one, and it is the point: the published article is correct and only the archived copy repeats the map. What this does not explain away is the archived copy itself, which is the version most readers reach free of charge, and where the second figure a reader is sent to is the wrong picture rather than a missing one.",
+  "ask": "In the PubMed Central deposit for this article the file bmjopen-2021-051284f02.jpg is a byte-identical copy of bmjopen-2021-051284f01.jpg, so Figure 2 shows the map of centres instead of the study design. Please replace it with the Figure 2 the journal serves.",
+  "known_already": "No. Crossref and Europe PMC list no correction or comment for the article, and we found no report of the archived copy.",
+  "who_relies": "Nothing numerical is affected, so no estimate changes. The article has 14 citations in Europe PMC and 19 in Crossref; we did not open them.",
+  "sign_off": "Download https://pmc-oa-opendata.s3.amazonaws.com/PMC8685531.1/bmjopen-2021-051284f01.jpg and the same address ending f02.jpg. Both are 113,509 bytes with the same checksum. Then open https://bmjopen.bmj.com/content/bmjopen/11/12/e051284/F2.large.jpg, which is the diagram the caption describes.",
+  "papers": [
+   {
+    "doi": "10.1136/bmjopen-2021-051284",
+    "title": "Brazilian network of COVID-19 during pregnancy (REBRACO: a multicentre study protocol).",
+    "journal": "BMJ open",
+    "year": "2021",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Figures 1 and 2, pages 3–4",
+  "check": "figure_sources.py"
+ },
+ {
+  "id": "ST-077",
+  "title": "?",
+  "status": "confirmed",
+  "matters": 1,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "Figure 3, captioned as the mental health resources available to residents, is the same picture as Figure 2, the morale chart. The resources data appears nowhere else in the paper.",
+  "reader_note": "The claim that virtual counselling was the most common resource cannot be checked; Figure 3 is the morale chart. In Table III, percentages use 76 then 102.",
+  "proof": [
+   {
+    "where": "PDF pages 5 and 7, the pictures above the Figure 2 and Figure 3 captions",
+    "prints": "Page 5, Figure 2, 'Perception of the coronavirus disease 2019 pandemic's effect on resident morale'. Page 7, Figure 3, 'Mental health and well-being resources available to residents during the coronavirus disease 2019 pandemic'.",
+    "conflict": "The two pictures are the same bytes, stored twice (objects 202 and 208, each 1901 by 1328 pixels, same checksum). The publisher's own files for the two figure numbers, gr2_lrg.jpg and gr3_lrg.jpg, are also byte for byte the same file of 177,043 bytes. We downloaded both and their checksums match."
+   },
+   {
+    "where": "The picture itself, and the Results sentence that cites Figure 3",
+    "prints": "Four bars labelled Negative impact 33%, No impact 18%, Positive impact 11%, Do not know or unsure 38%. The text says 'Among the mental and well-being resources available to the residents, virtual counseling services were the most predominant (Figure 3)'.",
+    "conflict": "The chart has no category for counselling or any other resource; its four bars are the morale answers the text quotes for Figure 2. The paper has three tables, none listing mental health resources, and its only supplementary file is the questionnaire, so the figure was the sole source for that claim."
+   },
+   {
+    "where": "Table III (PDF page 6), heading and the two blocks of rows",
+    "prints": "Heading: 'respondents selected all that apply; total responses = 76' and the column header '(N = 76)'. Negative factors: 16, 21, 13, 9, 5, 8, 4 with 21.0, 27.6, 17.1, 11.8, 6.5, 10.5, 5.2. Positive factors: 24, 26, 20, 16, 15, 1 with 23.5, 25.4, 19.6, 15.6, 14.7, 0.9.",
+    "conflict": "The negative counts total 76 and the positive counts total 102. All 13 percentages reproduce when each block is divided by its own total and cut to one decimal place, for example 26 of 102 is 25.49, printed 25.4, while 26 of 76 would be 34.2. The printed total of 76 is right for the first block only, and the second block's total is never given."
+   }
+  ],
+  "innocent": "For Table III the innocent reading is partly right and worth stating: these are percentages of selections, not of the 40 respondents, and the two blocks are separate questions with their own totals. That is a common and defensible convention. What it does not cover is the printed denominator, which is given once and fits only the first block. For the figures there is no innocent reading. A substitution during figure preparation or production would explain how it happened, but the published article still carries the morale chart under a caption about mental health resources, in the typeset PDF and in the publisher's figure files alike.",
+  "ask": "Figure 3 is the same image as Figure 2 and shows the morale answers rather than the mental health resources its caption describes. Please publish the correct Figure 3. In Table III, please also give the positive factors block its own total, which is 102 selections, not the 76 in the heading.",
+  "known_already": "No. Crossref and Europe PMC list no correction or comment for the article, and we found no report of it.",
+  "who_relies": "Not checked in detail. The article has 3 citations in Europe PMC and 5 in Crossref, and the figure carries no number that could be pooled.",
+  "sign_off": "Download https://ars.els-cdn.com/content/image/1-s2.0-S2212440321006684-gr2_lrg.jpg and the same address ending gr3_lrg.jpg. Both are 177,043 bytes with the same checksum, and the picture is the four morale bars. Then add the Table III counts on PDF page 6: the first block totals 76, the second 102.",
+  "papers": [
+   {
+    "doi": "10.1016/j.oooo.2021.09.011",
+    "title": "Effect of COVID-19 on training and mental health of oral medicine residents in North America.",
+    "journal": "Oral surgery, oral medicine, oral pathology and oral radiology",
+    "year": "2022",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Figures 2 and 3 and Table III",
+  "check": "figure_sources.py"
+ },
+ {
+  "id": "ST-078",
+  "title": "?",
+  "status": "confirmed_reworded",
+  "matters": 1,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "The diagram printed as Figure 4 is Figure 2. It names the pathways and diseases the text gives for the direct effects, and lacks the hematologic disease and WNT pathways the Figure 4 text describes.",
+  "reader_note": "Figure 4 is the wrong picture. For the indirect effects use supplementary Figure S4 and Table S3, which do include rare hematologic disease.",
+  "proof": [
+   {
+    "where": "PDF pages 4 and 5, the pictures above the Figure 2 and Figure 4 captions",
+    "prints": "Figure 2 is captioned as the direct effects, where links come from simulated gene knock-down. Figure 4 is captioned as the indirect effects, where links come from correlations above 0.75 or below minus 0.75.",
+    "conflict": "Both captions sit under one stored picture. The PDF places the same object, number 78, 2000 by 1121 pixels, on both pages. The archive's own two files, ddac007f2.jpg and ddac007f4.jpg, are byte for byte the same 43,253 byte file. The two heatmaps, Figures 1 and 3, are different pictures, so only the two flow diagrams repeat."
+   },
+   {
+    "where": "The picture's own labels, against the Results sentence for Figure 2",
+    "prints": "The circuits in the picture are Apoptosis FAS, PI3K-AKT BCL2 three times, NF-kappa B CCL4L1, T cell receptor NFKB1, Insulin EIF4E, NF-kappa B NFKBIA, Herpes simplex IKBKG, PI3K-AKT MYC, Hepatitis B MYC, Hepatitis B CDKN1A, Insulin STARCH. The text for Figure 2 says 'circuits belonging to the PI3k-Atk, the NF-kappa B, T cell receptor, Insulin and Apoptosis pathways, along with other pathways related to infectious diseases like Hepatitis B and Herpes simplex infection pathways'.",
+    "conflict": "That is the same list, pathway for pathway. The picture also shows the seven hallmarks the Figure 2 sentence names, endocytosis, apoptosis, antiviral defence, inflammatory response, host virus interaction, replication and energetics, and it shows rare systemic or rheumatologic disease reaching replication alone, which is what the Figure 2 sentence says. So the picture belongs to Figure 2."
+   },
+   {
+    "where": "The same picture against the Results sentence for Figure 4",
+    "prints": "'Again, Rare immune disease affects many circuits related to almost all the COVID-19 hallmarks. Similar effect is observed from Rare hematologic disease ... although other ones, such as WNT, Toll-like and RIG-I-like receptor pathways are also affected (see Fig. 4).'",
+    "conflict": "The picture has six disease types and none of them is rare hematologic disease, and none of its thirteen circuits belongs to the WNT, Toll-like or RIG-I-like pathways. The indirect-effects diagram the text describes is not in the article. Supplementary Figure S4, a denser version of the same analysis, does show rare hematologic disease."
+   }
+  ],
+  "innocent": "Two selection methods could in principle leave the same links, which is why the page stops short. They did not here. The picture's circuits and hallmarks are the ones the text attributes to the direct analysis, and the two things the text attributes to the indirect analysis, a rare hematologic disease strand and WNT, Toll-like and RIG-I-like circuits, are both absent. A misplaced graphic in preparation or production fits every detail; a shared summary does not.",
+  "ask": "The diagram printed as Figure 4 is the same image as Figure 2 and shows the direct effects. Please publish the Figure 4 for the indirect effects, the one that includes rare hematologic disease and the WNT, Toll-like and RIG-I-like circuits the Results describe.",
+  "known_already": "No. Crossref and Europe PMC list no correction or comment for the article, and we found no report of it.",
+  "who_relies": "Nothing numerical is affected. The article has 2 citations in Europe PMC and 2 in Crossref; we did not open them.",
+  "sign_off": "Download https://pmc-oa-opendata.s3.amazonaws.com/PMC9239744.1/ddac007f2.jpg and the same address ending f4.jpg. Both are 43,253 bytes with the same checksum. Then look for rare hematologic disease in that picture: it is not there, though the Results say Figure 4 shows it.",
+  "papers": [
+   {
+    "doi": "10.1093/hmg/ddac007",
+    "title": "Discovering potential interactions between rare diseases and COVID-19 by combining mechanistic models of viral infection with statistical modeling.",
+    "journal": "Human molecular genetics",
+    "year": "2022",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Figures 2 and 4, PDF pages 4–5",
+  "check": "figure_pairs.py"
+ },
+ {
+  "id": "ST-079",
+  "title": "?",
+  "status": "confirmed",
+  "matters": 1,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "Figure 2 is captioned as five prototype panels, a to e, but shows one photograph of the finished respirator, the same picture as Figure 21. The text cites panels a, b, c and d.",
+  "reader_note": "The airflow claims for the early prototypes cannot be checked against Figure 2; it shows the finished device. The build instructions and test results are unaffected.",
+  "proof": [
+   {
+    "where": "PDF pages 4 and 17, the pictures above the Figure 2 and Figure 21 captions",
+    "prints": "Page 4: 'Fig. 2. Prototype iterations of main gear. a) 120 mm fan prototype with face mask filter, b) 120 mm fan prototype with ACAM filter, c) 40 mm fan with face mask filter, d) prototype with 4 equal fans in series, and e) prototype with a...'. Page 17: 'Fig. 21. Full assembly of powered and ergonomic personal respirator.'",
+    "conflict": "Both pages draw the same stored picture, object 650, 898 by 872 pixels. It is one photograph of a red full-face mask joined by blue tubing to a blue and yellow blower and filter unit, with no panels and no labels. The publisher's own files for the two figure numbers, gr2_lrg.jpg and gr21_lrg.jpg, are byte for byte the same file of 131,690 bytes; I downloaded both and the checksums match. No other picture in the article is repeated."
+   },
+   {
+    "where": "Development section, the paragraph on filter and fan selection",
+    "prints": "'As shown in Fig. 2-a and 2-c, some of the first prototypes were using fans of 40 mm and 120 mm in size, being the last one the first version to reach 4 CFMs'; 'not even 1 CFM came from the device, Fig. 2-b'; 'multiple fans in series were combined, see Fig. 2-d, but no combination gives a better airflow than 1.5 CFMs'.",
+    "conflict": "Four panel references point into a picture that has no panels. The airflow figures of 4, 1 and 1.5 cubic feet per minute are each tied to a prototype a reader cannot see."
+   }
+  ],
+  "innocent": "A figure placed twice during production explains how it happened, and this is a build article whose test results and assembly steps sit in later figures and tables, so nothing about the finished device depends on it. It does not explain the published article, where the caption promises five labelled prototypes and the picture shows one finished device, in the typeset PDF and in the publisher's figure files alike.",
+  "ask": "Figure 2 is the same image as Figure 21 and shows the assembled respirator rather than the five prototype iterations its caption lists. Please publish the correct Figure 2, with panels a to e.",
+  "known_already": "No. Crossref and Europe PMC list no correction or comment for the article, and we found no report of it.",
+  "who_relies": "Nothing numerical is affected. The article has no citations in Europe PMC and 3 in Crossref; we did not open them. The design files are in a separate repository (doi 10.17632/w6dcp428yv.1), which holds CAD and build files; we could not list its contents from here.",
+  "sign_off": "Download https://ars.els-cdn.com/content/image/1-s2.0-S2468067221000523-gr2_lrg.jpg and the same address ending gr21_lrg.jpg. Both are 131,690 bytes with the same checksum, and the picture is one assembled respirator. Then read the Figure 2 caption on PDF page 4, which lists panels a to e.",
+  "papers": [
+   {
+    "doi": "10.1016/j.ohx.2021.e00223",
+    "title": "An open-source powered and ergonomic personal protective respirator for frontline COVID-19 response.",
+    "journal": "HardwareX",
+    "year": "2021",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Figures 2 and 21, PDF pages 4 and 17",
+  "check": "figure_sources.py"
+ },
+ {
   "id": "ST-084",
   "title": "The abstract joins one group's death rates to another group's p-value",
   "status": "confirmed",
@@ -5717,7 +5908,7 @@
   "innocent": "The total column could have been coded as below the cut-off on purpose. The row label and column heading rule that out, and no footnote says so. The group columns cannot be the reversed ones, because the medians in the text agree with them.",
   "ask": "Please correct the Table 1 totals to 61/86 (70.9%) for methemoglobin and 66/86 (76.7%) for carboxyhemoglobin. Please also check the direction of the Table 3 odds ratios for these two markers, sex and C-reactive protein, which are the inverse of the Table 1 counts.",
   "known_already": "No. Europe PMC and Crossref list no correction or comment, and the paper's own text does not mention it.",
-  "who_relies": "None found for these two markers. Europe PMC lists 14 citing papers, among them five meta-analyses about MR-proADM and other markers. In the four we could open, and in one narrative review, methemoglobin appears only in the title of this reference. The paper's main result, on MR-proADM, is not affected (its odds ratio of 5.22 matches Table 1).",
+  "who_relies": "None found for these two markers. Europe PMC lists 14 citing papers, among them five meta-analyses about MR-proADM and other markers. In the four we could open, and in one narrative review, methemoglobin appears only in the titles of references. The paper's main result, on MR-proADM, is not affected (its odds ratio of 5.22 matches Table 1).",
   "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8709066.1/PMC8709066.1.pdf. Page 5, Table 1 (Cont.), rows 'MetHb >= 1%' and 'COHb > 1.3%', first three columns, and section 3.2 below the table for the medians. Page 7, Table 3, rows 'COHb' and 'MetHb', and the last paragraph for 80.3%.",
   "papers": [
    {
@@ -5755,7 +5946,7 @@
    {
     "where": "Table 5, C-reactive protein >4, univariable",
     "prints": "OR 18.571 (3.284 to 105.013)",
-    "conflict": "We searched every two-by-two table of 40 to 52 patients. Only one gives this result: 45 patients, 17 above 4 (10 with severe events) and 28 not above 4 (2 with severe events). So the authors' own analysis had 17 raised values, not 35."
+    "conflict": "We searched every two-by-two table of 40 to 52 patients. With the paper's 12 severe events, only one gives this result: 45 patients, 17 above 4 (10 with severe events) and 28 not above 4 (2 with severe events). So the authors' own analysis had 17 raised values, not 35."
    },
    {
     "where": "Table 3, C-reactive protein, Median row",
@@ -6058,6 +6249,243 @@
   "trials": [],
   "location": "Table 1, Figures 2 and 3, sections 2.8 and 3.1–3.5",
   "check": "long_forest.py"
+ },
+ {
+  "id": "ST-124",
+  "title": "?",
+  "status": "confirmed_reworded",
+  "matters": 2,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "A gene network study says it used 70 COVID-19 samples. In its published expression table, the 54 columns for the second data source are copies of three samples from the first. Only 16 columns are distinct.",
+  "reader_note": "Do not reuse Supplementary Table 2. Treat the network results as resting on 16 COVID-19 samples, not 70, until the authors show the data for the other 54.",
+  "proof": [
+   {
+    "where": "Supplementary Table 2 (Table_2.xlsx), sheet COVID-19, first gene row, columns COVID_19_14, _17, _20",
+    "prints": "0.742125882, 0.742215882, 0.742305882",
+    "conflict": "Each value is the one three columns earlier plus 0.00009. This holds for all 11,663 rows and every column from 17 to 70. Apart from that step, columns 17 to 70 repeat columns 14, 15 and 16, each 19 times in all."
+   },
+   {
+    "where": "Same sheet, columns 1 to 16, compared with the public counts for GSE152418",
+    "prints": "16 distinct columns",
+    "conflict": "After centring each gene, every one of the 16 columns matches a different COVID-19 sample in the public GEO file (correlation about 0.8, next best below 0.4). Supplementary Table 1 lists those same 16 GEO samples plus 54 from the second source (EGAS00001004571). None of the 54 has data of its own here."
+   },
+   {
+    "where": "Results, RNA-Seq Data Analysis",
+    "prints": "'17 healthy and 70 COVID-19 patients'; 'The normalized and filtered gene expression matrix ... is in Supplementary Table 2'",
+    "conflict": "The table holds 16 distinct COVID-19 samples. The healthy sheet is sound (17 distinct columns)."
+   },
+   {
+    "where": "Results and Supplementary Table 4, module preservation scores (the main result)",
+    "prints": "Zsummary: salmon 24, green 43, magenta 25, brown 28, turquoise 7.4",
+    "conflict": "We recomputed the scores for all 21 modules with the method the paper names. The 16 distinct samples give 23.9, 40.0, 23.9, 24.7 and 6.4 (rank correlation with print 0.98 and 0.94 in two runs). The 70 columns as published give 9.3, 17.2, 8.1, 9.6 and 0.2. The printed scores fit 16 samples."
+   }
+  ],
+  "innocent": "The second source is a controlled-access archive, so the authors may not have been allowed to share those 54 samples and may have filled the columns. The file and the paper do not say so. The analysis itself seems not to have used the copied columns, because they do not reproduce the printed scores. Our recalculation is approximate and cannot prove which samples were used.",
+  "ask": "Please supply the expression data for the 54 samples from EGAS00001004571, or a note that they cannot be shared, and state how many COVID-19 samples entered the module preservation analysis. The published table holds 16.",
+  "known_already": "No. The one published correction (Front Immunol 2025;16:1572273) changes an author affiliation only. We found no comment on the table.",
+  "who_relies": "Cited 51 times in Europe PMC (60 in Crossref), mostly as background for candidate genes. Of the five citing papers we read, three take gene names from it (Comput Biol Med 2022, Front Cell Infect Microbiol 2023, Front Microbiol 2025). We found no reuse of the table and no guideline.",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8714803.1/Table_2.xlsx, sheet COVID-19, row 3. Compare columns COVID_19_14, _17, _20 and _23 (steps of 0.00009), then any other row. Compare with 'n = 70' on page 4 of the paper.",
+  "papers": [
+   {
+    "doi": "10.3389/fimmu.2021.789317",
+    "title": "Differential Co-Expression Network Analysis Reveals Key Hub-High Traffic Genes as Potential Therapeutic Targets for COVID-19 Pandemic.",
+    "journal": "Frontiers in immunology",
+    "year": "2021",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Supplementary Table 2, COVID-19 sheet, sample columns 14–70",
+  "check": "shifted_profiles.py"
+ },
+ {
+  "id": "ST-125",
+  "title": "?",
+  "status": "confirmed_reworded",
+  "matters": 1,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "Supplementary Table 1 lists sequencing read counts for 87 samples. For the last 54, the raw and clean counts are those of the first 33 repeated in the same order. In 20 of the 54, clean reads exceed raw reads.",
+  "reader_note": "Do not use the read counts of the last 54 rows. Read this together with ST-124, which finds the same 54 samples missing from the expression table.",
+  "proof": [
+   {
+    "where": "Supplementary Table 1 (Table_1.xlsx), column Clean Reads, rows 34 to 87 of the data (the BN and C19 samples)",
+    "prints": "54 clean read counts",
+    "conflict": "53 of the 54 are identical to a clean count in the first 33 rows, in unbroken order: rows 21 to 30, 1 to 20, 26 to 30, then 1 to 18. All 33 counts in the first block are different from each other. Different samples cannot share exact counts of about 20 million reads in the same order."
+   },
+   {
+    "where": "Same rows, column Raw Reads",
+    "prints": "54 raw read counts",
+    "conflict": "46 of the 54 repeat rows 10 to 25 of the first block, again in order, three times over. Six more are not whole numbers (22929465.4, 22891350.71, 22853236.02, each twice) and fall by the same 38,114.69 each step. A read count is a whole number."
+   },
+   {
+    "where": "Same rows, Raw, Clean and Uniquely Mapped Reads together",
+    "prints": "Clean above raw in 20 rows (up to 1.29 times). Mapped above clean in 8 rows",
+    "conflict": "Cleaning removes reads and mapping uses the cleaned ones, so neither can happen. In the first 33 rows neither does."
+   }
+  ],
+  "innocent": "A different counting unit or a sorting mistake could explain clean counts above raw counts. Neither explains exact copies in the same order or raw counts with decimals. A copying error while filling the spreadsheet fits all of it. This table is descriptive, so the network results do not depend on it directly.",
+  "ask": "Please replace the read counts for the 54 samples from EGAS00001004571 in Supplementary Table 1 with the real ones. This belongs in the same request as Supplementary Table 2 (ST-124).",
+  "known_already": "No. The one published correction (Front Immunol 2025;16:1572273) changes an author affiliation only.",
+  "who_relies": "None found for this table. The paper itself is cited 51 times in Europe PMC, mostly for candidate genes.",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8714803.1/Table_1.xlsx. In column Clean Reads, compare spreadsheet rows 36 to 45 with rows 23 to 32, and rows 46 to 65 with rows 3 to 22. In column Raw Reads, look at rows 54 to 56 (decimals).",
+  "papers": [
+   {
+    "doi": "10.3389/fimmu.2021.789317",
+    "title": "Differential Co-Expression Network Analysis Reveals Key Hub-High Traffic Genes as Potential Therapeutic Targets for COVID-19 Pandemic.",
+    "journal": "Frontiers in immunology",
+    "year": "2021",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Supplementary Table 1, count columns, 87 data rows",
+  "check": "count_break.py"
+ },
+ {
+  "id": "ST-126",
+  "title": "?",
+  "status": "confirmed_reworded",
+  "matters": 0,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "In a cattle gene study, clean reads are exactly 99% of raw reads in all 43 samples, to the last read. Real trimming removes a different share from each sample, so these are calculated values, not counts.",
+  "reader_note": "Nothing in the results changes. Do not use the clean or mapped read columns as measured quality data.",
+  "proof": [
+   {
+    "where": "Supplementary Table 1 (Table1.xlsx) of Front Genet 2021;12:753839, columns Raw Reads and Clean Reads, all 43 rows",
+    "prints": "For example BRD_1: 32,032,986 and 31,712,656. NB_18: 33,066,487 and 32,735,822",
+    "conflict": "32,032,986 x 0.99 = 31,712,656 and 33,066,487 x 0.99 = 32,735,822. The same holds in every one of the 43 rows. The raw counts are real: all 43 equal the read counts in the public archive (ENA, project PRJNA680769)."
+   },
+   {
+    "where": "Same table, columns Uniquely Mapped Reads and Uniquely Mapped Reads (%)",
+    "prints": "Mapped counts beside whole percentages (0.74 to 0.89)",
+    "conflict": "In 42 of 43 rows the mapped count is exactly the rounded percentage times the clean count. A measured count would not match a rounded percentage to the last read."
+   },
+   {
+    "where": "Results, first paragraph",
+    "prints": "'after trimming, a total of 1.352 billion clean reads were obtained'",
+    "conflict": "1.3666 billion raw reads x 0.99 = 1.3529 billion. The text presents the calculated total as an observed one."
+   }
+  ],
+  "innocent": "The likely explanation is that the authors worked out these columns from an average retention rate and rounded mapping rates when they prepared the supplement. That accounts for all the numbers and does no harm to the results. The paper does not say that the values are estimates.",
+  "ask": "Please give the measured clean and mapped read counts for each sample, or state in Supplementary Table 1 that these columns were calculated from average rates.",
+  "known_already": "No. The one published correction (Front Genet 2025;16:1572285) concerns an author affiliation only.",
+  "who_relies": "None found for these columns. The paper is cited 22 times in Europe PMC. We did not read the citing papers, because the columns feed no result.",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8559434.1/Table1.xlsx. In an empty column enter =ROUND(C3*0.99,0), copy it down and compare with column D (Clean Reads).",
+  "papers": [
+   {
+    "doi": "10.3389/fgene.2021.753839",
+    "title": "Integrated Network Analysis to Identify Key Modules and Potential Hub Genes Involved in Bovine Respiratory Disease: A Systems Biology Approach.",
+    "journal": "Frontiers in genetics",
+    "year": "2021",
+    "role": "in question"
+   },
+   {
+    "doi": "10.3389/fimmu.2021.789317",
+    "title": "Differential Co-Expression Network Analysis Reveals Key Hub-High Traffic Genes as Potential Therapeutic Targets for COVID-19 Pandemic.",
+    "journal": "Frontiers in immunology",
+    "year": "2021",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Supplementary Table 1 in each article, all 43 rows versus the first 33 of 87",
+  "check": "fixed_fraction.py"
+ },
+ {
+  "id": "ST-127",
+  "title": "?",
+  "status": "confirmed_reworded",
+  "matters": 0,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "In a rapeseed genetics paper, 100 of 210 plant lines have more clean reads than raw reads, which is impossible. The raw reads column was sorted from smallest to largest by itself, so its values sit beside the wrong lines.",
+  "reader_note": "Ignore the raw reads column of Supplementary Table 1. The other columns and the paper's results are not affected.",
+  "proof": [
+   {
+    "where": "Data_Sheet_1.xlsx, sheet S1, rows 3 to 212, columns Raw reads and Clean reads",
+    "prints": "Row 3: 57,432,208 raw and 58,262,742 clean. Row 5: 57,673,812 raw and 76,978,730 clean",
+    "conflict": "Clean reads are raw reads with poor ones removed. Clean is above raw in 100 of 210 rows, by up to 33%. Mapped is above raw in 89 rows."
+   },
+   {
+    "where": "Same sheet, column Raw reads",
+    "prints": "Values rise in every row from top to bottom",
+    "conflict": "The plants are not listed by read count and no other column is in order. If both columns are sorted, every clean count is 98.4% to 99.8% of its raw count, as expected."
+   },
+   {
+    "where": "Same file, sheet S5 (non-redundant reads for each accession) and the depth column of S1",
+    "prints": "For example accession 3194: 65,646,707",
+    "conflict": "S5 follows the clean reads closely (rank correlation 0.91) and the mapped reads (0.94), but not the raw reads (0.11). Average depth does the same (0.87, 0.86 and 0.13). So the clean and mapped columns are in the right place and only the raw column moved."
+   }
+  ],
+  "innocent": "One column sorted on its own in a spreadsheet explains everything. The totals and averages of all columns are correct, and the paper uses the raw counts only as a total. This is a harmless slip in a supplement.",
+  "ask": "Please put the Raw reads column of Supplementary Table 1 back in accession order. It was sorted separately from the other columns.",
+  "known_already": "No. Europe PMC and Crossref list no correction or comment.",
+  "who_relies": "None found. The paper is cited 6 times in Europe PMC (8 in Crossref), all plant research by title. We did not read the citing papers, because the column feeds no result.",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC8476912.1/Data_Sheet_1.xlsx, sheet S1. Scroll down column F (Raw reads): it only rises. Compare F5 (57,673,812) with G5 (76,978,730).",
+  "papers": [
+   {
+    "doi": "10.3389/fgene.2021.741858",
+    "title": "Global Analysis of the Genetic Variations in miRNA-Targeted Sites and Their Correlations With Agronomic Traits in Rapeseed.",
+    "journal": "Frontiers in genetics",
+    "year": "2021",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Data Sheet 1, first worksheet, rows 3–212 and total row 214",
+  "check": "sorted_counts.py"
+ },
+ {
+  "id": "ST-128",
+  "title": "?",
+  "status": "confirmed",
+  "matters": 2,
+  "checked": "22 December 2026",
+  "refuted_check": false,
+  "plain": "The abstract says a vitamin D rinse turned 17 of 25 antigen tests from positive to negative (p = 0.0016). Only 13 were positive before. Seventeen is the number negative afterwards, and the p-value belongs to another comparison.",
+  "reader_note": "Do not cite the 68% conversion or p = 0.0016. Positives went from 13 of 24 to 8 of 25, and the paper reports no test of that change.",
+  "proof": [
+   {
+    "where": "Abstract, Results",
+    "prints": "'converted 68% (17/25) of paired specimens from RAT-positive to RAT-negative, reducing antigen positivity from 54.2% to 32.0% (p = 0.0016)'",
+    "conflict": "Table 2 has 13 positive and 11 negative antigen tests before the rinse (24 valid) and 8 positive and 17 negative after it. At most 13 could turn negative, or 14 if the missing test was positive. The net fall is 5 or 6 among the 24 pairs."
+   },
+   {
+    "where": "Table 1, row 'Concordance between RT-PCR and RAT results: saliva only specimens'",
+    "prints": "10.00, df 1, p 0.0016",
+    "conflict": "This compares PCR with the antigen test before the rinse. Figure 3 shows the counts: 10 specimens PCR-positive and antigen-negative, none the other way. McNemar gives 10.00 and p 0.0016. The Results text says the same. The Abstract and Discussion attach this p to the before and after change."
+   },
+   {
+    "where": "Table 1, all six rows, and Figure 1, 'Primary comparison'",
+    "prints": "Figure 1 names the before and after comparison of the antigen test as primary. Table 1 has no such row",
+    "conflict": "The main result has no reported test. We worked through all 17 paired tables that fit the totals. The p-value lies between 0.014 and 0.28 (exact test 0.031 to 0.38). It is below 0.05 in only 3 of the 17 (1 of 17 with the exact test)."
+   },
+   {
+    "where": "Methods, and ClinicalTrials.gov NCT07068282",
+    "prints": "'prospectively registered at ClinicalTrials.gov (NCT07068282)'",
+    "conflict": "The registry shows a start on 24 July 2024, completion on 12 February 2025 and first submission on 24 June 2025, 132 days after completion. The registered outcome already contains the result ('RAT positivity dropped by 68%')."
+   }
+  ],
+  "innocent": "The word 'converting' could be loose wording for 'were negative'. The Abstract rules that out by saying 'from RAT-positive to RAT-negative'. A real fall in positive tests is possible, and the paper itself says dilution by the rinse cannot be excluded. 'Prospectively registered' may refer to the Saudi registration, whose date we could not check.",
+  "ask": "Please correct the 68% conversion claim and p = 0.0016 in the Abstract and Discussion, and report the paired before and after antigen results with their own test. Please also say whether Table 2 or Table 3 has the right before and after headings, and correct 'prospectively registered'.",
+  "known_already": "No. The paper appeared in September 2026. Europe PMC and Crossref list no correction or comment.",
+  "who_relies": "None found. Europe PMC and Crossref both show 0 citations.",
+  "sign_off": "Open https://pmc-oa-opendata.s3.amazonaws.com/PMC13574574.1/PMC13574574.1.pdf. Page 1, Abstract, Results. Page 5, Table 2: RAT rows (13 and 11 before, 8 and 17 after). Page 4, Table 1, fourth row (10.00, 0.0016). Then compare the Error rows of Table 2 with Table 3 beside it.",
+  "papers": [
+   {
+    "doi": "10.3389/froh.2026.1943222",
+    "title": "Vitamin D&lt;sub&gt;3&lt;/sub&gt; oral rinsing reduces salivary SARS-CoV-2 antigen detectability: a clinical trial with public health implications.",
+    "journal": "Frontiers in oral health",
+    "year": "2026",
+    "role": "in question"
+   }
+  ],
+  "trials": [],
+  "location": "Abstract, Tables 1 and 2, Methods and ClinicalTrials.gov NCT07068282",
+  "check": "paired_clock.py"
  },
  {
   "id": "ST-129",

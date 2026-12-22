@@ -41,6 +41,14 @@ class PublicPages(unittest.TestCase):
                 for p in r["papers"]:
                     self.assertEqual("https://doi.org/" + p["doi"] in target, p["role"] == "in question", r["id"])
 
+    def test_registry_records_target_their_trial(self):
+        notes = build.json.loads(build.feeds(self.rows)["annotations.jsonld"])["items"]
+        targets = {n["id"].split("/")[-1].split(".")[0]: n["target"] for n in notes}
+        for r in self.rows:
+            if r["trials"] and not r["papers"]:
+                expected = ["https://clinicaltrials.gov/study/" + t for t in r["trials"]]
+                self.assertEqual(targets.get(r["id"]), expected if build.holds(r) else None)
+
     def test_no_page_guesses_at_motive(self):
         bad = re.compile(r"\b(fraud|fabricat|misconduct|manipulat|suspicious|falsif)", re.I)
         for path, text in build.render().items():

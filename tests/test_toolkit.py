@@ -1,17 +1,8 @@
 import io,subprocess,tempfile,unittest,zipfile
 from pathlib import Path
-from catalog import inventory
-from scaled import score
 from scan import runs
 
 class Checks(unittest.TestCase):
-    def test_catalog_redaction_and_dedup(self):
-        data='{"doi":"10.1234/TEST","authors":"PRIVATE"}\n{"doi":"https://doi.org/10.1234/test","rng_review":{"state":"review"}}\n'
-        self.assertEqual(inventory(io.StringIO(data)),dict(rows=2,unique_dois=1,external_review_dois=1))
-    def test_scaled(self):
-        self.assertEqual(score([(1,2),(3,6),(4,9)]),(2,[True,True,False]))
-        with self.assertRaises(ValueError):
-            score([(1,float("inf"))])
     def test_sparse_and_formula(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/'book.xlsx'
@@ -26,12 +17,6 @@ class Checks(unittest.TestCase):
         values='\t1\t1.1\t2.2\t3.3\t4.4\t5.5\t6.6\n'
         result=subprocess.check_output(['target/debug/sheettrace'],input='x'+values+'y'+values,text=True)
         self.assertEqual(result,'local_candidate\tx:1\ty:1\nsummary\t2\t1\n')
-    def test_links(self):
-        from overlap import links
-        a={'doi':'10.5555/a','authors':'A;B;B'}
-        b={'doi':'10.5555/b','authors':['A','B']}
-        self.assertEqual(links([a,b,a]),[('10.5555/a','10.5555/b',2)])
-        self.assertFalse(links([a,dict(b,authors=['A'])]))
     def test_summary(self):
         from audit import summarize
         with self.assertRaises(ValueError):
