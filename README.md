@@ -14,7 +14,7 @@ In 34 papers the posted data cannot be the patients the paper describes. Two sep
 
 Worst first, by how completely the paper falls. Each page gives the rows and columns, the results with each person counted once, what holds, and how to see it in a spreadsheet.
 
-**Checked by two AI systems separately; no person has checked it yet.** For ST-157 onwards both ran on the same company's model, so they can share a blind spot. The other four were found by one company's system and checked by another's. Where their numbers differ, the page gives both.
+**Checked by two AI systems separately; no person has checked it yet.** For ST-157 onwards both ran on the same company's model. Another company's model was then asked to refute each page from the file. It overturned none and asked for corrections to six, five of which were made; the sixth asked for a public file that we had already checked. Earlier, shown 8 of these papers without our findings, it found 7 bad and passed one, ST-159, as sound, because it looked only for whole repeated rows. The other four were found by one company's system and checked by another's. Where their numbers differ, the page gives both.
 
 <!-- data -->
 1. A paper saying zinc protects against the lung disease COPD used the answer to a thyroid question as COPD, zinc in single foods as blood zinc, and 4,274 people as 67,502. [ST-157](findings/ST-157.md)
@@ -47,9 +47,9 @@ Worst first, by how completely the paper falls. Each page gives the rows and col
 28. A study of 717 operations on the neck artery lists 86 of them twice, so 631 were done, and its rate of re-narrowing changes little. [ST-180](findings/ST-180.md)
 29. In a CPR trial, the group that used the feedback device in both training and testing is 16 people entered twice, and the main result stands without the copies. [ST-181](findings/ST-181.md)
 30. In a contraception trial of 764 women, the last 27 carry the household details of 27 earlier women, 13 of them with a different outcome, and the main result stands without them. [ST-182](findings/ST-182.md)
-31. A survey of the cervical cancer virus HPV in 500 women includes between 21 and 39 repeats, some with a different HPV result in each copy, and the overall rate hardly moves. [ST-183](findings/ST-183.md)
-32. A COVID study of 819 patients lists 27 of them twice, at least one as a survivor in one row and dead in the other, and its main risk factors stand. [ST-184](findings/ST-184.md)
-33. A study of 500 consecutive thyroid surgery patients includes at least 24 repeats, some with the age changed by decades, and its main finding stands. [ST-185](findings/ST-185.md)
+31. A survey of the cervical cancer virus HPV in 500 women repeats 9 interviews exactly under new codes and about 12 to 30 more nearly so, and the overall rate hardly moves. [ST-183](findings/ST-183.md)
+32. A COVID study of 819 patients lists 5 of them twice exactly and about 22 more with a few fields changed, at least one as a survivor in one row and dead in the other, and its main risk factors stand. [ST-184](findings/ST-184.md)
+33. A study of 500 consecutive thyroid surgery patients includes 21 to 24 repeats, some with the age changed by decades, and its main finding stands. [ST-185](findings/ST-185.md)
 34. In a dialysis trial, the last 38 of 89 patients have the ages of the first 38 in the same order, so its table of starting ages is not right, and the infection results do not use them. [ST-186](findings/ST-186.md)
 <!-- /data -->
 

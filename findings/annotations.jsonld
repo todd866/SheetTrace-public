@@ -2330,7 +2330,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0, P=0.18. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-161.md",
+    "value": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0 in whole hours (46.9 against 51.5 with the fractions), P=0.18. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-161.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -2400,7 +2400,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight, age, body fat and diet all rise from the first row to the last, so a row does not look like one woman. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-166.md",
+    "value": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight and body fat never fall from the first row to the last, and age, waist and diet rise in nearly every row, so a row does not look like one woman. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-166.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -2638,7 +2638,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "Between 21 and 39 of the 500 women repeat another woman's whole interview under a new code. In some of the pairs the HPV result differs between the copies. The overall rate hardly moves: 37.2% becomes 37.3% to 37.6%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-183.md",
+    "value": "Nine of the 500 women repeat another woman's interview exactly under a new code. Others repeat one with a few answers changed: 21 to 39 repeats in all, depending on how alike two interviews must be. The overall rate hardly moves: 37.2% becomes 37.3% to 39.3%. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-183.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -2652,7 +2652,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "27 of the 819 patients are in the file twice, which leaves 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-184.md",
+    "value": "About 27 of the 819 patients are in the file twice, 5 of them exactly and the rest with a few fields changed, which leaves about 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-184.md",
     "format": "text/plain",
     "language": "en"
    },
@@ -2666,7 +2666,7 @@
    "motivation": "commenting",
    "body": {
     "type": "TextualBody",
-    "value": "At least 24 of the 500 patients are copies of others, which leaves about 476. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-185.md",
+    "value": "Between 21 and 24 of the 500 patients are copies of others, 6 of them exact, which leaves 476 to 479. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds. https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-185.md",
     "format": "text/plain",
     "language": "en"
    },

@@ -8872,7 +8872,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-157.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -8939,7 +8939,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-158.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9011,7 +9011,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-159.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9098,7 +9098,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-160.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9106,7 +9106,7 @@
   "title": "228 chest drain patients are 114, and the drainage times conflict",
   "status": "confirmed",
   "matters": 2,
-  "plain": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0, P=0.18.",
+  "plain": "The 228 patients are 114, each entered twice. In all 116 new-tube rows the hours of drainage are exactly 10 less than the file's own days column gives. In control rows the gap is 0 or 1. The hours column gives 36.4 against 51.0 hours. The days column gives 46.4 against 51.0 in whole hours (46.9 against 51.5 with the fractions), P=0.18.",
   "reader_note": "Do not cite this trial for shorter drainage with the multi-pore tube, or pool its 228 patients, until the drainage times are explained.",
   "proof": [
    {
@@ -9117,7 +9117,7 @@
    {
     "where": "Columns drainage duration (hours) and drainage days",
     "prints": "New tube 36.4 hours, control 51.0.",
-    "conflict": "Days times 24, in whole hours, minus the hours column: exactly 10 in 116 of 116 new-tube rows, 0 in 110 of 112 control rows and 1 in the other two."
+    "conflict": "Days times 24, cut down to whole hours, minus the hours column: exactly 10 in 116 of 116 new-tube rows and 0 in 110 of 112 control rows. The other two differ by 1 or by 0, depending on rounding."
    },
    {
     "where": "The paper's sample size sum",
@@ -9180,7 +9180,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-161.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9267,7 +9267,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-162.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9334,7 +9334,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-163.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9401,7 +9401,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-164.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9478,7 +9478,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-165.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9486,7 +9486,7 @@
   "title": "Three trial groups have the same 18 heights, and BMI does not fit",
   "status": "confirmed",
   "matters": 2,
-  "plain": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight, age, body fat and diet all rise from the first row to the last, so a row does not look like one woman.",
+  "plain": "Three of the four groups have the same 18 heights in the same order, so at least 36 of 72 women carry someone else's height. BMI is off by 2.2 units on average from weight and height. Within each group, height, weight and body fat never fall from the first row to the last, and age, waist and diet rise in nearly every row, so a row does not look like one woman.",
   "reader_note": "Do not use the BMI results. Do not rely on the other results until rows that belong to real women are posted.",
   "proof": [
    {
@@ -9502,7 +9502,7 @@
    {
     "where": "Height, weight, age, body fat, waist, energy and carbohydrate, rows of one group in order",
     "prints": "18 women with their own values.",
-    "conflict": "All of them rise together, step by step, from the first row to the last in every group, and fitness (VO2max) falls. One check found this, and a further look at the file found the same. Sorting by one column cannot do that to all the others."
+    "conflict": "Height, weight, energy and body fat never fall from one row to the next in any group. Age, waist and carbohydrate fall once or twice in some groups and rise otherwise. Fitness (VO2max) never rises. One check found this, and two further looks at the file found the same. Sorting by one column cannot do that to all the others."
    }
   ],
   "innocent": "Two rows for each woman, before and after, are ordinary and were allowed for. If every column had been sorted on its own before posting, the file would look like this. That would still leave the paper without data that can be checked.",
@@ -9540,7 +9540,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-166.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9602,7 +9602,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-167.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9669,7 +9669,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-168.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9736,7 +9736,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-169.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9808,7 +9808,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-170.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9880,7 +9880,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-171.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -9947,7 +9947,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-172.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10024,7 +10024,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-173.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10101,7 +10101,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-174.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10173,7 +10173,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-175.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10255,7 +10255,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-176.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10317,7 +10317,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-177.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10384,7 +10384,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-178.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10446,7 +10446,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-179.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10508,7 +10508,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-180.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10565,7 +10565,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-181.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10622,31 +10622,31 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-182.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
   "id": "ST-183",
-  "title": "At least 21 of 500 women screened for HPV are repeats",
+  "title": "Between 9 and 39 of 500 women screened for HPV are repeats",
   "status": "confirmed",
   "matters": 1,
-  "plain": "Between 21 and 39 of the 500 women repeat another woman's whole interview under a new code. In some of the pairs the HPV result differs between the copies. The overall rate hardly moves: 37.2% becomes 37.3% to 37.6%.",
+  "plain": "Nine of the 500 women repeat another woman's interview exactly under a new code. Others repeat one with a few answers changed: 21 to 39 repeats in all, depending on how alike two interviews must be. The overall rate hardly moves: 37.2% becomes 37.3% to 39.3%.",
   "reader_note": "The rate of 37% can be used, for about 461 to 479 women. Treat the counts of single HPV types with more care.",
   "proof": [
    {
     "where": "Data file, women 353 to 359 against women 393 to 399 (not counting the header row)",
     "prints": "14 different women.",
-    "conflict": "Five of the rows repeat the interview of a woman 40 rows earlier (one check)."
+    "conflict": "Rows of the second block repeat the interview of a woman 40 rows earlier: three on 72 or more of 78 fields, the rest less closely."
    },
    {
     "where": "Women 1, 7 and 117; 2 and 138; 6 and 116; 401 and 407; 403 and 409",
     "prints": "11 women.",
-    "conflict": "Five. Nearly all background answers agree, including ages at first period, sex and pregnancy."
+    "conflict": "Pairs that agree on most background answers, including ages at first period, sex and pregnancy. Some of these are near-repeats, and two women could be this alike."
    },
    {
     "where": "HPV result in women 2 and 138, 6 and 116, 1 and 7",
     "prints": "One result for each woman.",
-    "conflict": "Positive in one copy and negative in the other."
+    "conflict": "Positive in one and negative in the other. These pairs agree on 68 or 69 of 78 fields, so they are the least certain repeats."
    }
   ],
   "innocent": "One woman sampled twice under two codes would explain the copies and the different test results. The paper counts 500 women, one for each code.",
@@ -10657,17 +10657,17 @@
   "reports": "Among 500 women screened in Kumasi, Ghana, 37.2% had HPV. The paper lists how common each type is.",
   "people": [
    "500 women",
-   "about 461 to 479 women"
+   "about 461 to 491 women"
   ],
   "results": [
    {
     "what": "Women with HPV",
     "published": "186 of 500 (37.2%)",
-    "once": "180 of 479 (37.6%) or 172 of 461 (37.3%)"
+    "once": "186 of 491 (37.9%) without exact repeats; 180 of 479 (37.6%), 172 of 461 (37.3%) or 182 of 463 (39.3%) by looser rules"
    }
   ],
   "holds": "The overall rate of HPV.",
-  "not_settled": "The number of repeats depends on how alike two interviews must be. One check finds 21 in 17 sets, the other 39 in 32 groups. The age-standardised rate and the rates of single types were not rerun.",
+  "not_settled": "The number of repeats depends on how alike two interviews must be. One check finds 21 in 17 sets, the second 39 in 32 groups, and a third 9 exact and 37 with 70 of 78 fields alike. One woman sampled twice under two codes would explain some of them. The age-standardised rate and the rates of single types were not rerun.",
   "would_settle": "",
   "dois": [
    "10.1177/10732748221094721"
@@ -10679,15 +10679,15 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-183.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
   "id": "ST-184",
-  "title": "27 of 819 COVID patients are listed twice, one both alive and dead",
+  "title": "About 27 of 819 COVID patients are listed twice, one both alive and dead",
   "status": "confirmed",
   "matters": 1,
-  "plain": "27 of the 819 patients are in the file twice, which leaves 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once.",
+  "plain": "About 27 of the 819 patients are in the file twice, 5 of them exactly and the rest with a few fields changed, which leaves about 792. In several pairs a diagnosis or a blood result differs, and in at least one pair the patient survives in one row and dies in the other. The main risk factors for death hold with each patient counted once.",
   "reader_note": "Use 792 as the number of patients. The links of creatinine and kidney disease with death hold.",
   "proof": [
    {
@@ -10714,7 +10714,7 @@
   "reports": "In 819 patients admitted with COVID-19 in Lebanon, high creatinine was linked with death (P=0.002), as were chronic kidney disease (P=0.001) and shortness of breath.",
   "people": [
    "819 patients",
-   "792 patients"
+   "about 791 to 793 patients"
   ],
   "results": [
    {
@@ -10730,7 +10730,7 @@
    {
     "what": "Deaths",
     "published": "213 of 819 (26.0%)",
-    "once": "202 of 792 (25.5%) (one check)"
+    "once": "202 of 792 (25.5%), or 203 of 791 (25.7%) in a third check"
    }
   ],
   "holds": "The main risk factors for death: creatinine, kidney disease, age and shortness of breath.",
@@ -10746,15 +10746,15 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-184.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
   "id": "ST-185",
-  "title": "24 of 500 thyroid surgery patients are repeats, many with a new age",
+  "title": "21 to 24 of 500 thyroid surgery patients are repeats, many with a new age",
   "status": "confirmed",
   "matters": 1,
-  "plain": "At least 24 of the 500 patients are copies of others, which leaves about 476. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds.",
+  "plain": "Between 21 and 24 of the 500 patients are copies of others, 6 of them exact, which leaves 476 to 479. In some the age is changed, in one by 32 years, and in others the weight or height. None of the copies is a difficult intubation. The main finding, that a thick neck predicts difficulty, holds.",
   "reader_note": "Read this as about 476 patients. Neck circumference as a predictor holds.",
   "proof": [
    {
@@ -10781,13 +10781,13 @@
   "reports": "In 500 consecutive patients having thyroid surgery, 48 (9.6%) were hard to intubate. A neck of 40 cm or more was a strong predictor.",
   "people": [
    "500 patients",
-   "about 476 patients"
+   "about 476 to 479 patients"
   ],
   "results": [
    {
     "what": "Difficult intubation",
     "published": "48 of 500 (9.6%)",
-    "once": "48 of about 476 (10.1%)"
+    "once": "48 of 476 to 479 (10.0% to 10.1%)"
    },
    {
     "what": "Neck of 40 cm or more, adjusted odds ratio",
@@ -10801,7 +10801,7 @@
    }
   ],
   "holds": "The main finding: neck circumference predicts difficult intubation.",
-  "not_settled": "The exact number of repeats: both checks find 24, but not all the same pairs. Which copy has the right age and weight.",
+  "not_settled": "The exact number of repeats: two checks find 24, but not all the same pairs, and a third finds 21 with 20 of 22 fields alike. Which copy has the right age and weight.",
   "would_settle": "",
   "dois": [
    "10.1371/journal.pone.0212976"
@@ -10813,7 +10813,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-185.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  },
  {
@@ -10880,7 +10880,7 @@
   "trials": [],
   "url": "https://github.com/todd866/SheetTrace-public/blob/main/findings/ST-186.md",
   "calculation": [],
-  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model, so they can share a blind spot.",
+  "review": "Checked by two AI systems separately; no person has checked it yet. Both ran on the same company's model. Another company's model was then given this page and the file and asked to refute it; it could not, and its corrections are in.",
   "cause": "unknown"
  }
 ]
