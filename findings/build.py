@@ -177,8 +177,9 @@ def page(r, rows):
 def summary(rows):
     new = cases(rows)
     old = [r for r in rows if not is_case(r)]
-    text = f"In {len(new)} papers the posted data cannot be the patients the paper describes. Two separate checks agree on each, and in {sum(r['matters'] == 2 for r in new)} of them the main result falls or the data cannot carry it.\n\n" if new else ""
-    return text + first_summary(old)
+    more = [r for r, *_ in raised(rows)]
+    text = f"In {len(new) + len(more)} papers the posted data cannot be the patients the paper describes. Two separate checks agree on each, and in {sum(r['matters'] >= 2 for r in new + more)} of them the main result falls or the data cannot carry it.\n\n" if new else ""
+    return text + first_summary(old) + (f" {len(more)} of them are in the first list too." if new and more else "")
 
 
 def first_summary(rows):
@@ -228,8 +229,30 @@ def listing(rows):
     return "\n".join(out)
 
 
+# From the first 156, but the same kind of fault, so they stand in the first list too: id, the case it follows, the sentence.
+RAISED = (
+    ("ST-063", "ST-160", "A study of 261 COVID deaths holds 45 different patient records, entered up to 11 times with the age changed, and 19 of them are both an early and a late death, which is what the study compares."),
+    ("ST-026", "ST-161", "A COVID study of 826 patients holds 206 different patient records, each repeated four or five times."),
+    ("ST-124", "ST-166", "A gene study of 70 COVID-19 samples publishes a table where 54 of the 70 columns are copies of three others."),
+    ("ST-064", "ST-177", "A vaccine survey of 874 women is one file entered twice over, so they are at most 437, and the direction of its result holds."),
+)
+
+
+def raised(rows):
+    held = {r["id"]: r for r in rows if holds(r)}
+    return [(held[i], after, line) for i, after, line in RAISED if i in held]
+
+
+def data_order(rows):
+    out = []
+    for r in cases(rows):
+        out.append((r["id"], r["line"]))
+        out += [(x["id"], line) for x, after, line in raised(rows) if after == r["id"]]
+    return out
+
+
 def data_list(rows):
-    return "\n".join(f"{n}. {r['line']} [{r['id']}](findings/{r['id']}.md)" for n, r in enumerate(cases(rows), 1))
+    return "\n".join(f"{n}. {line} [{i}](findings/{i}.md)" for n, (i, line) in enumerate(data_order(rows), 1))
 
 
 def top(rows):
